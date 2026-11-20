@@ -1,0 +1,247 @@
+{
+  "id": "school_leaving_certificate",
+  "title": {
+    "en": "School Leaving Certificate",
+    "ur": "سکول لیونگ سرٹیفکیٹ"
+  },
+  "fields": [
+    {
+      "key": "recipient",
+      "type": "dropdown",
+      "label": {
+        "en": "Application to",
+        "ur": "درخواست کس کے نام"
+      },
+      "options": [
+        {
+          "value": "principal",
+          "label": {
+            "en": "Principal",
+            "ur": "پرنسپل"
+          },
+          "text": {
+            "en": "The Principal",
+            "ur": "جناب پرنسپل صاحب"
+          }
+        },
+        {
+          "value": "headmaster",
+          "label": {
+            "en": "Headmaster",
+            "ur": "ہیڈ ماسٹر"
+          },
+          "text": {
+            "en": "The Headmaster",
+            "ur": "جناب ہیڈ ماسٹر صاحب"
+          }
+        },
+        {
+          "value": "headmistress",
+          "label": {
+            "en": "Headmistress",
+            "ur": "ہیڈ مسٹریس"
+          },
+          "text": {
+            "en": "The Headmistress",
+            "ur": "محترمہ ہیڈ مسٹریس صاحبہ"
+          }
+        }
+      ],
+      "default": "principal"
+    },
+    {
+      "key": "school",
+      "type": "text",
+      "label": {
+        "en": "School name",
+        "ur": "سکول کا نام"
+      },
+      "hint": {
+        "en": "Govt. High School No. 1",
+        "ur": "گورنمنٹ ہائی سکول نمبر 1"
+      }
+    },
+    {
+      "key": "city",
+      "type": "text",
+      "label": {
+        "en": "City",
+        "ur": "شہر"
+      },
+      "profile": "city"
+    },
+    {
+      "key": "name",
+      "type": "text",
+      "label": {
+        "en": "Student's name",
+        "ur": "طالب علم کا نام"
+      },
+      "profile": "name"
+    },
+    {
+      "key": "gender",
+      "type": "dropdown",
+      "label": {
+        "en": "Student is a",
+        "ur": "طالب علم"
+      },
+      "options": [
+        {
+          "value": "boy",
+          "label": {
+            "en": "Boy",
+            "ur": "لڑکا"
+          }
+        },
+        {
+          "value": "girl",
+          "label": {
+            "en": "Girl",
+            "ur": "لڑکی"
+          }
+        }
+      ],
+      "default": "boy"
+    },
+    {
+      "key": "class",
+      "type": "text",
+      "label": {
+        "en": "Class",
+        "ur": "جماعت"
+      },
+      "hint": {
+        "en": "8th B",
+        "ur": "ہشتم ب"
+      }
+    },
+    {
+      "key": "reason",
+      "type": "dropdown",
+      "label": {
+        "en": "Why are you leaving?",
+        "ur": "سکول کیوں چھوڑ رہے ہیں؟"
+      },
+      "options": [
+        {
+          "value": "transfer",
+          "label": {
+            "en": "Father transferred",
+            "ur": "والد کا تبادلہ"
+          },
+          "text": {
+            "en": "my father has been transferred to another city",
+            "ur": "میرے والد کا تبادلہ دوسرے شہر ہو گیا ہے"
+          }
+        },
+        {
+          "value": "shifting",
+          "label": {
+            "en": "Family moving",
+            "ur": "خاندان کی منتقلی"
+          },
+          "text": {
+            "en": "my family is shifting to another city",
+            "ur": "ہمارا خاندان دوسرے شہر منتقل ہو رہا ہے"
+          }
+        },
+        {
+          "value": "admission",
+          "label": {
+            "en": "Admission elsewhere",
+            "ur": "دوسرے سکول میں داخلہ"
+          },
+          "text": {
+            "en": "I am taking admission in another school",
+            "ur": "مجھے دوسرے سکول میں داخلہ لینا ہے"
+          }
+        },
+        {
+          "value": "completed",
+          "label": {
+            "en": "Studies completed",
+            "ur": "تعلیم مکمل"
+          },
+          "text": {
+            "en": "I have completed my studies in this school",
+            "ur": "میں نے اس سکول میں اپنی تعلیم مکمل کر لی ہے"
+          }
+        }
+      ],
+      "default": "transfer"
+    },
+    {
+      "key": "admission_no",
+      "type": "text",
+      "label": {
+        "en": "Admission number",
+        "ur": "داخلہ نمبر"
+      },
+      "required": false
+    },
+    {
+      "key": "roll_no",
+      "type": "text",
+      "label": {
+        "en": "Roll number",
+        "ur": "رول نمبر"
+      },
+      "required": false
+    }
+  ],
+  "letter": {
+    "en": [
+      {
+        "type": "text",
+        "text": "To\n{recipient},\n{school},\n{city}."
+      },
+      {
+        "type": "subject",
+        "text": "Subject: Application for School Leaving Certificate"
+      },
+      {
+        "type": "text",
+        "text": "{recipient:headmistress=Respected Madam,|*=Respected Sir/Madam,}"
+      },
+      {
+        "type": "paragraph",
+        "text": "With due respect, I beg to state that I am a student of class {class} in your school. I wish to leave the school because {reason}."
+      },
+      {
+        "type": "paragraph",
+        "text": "Kindly issue me the School Leaving Certificate at your earliest. I shall be very thankful to you."
+      },
+      {
+        "type": "text",
+        "text": "Yours obediently,\n{name}\nClass: {class}\nRoll No: {roll_no}\nAdmission No: {admission_no}\nDate: {today}"
+      }
+    ],
+    "ur": [
+      {
+        "type": "text",
+        "text": "بخدمت {recipient}\n{school}\n{city}"
+      },
+      {
+        "type": "subject",
+        "text": "عنوان: درخواست برائے سکول لیونگ سرٹیفکیٹ"
+      },
+      {
+        "type": "text",
+        "text": "{recipient:headmistress=محترمہ!|*=جنابِ عالی!}"
+      },
+      {
+        "type": "paragraph",
+        "text": "گزارش ہے کہ میں آپ کے سکول میں جماعت {class} میں زیرِ تعلیم ہوں۔ {reason}، اس لیے میں سکول چھوڑنا {gender:boy=چاہتا|girl=چاہتی} ہوں۔"
+      },
+      {
+        "type": "paragraph",
+        "text": "لہٰذا آپ سے التماس ہے کہ مجھے سکول لیونگ سرٹیفکیٹ جلد از جلد جاری کیا جائے۔ آپ کی عین نوازش ہوگی۔"
+      },
+      {
+        "type": "text",
+        "text": "{gender:boy=آپ کا فرمانبردار شاگرد|girl=آپ کی فرمانبردار شاگرد}\nنام: {name}\nجماعت: {class}\nرول نمبر: {roll_no}\nداخلہ نمبر: {admission_no}\nتاریخ: {today}"
+      }
+    ]
+  }
+}

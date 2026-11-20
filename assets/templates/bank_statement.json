@@ -1,0 +1,193 @@
+{
+  "id": "bank_statement",
+  "title": {
+    "en": "Bank Statement Request",
+    "ur": "بینک اسٹیٹمنٹ کی درخواست"
+  },
+  "fields": [
+    {
+      "key": "bank_name",
+      "type": "text",
+      "label": {
+        "en": "Bank name",
+        "ur": "بینک کا نام"
+      },
+      "hint": {
+        "en": "Habib Bank Limited",
+        "ur": "حبیب بینک لمیٹڈ"
+      }
+    },
+    {
+      "key": "branch",
+      "type": "text",
+      "label": {
+        "en": "Branch name and city",
+        "ur": "برانچ کا نام اور شہر"
+      },
+      "hint": {
+        "en": "Mall Road Branch, Lahore",
+        "ur": "مال روڈ برانچ، لاہور"
+      }
+    },
+    {
+      "key": "account_no",
+      "type": "text",
+      "label": {
+        "en": "Account number / IBAN",
+        "ur": "اکاؤنٹ نمبر / آئی بین"
+      }
+    },
+    {
+      "key": "from_date",
+      "type": "date",
+      "label": {
+        "en": "Statement from",
+        "ur": "اسٹیٹمنٹ کب سے"
+      }
+    },
+    {
+      "key": "to_date",
+      "type": "date",
+      "label": {
+        "en": "Statement until",
+        "ur": "اسٹیٹمنٹ کب تک"
+      }
+    },
+    {
+      "key": "purpose",
+      "type": "dropdown",
+      "label": {
+        "en": "Needed for",
+        "ur": "کس مقصد کے لیے"
+      },
+      "options": [
+        {
+          "value": "visa",
+          "label": {
+            "en": "Visa application",
+            "ur": "ویزا درخواست"
+          },
+          "text": {
+            "en": "my visa application",
+            "ur": "ویزا کی درخواست"
+          }
+        },
+        {
+          "value": "loan",
+          "label": {
+            "en": "Loan application",
+            "ur": "قرض کی درخواست"
+          },
+          "text": {
+            "en": "my loan application",
+            "ur": "قرض کی درخواست"
+          }
+        },
+        {
+          "value": "tax",
+          "label": {
+            "en": "Income tax return",
+            "ur": "انکم ٹیکس ریٹرن"
+          },
+          "text": {
+            "en": "filing my income tax return",
+            "ur": "انکم ٹیکس ریٹرن"
+          }
+        },
+        {
+          "value": "personal",
+          "label": {
+            "en": "Personal record",
+            "ur": "ذاتی ریکارڈ"
+          },
+          "text": {
+            "en": "my personal record",
+            "ur": "ذاتی ریکارڈ"
+          }
+        }
+      ],
+      "default": "visa"
+    },
+    {
+      "key": "name",
+      "type": "text",
+      "label": {
+        "en": "Your full name",
+        "ur": "آپ کا پورا نام"
+      },
+      "profile": "name"
+    },
+    {
+      "key": "cnic",
+      "type": "cnic",
+      "label": {
+        "en": "Your CNIC number",
+        "ur": "آپ کا شناختی کارڈ نمبر"
+      },
+      "profile": "cnic"
+    },
+    {
+      "key": "phone",
+      "type": "phone",
+      "label": {
+        "en": "Mobile number",
+        "ur": "موبائل نمبر"
+      },
+      "profile": "phone"
+    }
+  ],
+  "letter": {
+    "en": [
+      {
+        "type": "text",
+        "text": "To\nThe Branch Manager,\n{bank_name},\n{branch}."
+      },
+      {
+        "type": "subject",
+        "text": "Subject: Request for Bank Statement"
+      },
+      {
+        "type": "text",
+        "text": "Respected Sir/Madam,"
+      },
+      {
+        "type": "paragraph",
+        "text": "I have an account (No. {account_no}) in your branch. I need my bank statement from {from_date} to {to_date} for {purpose}."
+      },
+      {
+        "type": "paragraph",
+        "text": "Kindly issue the statement duly signed and stamped. I am ready to pay the applicable charges. I shall be thankful to you."
+      },
+      {
+        "type": "text",
+        "text": "Yours faithfully,\n{name}\nCNIC: {cnic}\nAccount No: {account_no}\nMobile: {phone}\nDate: {today}"
+      }
+    ],
+    "ur": [
+      {
+        "type": "text",
+        "text": "بخدمت جناب برانچ منیجر صاحب\n{bank_name}\n{branch}"
+      },
+      {
+        "type": "subject",
+        "text": "عنوان: درخواست برائے بینک اسٹیٹمنٹ"
+      },
+      {
+        "type": "text",
+        "text": "جنابِ عالی!"
+      },
+      {
+        "type": "paragraph",
+        "text": "گزارش ہے کہ آپ کی برانچ میں میرا اکاؤنٹ نمبر {account_no} ہے۔ مجھے {purpose} کے لیے مورخہ {from_date} سے {to_date} تک کی بینک اسٹیٹمنٹ درکار ہے۔"
+      },
+      {
+        "type": "paragraph",
+        "text": "لہٰذا آپ سے التماس ہے کہ دستخط اور مہر کے ساتھ اسٹیٹمنٹ جاری کی جائے۔ اس کی مقررہ فیس ادا کرنے کے لیے میں تیار ہوں۔ آپ کی عین نوازش ہوگی۔"
+      },
+      {
+        "type": "text",
+        "text": "فقط\n{name}\nشناختی کارڈ نمبر: {cnic}\nاکاؤنٹ نمبر: {account_no}\nموبائل نمبر: {phone}\nتاریخ: {today}"
+      }
+    ]
+  }
+}

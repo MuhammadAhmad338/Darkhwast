@@ -1,0 +1,232 @@
+{
+  "id": "affidavit_income",
+  "title": {
+    "en": "Income Declaration Affidavit",
+    "ur": "آمدنی کا بیانِ حلفی"
+  },
+  "fields": [
+    {
+      "key": "name",
+      "type": "text",
+      "label": {
+        "en": "Your full name",
+        "ur": "آپ کا پورا نام"
+      },
+      "profile": "name"
+    },
+    {
+      "key": "relation",
+      "type": "dropdown",
+      "label": {
+        "en": "You are",
+        "ur": "آپ"
+      },
+      "options": [
+        {
+          "value": "son",
+          "label": {
+            "en": "Son of",
+            "ur": "ولد"
+          },
+          "text": {
+            "en": "son of",
+            "ur": "ولد"
+          }
+        },
+        {
+          "value": "daughter",
+          "label": {
+            "en": "Daughter of",
+            "ur": "دختر"
+          },
+          "text": {
+            "en": "daughter of",
+            "ur": "دختر"
+          }
+        },
+        {
+          "value": "wife",
+          "label": {
+            "en": "Wife of",
+            "ur": "زوجہ"
+          },
+          "text": {
+            "en": "wife of",
+            "ur": "زوجہ"
+          }
+        }
+      ],
+      "default": "son"
+    },
+    {
+      "key": "father_name",
+      "type": "text",
+      "label": {
+        "en": "Father's / husband's name",
+        "ur": "والد / شوہر کا نام"
+      },
+      "profile": "father_name"
+    },
+    {
+      "key": "cnic",
+      "type": "cnic",
+      "label": {
+        "en": "Your CNIC number",
+        "ur": "آپ کا شناختی کارڈ نمبر"
+      },
+      "profile": "cnic"
+    },
+    {
+      "key": "address",
+      "type": "multiline",
+      "label": {
+        "en": "Your address",
+        "ur": "آپ کا پتہ"
+      },
+      "profile": "address"
+    },
+    {
+      "key": "income_source",
+      "type": "text",
+      "label": {
+        "en": "How do you earn?",
+        "ur": "آپ کا ذریعہ معاش"
+      },
+      "hint": {
+        "en": "a shopkeeper",
+        "ur": "دکانداری"
+      }
+    },
+    {
+      "key": "monthly_income",
+      "type": "number",
+      "label": {
+        "en": "Total monthly income (Rs.)",
+        "ur": "کل ماہانہ آمدنی (روپے)"
+      }
+    },
+    {
+      "key": "dependents",
+      "type": "number",
+      "label": {
+        "en": "Family members who depend on you",
+        "ur": "آپ پر انحصار کرنے والے افراد"
+      }
+    },
+    {
+      "key": "purpose",
+      "type": "text",
+      "label": {
+        "en": "Purpose of this affidavit",
+        "ur": "بیانِ حلفی کا مقصد"
+      },
+      "hint": {
+        "en": "my children's fee concession",
+        "ur": "بچوں کی فیس معافی"
+      }
+    },
+    {
+      "key": "city",
+      "type": "text",
+      "label": {
+        "en": "City",
+        "ur": "شہر"
+      },
+      "profile": "city"
+    }
+  ],
+  "letter": {
+    "en": [
+      {
+        "type": "note",
+        "text": "To be printed on stamp paper of the required value and attested by an Oath Commissioner / Notary Public."
+      },
+      {
+        "type": "heading",
+        "text": "AFFIDAVIT"
+      },
+      {
+        "type": "text",
+        "text": "(Declaration of Income)",
+        "align": "center"
+      },
+      {
+        "type": "paragraph",
+        "text": "I, {name}, {relation} {father_name}, holder of CNIC No. {cnic}, resident of {address}, do hereby solemnly affirm and declare as under:"
+      },
+      {
+        "type": "numbered",
+        "items": [
+          "That I earn my living as {income_source}.",
+          "That my total monthly income from all sources is Rs. {monthly_income}.",
+          "That I have no other source of income.",
+          "That {dependents} members of my family depend on my income.",
+          "That this affidavit is being made for {purpose}.",
+          "That whatever has been stated above is true and correct to the best of my knowledge and belief."
+        ]
+      },
+      {
+        "type": "signature",
+        "text": "DEPONENT\n{name}\nCNIC: {cnic}"
+      },
+      {
+        "type": "heading",
+        "text": "VERIFICATION"
+      },
+      {
+        "type": "paragraph",
+        "text": "Verified on oath at {city} on {today} that the contents of the above affidavit are true and correct to the best of my knowledge and belief, and nothing has been concealed therein."
+      },
+      {
+        "type": "signature",
+        "text": "DEPONENT"
+      }
+    ],
+    "ur": [
+      {
+        "type": "note",
+        "text": "یہ بیانِ حلفی مطلوبہ مالیت کے اشٹام پیپر پر تحریر کر کے اوتھ کمشنر / نوٹری پبلک سے تصدیق کروایا جائے۔"
+      },
+      {
+        "type": "heading",
+        "text": "بیانِ حلفی"
+      },
+      {
+        "type": "text",
+        "text": "(آمدنی کا اقرار)",
+        "align": "center"
+      },
+      {
+        "type": "paragraph",
+        "text": "منکہ {name} {relation} {father_name}، شناختی کارڈ نمبر {cnic}، ساکن {address}، حلفاً اقرار {relation:son=کرتا|*=کرتی} ہوں کہ:"
+      },
+      {
+        "type": "numbered",
+        "items": [
+          "یہ کہ میرا ذریعہ معاش {income_source} ہے۔",
+          "یہ کہ تمام ذرائع سے میری کل ماہانہ آمدنی {monthly_income} روپے ہے۔",
+          "یہ کہ اس کے علاوہ میرا کوئی اور ذریعہ آمدن نہیں ہے۔",
+          "یہ کہ میرے خاندان کے {dependents} افراد میری آمدنی پر انحصار کرتے ہیں۔",
+          "یہ کہ یہ بیانِ حلفی {purpose} کے لیے دیا جا رہا ہے۔",
+          "یہ کہ میرا مندرجہ بالا بیان میرے علم و یقین کے مطابق درست ہے۔"
+        ]
+      },
+      {
+        "type": "signature",
+        "text": "حلف کنندہ\n{name}\nشناختی کارڈ نمبر: {cnic}"
+      },
+      {
+        "type": "heading",
+        "text": "تصدیق"
+      },
+      {
+        "type": "paragraph",
+        "text": "تصدیق کی جاتی ہے کہ مندرجہ بالا بیانِ حلفی میرے علم و یقین کے مطابق درست ہے اور اس میں کوئی بات پوشیدہ نہیں رکھی گئی۔ آج مورخہ {today} کو بمقام {city} تصدیق کیا گیا۔"
+      },
+      {
+        "type": "signature",
+        "text": "حلف کنندہ"
+      }
+    ]
+  }
+}

@@ -1,0 +1,252 @@
+{
+  "id": "police_character_certificate",
+  "title": {
+    "en": "Police Character Certificate",
+    "ur": "پولیس کریکٹر سرٹیفکیٹ"
+  },
+  "fields": [
+    {
+      "key": "recipient",
+      "type": "dropdown",
+      "label": {
+        "en": "Application to",
+        "ur": "درخواست کس کے نام"
+      },
+      "options": [
+        {
+          "value": "dpo",
+          "label": {
+            "en": "DPO (District Police Officer)",
+            "ur": "ڈی پی او"
+          },
+          "text": {
+            "en": "The District Police Officer (DPO)",
+            "ur": "جناب ڈسٹرکٹ پولیس آفیسر صاحب"
+          }
+        },
+        {
+          "value": "sho",
+          "label": {
+            "en": "SHO (Police Station)",
+            "ur": "ایس ایچ او"
+          },
+          "text": {
+            "en": "The Station House Officer (SHO)",
+            "ur": "جناب ایس ایچ او صاحب"
+          }
+        }
+      ],
+      "default": "dpo"
+    },
+    {
+      "key": "office",
+      "type": "text",
+      "label": {
+        "en": "Office / police station and city",
+        "ur": "دفتر / تھانہ اور شہر"
+      },
+      "hint": {
+        "en": "District Police Office, Lahore",
+        "ur": "ڈسٹرکٹ پولیس آفس، لاہور"
+      }
+    },
+    {
+      "key": "name",
+      "type": "text",
+      "label": {
+        "en": "Your full name",
+        "ur": "آپ کا پورا نام"
+      },
+      "profile": "name"
+    },
+    {
+      "key": "relation",
+      "type": "dropdown",
+      "label": {
+        "en": "You are",
+        "ur": "آپ"
+      },
+      "options": [
+        {
+          "value": "son",
+          "label": {
+            "en": "Son of",
+            "ur": "ولد"
+          },
+          "text": {
+            "en": "son of",
+            "ur": "ولد"
+          }
+        },
+        {
+          "value": "daughter",
+          "label": {
+            "en": "Daughter of",
+            "ur": "دختر"
+          },
+          "text": {
+            "en": "daughter of",
+            "ur": "دختر"
+          }
+        },
+        {
+          "value": "wife",
+          "label": {
+            "en": "Wife of",
+            "ur": "زوجہ"
+          },
+          "text": {
+            "en": "wife of",
+            "ur": "زوجہ"
+          }
+        }
+      ],
+      "default": "son"
+    },
+    {
+      "key": "father_name",
+      "type": "text",
+      "label": {
+        "en": "Father's / husband's name",
+        "ur": "والد / شوہر کا نام"
+      },
+      "profile": "father_name"
+    },
+    {
+      "key": "cnic",
+      "type": "cnic",
+      "label": {
+        "en": "Your CNIC number",
+        "ur": "آپ کا شناختی کارڈ نمبر"
+      },
+      "profile": "cnic"
+    },
+    {
+      "key": "address",
+      "type": "multiline",
+      "label": {
+        "en": "Your address",
+        "ur": "آپ کا پتہ"
+      },
+      "profile": "address"
+    },
+    {
+      "key": "phone",
+      "type": "phone",
+      "label": {
+        "en": "Mobile number",
+        "ur": "موبائل نمبر"
+      },
+      "profile": "phone"
+    },
+    {
+      "key": "purpose",
+      "type": "dropdown",
+      "label": {
+        "en": "Needed for",
+        "ur": "کس مقصد کے لیے"
+      },
+      "options": [
+        {
+          "value": "abroad_job",
+          "label": {
+            "en": "Job abroad",
+            "ur": "بیرونِ ملک ملازمت"
+          },
+          "text": {
+            "en": "employment abroad",
+            "ur": "بیرونِ ملک ملازمت"
+          }
+        },
+        {
+          "value": "job",
+          "label": {
+            "en": "Job application",
+            "ur": "ملازمت کی درخواست"
+          },
+          "text": {
+            "en": "a job application",
+            "ur": "ملازمت کی درخواست"
+          }
+        },
+        {
+          "value": "study",
+          "label": {
+            "en": "Study abroad",
+            "ur": "بیرونِ ملک تعلیم"
+          },
+          "text": {
+            "en": "studies abroad",
+            "ur": "بیرونِ ملک تعلیم"
+          }
+        },
+        {
+          "value": "visa",
+          "label": {
+            "en": "Visa / immigration",
+            "ur": "ویزا / امیگریشن"
+          },
+          "text": {
+            "en": "a visa / immigration application",
+            "ur": "ویزا / امیگریشن"
+          }
+        }
+      ],
+      "default": "abroad_job"
+    }
+  ],
+  "letter": {
+    "en": [
+      {
+        "type": "text",
+        "text": "To\n{recipient},\n{office}."
+      },
+      {
+        "type": "subject",
+        "text": "Subject: Application for Police Character Certificate"
+      },
+      {
+        "type": "text",
+        "text": "Respected Sir,"
+      },
+      {
+        "type": "paragraph",
+        "text": "I, {name}, {relation} {father_name}, holder of CNIC No. {cnic}, resident of {address}, need a Police Character Certificate for {purpose}. No case has ever been registered against me, and I have no criminal record."
+      },
+      {
+        "type": "paragraph",
+        "text": "Kindly verify my record and issue me a Character Certificate. Copies of my CNIC and photographs are attached. I shall be grateful to you."
+      },
+      {
+        "type": "text",
+        "text": "Yours faithfully,\n{name}\nCNIC: {cnic}\nMobile: {phone}\nDate: {today}"
+      }
+    ],
+    "ur": [
+      {
+        "type": "text",
+        "text": "بخدمت {recipient}\n{office}"
+      },
+      {
+        "type": "subject",
+        "text": "عنوان: درخواست برائے پولیس کریکٹر سرٹیفکیٹ"
+      },
+      {
+        "type": "text",
+        "text": "جنابِ عالی!"
+      },
+      {
+        "type": "paragraph",
+        "text": "گزارش ہے کہ میں {name} {relation} {father_name}، شناختی کارڈ نمبر {cnic}، ساکن {address} ہوں۔ مجھے {purpose} کے لیے پولیس کریکٹر سرٹیفکیٹ درکار ہے۔ میرے خلاف کبھی کوئی مقدمہ درج نہیں ہوا اور نہ ہی میرا کوئی مجرمانہ ریکارڈ ہے۔"
+      },
+      {
+        "type": "paragraph",
+        "text": "لہٰذا آپ سے التماس ہے کہ میرے ریکارڈ کی تصدیق کر کے مجھے کریکٹر سرٹیفکیٹ جاری کیا جائے۔ شناختی کارڈ کی نقل اور تصاویر منسلک ہیں۔ آپ کی عین نوازش ہوگی۔"
+      },
+      {
+        "type": "text",
+        "text": "{relation:son=العارض|*=العارضہ}\n{name}\nشناختی کارڈ نمبر: {cnic}\nموبائل نمبر: {phone}\nتاریخ: {today}"
+      }
+    ]
+  }
+}

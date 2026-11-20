@@ -1,0 +1,276 @@
+{
+  "id": "police_lost_report",
+  "title": {
+    "en": "Lost CNIC / Mobile Report",
+    "ur": "گمشدہ شناختی کارڈ / موبائل کی رپورٹ"
+  },
+  "fields": [
+    {
+      "key": "police_station",
+      "type": "text",
+      "label": {
+        "en": "Police station name",
+        "ur": "تھانے کا نام"
+      },
+      "hint": {
+        "en": "Model Town",
+        "ur": "ماڈل ٹاؤن"
+      }
+    },
+    {
+      "key": "city",
+      "type": "text",
+      "label": {
+        "en": "City",
+        "ur": "شہر"
+      },
+      "profile": "city"
+    },
+    {
+      "key": "name",
+      "type": "text",
+      "label": {
+        "en": "Your full name",
+        "ur": "آپ کا پورا نام"
+      },
+      "profile": "name"
+    },
+    {
+      "key": "relation",
+      "type": "dropdown",
+      "label": {
+        "en": "You are",
+        "ur": "آپ"
+      },
+      "options": [
+        {
+          "value": "son",
+          "label": {
+            "en": "Son of",
+            "ur": "ولد"
+          },
+          "text": {
+            "en": "son of",
+            "ur": "ولد"
+          }
+        },
+        {
+          "value": "daughter",
+          "label": {
+            "en": "Daughter of",
+            "ur": "دختر"
+          },
+          "text": {
+            "en": "daughter of",
+            "ur": "دختر"
+          }
+        },
+        {
+          "value": "wife",
+          "label": {
+            "en": "Wife of",
+            "ur": "زوجہ"
+          },
+          "text": {
+            "en": "wife of",
+            "ur": "زوجہ"
+          }
+        }
+      ],
+      "default": "son"
+    },
+    {
+      "key": "father_name",
+      "type": "text",
+      "label": {
+        "en": "Father's / husband's name",
+        "ur": "والد / شوہر کا نام"
+      },
+      "profile": "father_name"
+    },
+    {
+      "key": "cnic",
+      "type": "cnic",
+      "label": {
+        "en": "Your CNIC number",
+        "ur": "آپ کا شناختی کارڈ نمبر"
+      },
+      "profile": "cnic"
+    },
+    {
+      "key": "address",
+      "type": "multiline",
+      "label": {
+        "en": "Your address",
+        "ur": "آپ کا پتہ"
+      },
+      "profile": "address"
+    },
+    {
+      "key": "phone",
+      "type": "phone",
+      "label": {
+        "en": "Mobile number",
+        "ur": "موبائل نمبر"
+      },
+      "profile": "phone"
+    },
+    {
+      "key": "item",
+      "type": "dropdown",
+      "label": {
+        "en": "What was lost?",
+        "ur": "کیا گم ہوا؟"
+      },
+      "options": [
+        {
+          "value": "cnic",
+          "label": {
+            "en": "CNIC",
+            "ur": "شناختی کارڈ"
+          },
+          "text": {
+            "en": "CNIC (National Identity Card)",
+            "ur": "قومی شناختی کارڈ"
+          }
+        },
+        {
+          "value": "mobile",
+          "label": {
+            "en": "Mobile phone",
+            "ur": "موبائل فون"
+          },
+          "text": {
+            "en": "mobile phone",
+            "ur": "موبائل فون"
+          }
+        },
+        {
+          "value": "both",
+          "label": {
+            "en": "CNIC and mobile",
+            "ur": "شناختی کارڈ اور موبائل"
+          },
+          "text": {
+            "en": "CNIC and mobile phone",
+            "ur": "شناختی کارڈ اور موبائل فون"
+          }
+        },
+        {
+          "value": "documents",
+          "label": {
+            "en": "Important documents",
+            "ur": "اہم کاغذات"
+          },
+          "text": {
+            "en": "important documents",
+            "ur": "اہم کاغذات"
+          }
+        },
+        {
+          "value": "wallet",
+          "label": {
+            "en": "Wallet",
+            "ur": "بٹوہ"
+          },
+          "text": {
+            "en": "wallet",
+            "ur": "بٹوہ"
+          }
+        }
+      ],
+      "default": "cnic"
+    },
+    {
+      "key": "lost_date",
+      "type": "date",
+      "label": {
+        "en": "Date it was lost",
+        "ur": "گم ہونے کی تاریخ"
+      }
+    },
+    {
+      "key": "lost_place",
+      "type": "text",
+      "label": {
+        "en": "Place where it was lost",
+        "ur": "گم ہونے کی جگہ"
+      },
+      "hint": {
+        "en": "Saddar Bazaar",
+        "ur": "صدر بازار"
+      }
+    },
+    {
+      "key": "item_details",
+      "type": "text",
+      "label": {
+        "en": "Details (mobile model, IMEI, document number)",
+        "ur": "تفصیل (موبائل ماڈل، آئی ایم ای آئی، کاغذ کا نمبر)"
+      },
+      "required": false
+    }
+  ],
+  "letter": {
+    "en": [
+      {
+        "type": "text",
+        "text": "To\nThe Station House Officer (SHO),\nPolice Station {police_station},\n{city}."
+      },
+      {
+        "type": "subject",
+        "text": "Subject: Report of Lost {item}"
+      },
+      {
+        "type": "text",
+        "text": "Respected Sir,"
+      },
+      {
+        "type": "paragraph",
+        "text": "I, {name}, {relation} {father_name}, holder of CNIC No. {cnic}, resident of {address}, respectfully state that my {item} {item:documents=were|both=were|*=was} lost on {lost_date} near {lost_place}. Despite my best efforts, I could not find {item:documents=them|both=them|*=it}."
+      },
+      {
+        "type": "text",
+        "text": "Details: {item_details}"
+      },
+      {
+        "type": "paragraph",
+        "text": "I request you to kindly record this report so that it cannot be misused and I can apply for a replacement. I shall be grateful to you."
+      },
+      {
+        "type": "text",
+        "text": "Yours faithfully,\n{name}\nCNIC: {cnic}\nMobile: {phone}\nDate: {today}"
+      }
+    ],
+    "ur": [
+      {
+        "type": "text",
+        "text": "بخدمت جناب ایس ایچ او صاحب\nتھانہ {police_station}\n{city}"
+      },
+      {
+        "type": "subject",
+        "text": "عنوان: {item} کی گمشدگی کی رپورٹ"
+      },
+      {
+        "type": "text",
+        "text": "جنابِ عالی!"
+      },
+      {
+        "type": "paragraph",
+        "text": "گزارش ہے کہ میں {name} {relation} {father_name}، شناختی کارڈ نمبر {cnic}، ساکن {address} ہوں۔ مورخہ {lost_date} کو {item:documents=میرے اہم کاغذات گم ہو گئے|both=میرا شناختی کارڈ اور موبائل فون گم ہو گئے|*=میرا {item} گم ہو گیا}۔ گم ہونے کی جگہ: {lost_place}۔ تلاشِ بسیار کے باوجود کچھ پتہ نہیں چل سکا۔"
+      },
+      {
+        "type": "text",
+        "text": "تفصیل: {item_details}"
+      },
+      {
+        "type": "paragraph",
+        "text": "لہٰذا آپ سے التماس ہے کہ اس گمشدگی کی رپورٹ درج کی جائے تاکہ اس کا غلط استعمال نہ ہو سکے اور میں نئے کے لیے درخواست دے سکوں۔ آپ کی عین نوازش ہوگی۔"
+      },
+      {
+        "type": "text",
+        "text": "{relation:son=العارض|*=العارضہ}\n{name}\nشناختی کارڈ نمبر: {cnic}\nموبائل نمبر: {phone}\nتاریخ: {today}"
+      }
+    ]
+  }
+}

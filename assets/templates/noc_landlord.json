@@ -1,0 +1,181 @@
+{
+  "id": "noc_landlord",
+  "title": {
+    "en": "NOC from Landlord",
+    "ur": "مالک مکان سے این او سی"
+  },
+  "fields": [
+    {
+      "key": "landlord_name",
+      "type": "text",
+      "label": {
+        "en": "Landlord's name",
+        "ur": "مالک مکان کا نام"
+      }
+    },
+    {
+      "key": "property_address",
+      "type": "multiline",
+      "label": {
+        "en": "Address of the rented house",
+        "ur": "کرائے کے مکان کا پتہ"
+      },
+      "profile": "address"
+    },
+    {
+      "key": "tenancy_date",
+      "type": "date",
+      "label": {
+        "en": "Living there since",
+        "ur": "کب سے رہائش ہے"
+      }
+    },
+    {
+      "key": "purpose",
+      "type": "dropdown",
+      "label": {
+        "en": "NOC needed for",
+        "ur": "این او سی کس لیے"
+      },
+      "options": [
+        {
+          "value": "electricity",
+          "label": {
+            "en": "Electricity meter",
+            "ur": "بجلی کا میٹر"
+          },
+          "text": {
+            "en": "to apply for a new electricity meter in my name",
+            "ur": "اپنے نام پر بجلی کا نیا میٹر لگوانے"
+          }
+        },
+        {
+          "value": "gas",
+          "label": {
+            "en": "Gas connection",
+            "ur": "گیس کنکشن"
+          },
+          "text": {
+            "en": "to apply for a gas connection",
+            "ur": "گیس کا کنکشن لگوانے"
+          }
+        },
+        {
+          "value": "internet",
+          "label": {
+            "en": "Internet / phone",
+            "ur": "انٹرنیٹ / فون"
+          },
+          "text": {
+            "en": "to get an internet or telephone connection",
+            "ur": "انٹرنیٹ یا ٹیلی فون کنکشن لگوانے"
+          }
+        },
+        {
+          "value": "business",
+          "label": {
+            "en": "Business registration",
+            "ur": "کاروبار کی رجسٹریشن"
+          },
+          "text": {
+            "en": "to register my business at this address",
+            "ur": "اس پتے پر اپنا کاروبار رجسٹر کروانے"
+          }
+        },
+        {
+          "value": "address_proof",
+          "label": {
+            "en": "Proof of address",
+            "ur": "رہائش کا ثبوت"
+          },
+          "text": {
+            "en": "as proof of my residential address",
+            "ur": "اپنی رہائش کے ثبوت"
+          }
+        }
+      ],
+      "default": "electricity"
+    },
+    {
+      "key": "name",
+      "type": "text",
+      "label": {
+        "en": "Your full name",
+        "ur": "آپ کا پورا نام"
+      },
+      "profile": "name"
+    },
+    {
+      "key": "cnic",
+      "type": "cnic",
+      "label": {
+        "en": "Your CNIC number",
+        "ur": "آپ کا شناختی کارڈ نمبر"
+      },
+      "profile": "cnic"
+    },
+    {
+      "key": "phone",
+      "type": "phone",
+      "label": {
+        "en": "Mobile number",
+        "ur": "موبائل نمبر"
+      },
+      "profile": "phone"
+    }
+  ],
+  "letter": {
+    "en": [
+      {
+        "type": "text",
+        "text": "To\n{landlord_name},\nOwner of the house at {property_address}."
+      },
+      {
+        "type": "subject",
+        "text": "Subject: Request for No Objection Certificate (NOC)"
+      },
+      {
+        "type": "text",
+        "text": "Dear Sir/Madam,"
+      },
+      {
+        "type": "paragraph",
+        "text": "I have been living in your house at {property_address} as a tenant since {tenancy_date}. I need a No Objection Certificate (NOC) from you {purpose}."
+      },
+      {
+        "type": "paragraph",
+        "text": "Kindly sign and give me the NOC so that I can complete this work. I shall be grateful to you."
+      },
+      {
+        "type": "text",
+        "text": "Yours sincerely,\n{name}\nCNIC: {cnic}\nMobile: {phone}\nDate: {today}"
+      }
+    ],
+    "ur": [
+      {
+        "type": "text",
+        "text": "بخدمت جناب {landlord_name}\nمالک مکان، {property_address}"
+      },
+      {
+        "type": "subject",
+        "text": "عنوان: درخواست برائے عدم اعتراض سرٹیفکیٹ (این او سی)"
+      },
+      {
+        "type": "text",
+        "text": "محترم!"
+      },
+      {
+        "type": "paragraph",
+        "text": "گزارش ہے کہ میں مورخہ {tenancy_date} سے {property_address} پر واقع آپ کے مکان میں بطور کرایہ دار مقیم ہوں۔ مجھے {purpose} کے لیے آپ کی جانب سے عدم اعتراض سرٹیفکیٹ (این او سی) درکار ہے۔"
+      },
+      {
+        "type": "paragraph",
+        "text": "لہٰذا آپ سے گزارش ہے کہ این او سی پر دستخط کر کے عنایت فرمائیں تاکہ میں یہ کام مکمل کر سکوں۔ آپ کی مہربانی ہوگی۔"
+      },
+      {
+        "type": "text",
+        "text": "فقط\n{name}\nشناختی کارڈ نمبر: {cnic}\nموبائل نمبر: {phone}\nتاریخ: {today}"
+      }
+    ]
+  }
+}

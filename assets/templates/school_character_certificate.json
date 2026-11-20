@@ -1,0 +1,195 @@
+{
+  "id": "school_character_certificate",
+  "title": {
+    "en": "Character Certificate (School)",
+    "ur": "کریکٹر سرٹیفکیٹ (سکول)"
+  },
+  "fields": [
+    {
+      "key": "recipient",
+      "type": "dropdown",
+      "label": {
+        "en": "Application to",
+        "ur": "درخواست کس کے نام"
+      },
+      "options": [
+        {
+          "value": "principal",
+          "label": {
+            "en": "Principal",
+            "ur": "پرنسپل"
+          },
+          "text": {
+            "en": "The Principal",
+            "ur": "جناب پرنسپل صاحب"
+          }
+        },
+        {
+          "value": "headmaster",
+          "label": {
+            "en": "Headmaster",
+            "ur": "ہیڈ ماسٹر"
+          },
+          "text": {
+            "en": "The Headmaster",
+            "ur": "جناب ہیڈ ماسٹر صاحب"
+          }
+        },
+        {
+          "value": "headmistress",
+          "label": {
+            "en": "Headmistress",
+            "ur": "ہیڈ مسٹریس"
+          },
+          "text": {
+            "en": "The Headmistress",
+            "ur": "محترمہ ہیڈ مسٹریس صاحبہ"
+          }
+        }
+      ],
+      "default": "principal"
+    },
+    {
+      "key": "school",
+      "type": "text",
+      "label": {
+        "en": "School name",
+        "ur": "سکول کا نام"
+      },
+      "hint": {
+        "en": "Govt. High School No. 1",
+        "ur": "گورنمنٹ ہائی سکول نمبر 1"
+      }
+    },
+    {
+      "key": "city",
+      "type": "text",
+      "label": {
+        "en": "City",
+        "ur": "شہر"
+      },
+      "profile": "city"
+    },
+    {
+      "key": "name",
+      "type": "text",
+      "label": {
+        "en": "Student's name",
+        "ur": "طالب علم کا نام"
+      },
+      "profile": "name"
+    },
+    {
+      "key": "gender",
+      "type": "dropdown",
+      "label": {
+        "en": "Student is a",
+        "ur": "طالب علم"
+      },
+      "options": [
+        {
+          "value": "boy",
+          "label": {
+            "en": "Boy",
+            "ur": "لڑکا"
+          }
+        },
+        {
+          "value": "girl",
+          "label": {
+            "en": "Girl",
+            "ur": "لڑکی"
+          }
+        }
+      ],
+      "default": "boy"
+    },
+    {
+      "key": "class",
+      "type": "text",
+      "label": {
+        "en": "Class",
+        "ur": "جماعت"
+      },
+      "hint": {
+        "en": "8th B",
+        "ur": "ہشتم ب"
+      }
+    },
+    {
+      "key": "purpose",
+      "type": "text",
+      "label": {
+        "en": "Why do you need it?",
+        "ur": "کس مقصد کے لیے چاہیے؟"
+      },
+      "hint": {
+        "en": "admission in college",
+        "ur": "کالج میں داخلہ"
+      }
+    },
+    {
+      "key": "roll_no",
+      "type": "text",
+      "label": {
+        "en": "Roll number",
+        "ur": "رول نمبر"
+      },
+      "required": false
+    }
+  ],
+  "letter": {
+    "en": [
+      {
+        "type": "text",
+        "text": "To\n{recipient},\n{school},\n{city}."
+      },
+      {
+        "type": "subject",
+        "text": "Subject: Application for Character Certificate"
+      },
+      {
+        "type": "text",
+        "text": "{recipient:headmistress=Respected Madam,|*=Respected Sir/Madam,}"
+      },
+      {
+        "type": "paragraph",
+        "text": "With due respect, I beg to state that I am a student of class {class} in your school. I need a Character Certificate for {purpose}."
+      },
+      {
+        "type": "paragraph",
+        "text": "Kindly issue me a Character Certificate at your earliest. I shall be very thankful to you."
+      },
+      {
+        "type": "text",
+        "text": "Yours obediently,\n{name}\nClass: {class}\nRoll No: {roll_no}\nDate: {today}"
+      }
+    ],
+    "ur": [
+      {
+        "type": "text",
+        "text": "بخدمت {recipient}\n{school}\n{city}"
+      },
+      {
+        "type": "subject",
+        "text": "عنوان: درخواست برائے کریکٹر سرٹیفکیٹ"
+      },
+      {
+        "type": "text",
+        "text": "{recipient:headmistress=محترمہ!|*=جنابِ عالی!}"
+      },
+      {
+        "type": "paragraph",
+        "text": "گزارش ہے کہ میں آپ کے سکول میں جماعت {class} میں زیرِ تعلیم ہوں۔ مجھے {purpose} کے لیے کریکٹر سرٹیفکیٹ درکار ہے۔"
+      },
+      {
+        "type": "paragraph",
+        "text": "لہٰذا آپ سے التماس ہے کہ مجھے کریکٹر سرٹیفکیٹ جلد از جلد جاری کیا جائے۔ آپ کی عین نوازش ہوگی۔"
+      },
+      {
+        "type": "text",
+        "text": "{gender:boy=آپ کا فرمانبردار شاگرد|girl=آپ کی فرمانبردار شاگرد}\nنام: {name}\nجماعت: {class}\nرول نمبر: {roll_no}\nتاریخ: {today}"
+      }
+    ]
+  }
+}

@@ -1,0 +1,179 @@
+{
+  "id": "bank_atm_block",
+  "title": {
+    "en": "Block ATM Card",
+    "ur": "اے ٹی ایم کارڈ بلاک کروانا"
+  },
+  "fields": [
+    {
+      "key": "bank_name",
+      "type": "text",
+      "label": {
+        "en": "Bank name",
+        "ur": "بینک کا نام"
+      },
+      "hint": {
+        "en": "Habib Bank Limited",
+        "ur": "حبیب بینک لمیٹڈ"
+      }
+    },
+    {
+      "key": "branch",
+      "type": "text",
+      "label": {
+        "en": "Branch name and city",
+        "ur": "برانچ کا نام اور شہر"
+      },
+      "hint": {
+        "en": "Mall Road Branch, Lahore",
+        "ur": "مال روڈ برانچ، لاہور"
+      }
+    },
+    {
+      "key": "account_no",
+      "type": "text",
+      "label": {
+        "en": "Account number / IBAN",
+        "ur": "اکاؤنٹ نمبر / آئی بین"
+      }
+    },
+    {
+      "key": "reason",
+      "type": "dropdown",
+      "label": {
+        "en": "What happened?",
+        "ur": "کیا ہوا؟"
+      },
+      "options": [
+        {
+          "value": "lost",
+          "label": {
+            "en": "Card lost",
+            "ur": "کارڈ گم ہو گیا"
+          }
+        },
+        {
+          "value": "stolen",
+          "label": {
+            "en": "Card stolen",
+            "ur": "کارڈ چوری ہو گیا"
+          }
+        },
+        {
+          "value": "misuse",
+          "label": {
+            "en": "Unknown transactions",
+            "ur": "نامعلوم ٹرانزیکشنز"
+          }
+        }
+      ],
+      "default": "lost"
+    },
+    {
+      "key": "incident_date",
+      "type": "date",
+      "label": {
+        "en": "When did it happen?",
+        "ur": "یہ کب ہوا؟"
+      }
+    },
+    {
+      "key": "card_last4",
+      "type": "number",
+      "label": {
+        "en": "Last 4 digits of card",
+        "ur": "کارڈ کے آخری 4 ہندسے"
+      },
+      "required": false
+    },
+    {
+      "key": "name",
+      "type": "text",
+      "label": {
+        "en": "Your full name",
+        "ur": "آپ کا پورا نام"
+      },
+      "profile": "name"
+    },
+    {
+      "key": "cnic",
+      "type": "cnic",
+      "label": {
+        "en": "Your CNIC number",
+        "ur": "آپ کا شناختی کارڈ نمبر"
+      },
+      "profile": "cnic"
+    },
+    {
+      "key": "phone",
+      "type": "phone",
+      "label": {
+        "en": "Mobile number",
+        "ur": "موبائل نمبر"
+      },
+      "profile": "phone"
+    }
+  ],
+  "letter": {
+    "en": [
+      {
+        "type": "text",
+        "text": "To\nThe Branch Manager,\n{bank_name},\n{branch}."
+      },
+      {
+        "type": "subject",
+        "text": "Subject: Request to Block ATM / Debit Card"
+      },
+      {
+        "type": "text",
+        "text": "Respected Sir/Madam,"
+      },
+      {
+        "type": "paragraph",
+        "text": "I have an account (No. {account_no}) in your branch. I wish to inform you that {reason:lost=my ATM/debit card was lost on {incident_date}|stolen=my ATM/debit card was stolen on {incident_date}|misuse=I noticed transactions on {incident_date} that I did not make, and I fear that my ATM/debit card is being misused}."
+      },
+      {
+        "type": "text",
+        "text": "Card number (last 4 digits): {card_last4}"
+      },
+      {
+        "type": "paragraph",
+        "text": "Kindly block my card immediately so that no one can misuse it, and issue me a new card. I shall not be responsible for any transaction made with this card after {incident_date}."
+      },
+      {
+        "type": "text",
+        "text": "Yours faithfully,\n{name}\nCNIC: {cnic}\nAccount No: {account_no}\nMobile: {phone}\nDate: {today}"
+      }
+    ],
+    "ur": [
+      {
+        "type": "text",
+        "text": "بخدمت جناب برانچ منیجر صاحب\n{bank_name}\n{branch}"
+      },
+      {
+        "type": "subject",
+        "text": "عنوان: درخواست برائے اے ٹی ایم / ڈیبٹ کارڈ بلاک کروانا"
+      },
+      {
+        "type": "text",
+        "text": "جنابِ عالی!"
+      },
+      {
+        "type": "paragraph",
+        "text": "گزارش ہے کہ آپ کی برانچ میں میرا اکاؤنٹ نمبر {account_no} ہے۔ آپ کو مطلع کیا جاتا ہے کہ {reason:lost=میرا اے ٹی ایم / ڈیبٹ کارڈ مورخہ {incident_date} کو گم ہو گیا ہے|stolen=میرا اے ٹی ایم / ڈیبٹ کارڈ مورخہ {incident_date} کو چوری ہو گیا ہے|misuse=مورخہ {incident_date} کو میرے اکاؤنٹ سے ایسی ٹرانزیکشنز ہوئیں جو میں نے نہیں کیں، اس لیے مجھے کارڈ کے غلط استعمال کا خدشہ ہے}۔"
+      },
+      {
+        "type": "text",
+        "text": "کارڈ نمبر (آخری 4 ہندسے): {card_last4}"
+      },
+      {
+        "type": "paragraph",
+        "text": "لہٰذا آپ سے التماس ہے کہ میرا کارڈ فوری طور پر بلاک کیا جائے تاکہ کوئی اس کا غلط استعمال نہ کر سکے، اور مجھے نیا کارڈ جاری کیا جائے۔ مورخہ {incident_date} کے بعد اس کارڈ سے کی گئی کسی بھی ٹرانزیکشن کی ذمہ داری مجھ پر نہیں ہوگی۔"
+      },
+      {
+        "type": "text",
+        "text": "فقط\n{name}\nشناختی کارڈ نمبر: {cnic}\nاکاؤنٹ نمبر: {account_no}\nموبائل نمبر: {phone}\nتاریخ: {today}"
+      }
+    ]
+  }
+}

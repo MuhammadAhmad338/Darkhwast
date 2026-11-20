@@ -1,0 +1,232 @@
+{
+  "id": "affidavit_general",
+  "title": {
+    "en": "General Affidavit",
+    "ur": "عام بیانِ حلفی"
+  },
+  "fields": [
+    {
+      "key": "name",
+      "type": "text",
+      "label": {
+        "en": "Your full name",
+        "ur": "آپ کا پورا نام"
+      },
+      "profile": "name"
+    },
+    {
+      "key": "relation",
+      "type": "dropdown",
+      "label": {
+        "en": "You are",
+        "ur": "آپ"
+      },
+      "options": [
+        {
+          "value": "son",
+          "label": {
+            "en": "Son of",
+            "ur": "ولد"
+          },
+          "text": {
+            "en": "son of",
+            "ur": "ولد"
+          }
+        },
+        {
+          "value": "daughter",
+          "label": {
+            "en": "Daughter of",
+            "ur": "دختر"
+          },
+          "text": {
+            "en": "daughter of",
+            "ur": "دختر"
+          }
+        },
+        {
+          "value": "wife",
+          "label": {
+            "en": "Wife of",
+            "ur": "زوجہ"
+          },
+          "text": {
+            "en": "wife of",
+            "ur": "زوجہ"
+          }
+        }
+      ],
+      "default": "son"
+    },
+    {
+      "key": "father_name",
+      "type": "text",
+      "label": {
+        "en": "Father's / husband's name",
+        "ur": "والد / شوہر کا نام"
+      },
+      "profile": "father_name"
+    },
+    {
+      "key": "cnic",
+      "type": "cnic",
+      "label": {
+        "en": "Your CNIC number",
+        "ur": "آپ کا شناختی کارڈ نمبر"
+      },
+      "profile": "cnic"
+    },
+    {
+      "key": "address",
+      "type": "multiline",
+      "label": {
+        "en": "Your address",
+        "ur": "آپ کا پتہ"
+      },
+      "profile": "address"
+    },
+    {
+      "key": "purpose",
+      "type": "text",
+      "label": {
+        "en": "Purpose of this affidavit",
+        "ur": "بیانِ حلفی کا مقصد"
+      },
+      "hint": {
+        "en": "submission to the passport office",
+        "ur": "پاسپورٹ آفس میں جمع کروانے"
+      }
+    },
+    {
+      "key": "statement1",
+      "type": "multiline",
+      "label": {
+        "en": "What do you declare? (statement 1)",
+        "ur": "آپ کیا اقرار کرتے ہیں؟ (بیان 1)"
+      },
+      "hint": {
+        "en": "I have been living at the above address since 2015",
+        "ur": "میں 2015 سے مندرجہ بالا پتے پر مقیم ہوں"
+      }
+    },
+    {
+      "key": "statement2",
+      "type": "multiline",
+      "label": {
+        "en": "Statement 2",
+        "ur": "بیان 2"
+      },
+      "required": false
+    },
+    {
+      "key": "statement3",
+      "type": "multiline",
+      "label": {
+        "en": "Statement 3",
+        "ur": "بیان 3"
+      },
+      "required": false
+    },
+    {
+      "key": "city",
+      "type": "text",
+      "label": {
+        "en": "City",
+        "ur": "شہر"
+      },
+      "profile": "city"
+    }
+  ],
+  "letter": {
+    "en": [
+      {
+        "type": "note",
+        "text": "To be printed on stamp paper of the required value and attested by an Oath Commissioner / Notary Public."
+      },
+      {
+        "type": "heading",
+        "text": "AFFIDAVIT"
+      },
+      {
+        "type": "text",
+        "text": "(General)",
+        "align": "center"
+      },
+      {
+        "type": "paragraph",
+        "text": "I, {name}, {relation} {father_name}, holder of CNIC No. {cnic}, resident of {address}, do hereby solemnly affirm and declare as under:"
+      },
+      {
+        "type": "numbered",
+        "items": [
+          "That {statement1}",
+          "That {statement2}",
+          "That {statement3}",
+          "That this affidavit is being made for {purpose}.",
+          "That whatever has been stated above is true and correct to the best of my knowledge and belief."
+        ]
+      },
+      {
+        "type": "signature",
+        "text": "DEPONENT\n{name}\nCNIC: {cnic}"
+      },
+      {
+        "type": "heading",
+        "text": "VERIFICATION"
+      },
+      {
+        "type": "paragraph",
+        "text": "Verified on oath at {city} on {today} that the contents of the above affidavit are true and correct to the best of my knowledge and belief, and nothing has been concealed therein."
+      },
+      {
+        "type": "signature",
+        "text": "DEPONENT"
+      }
+    ],
+    "ur": [
+      {
+        "type": "note",
+        "text": "یہ بیانِ حلفی مطلوبہ مالیت کے اشٹام پیپر پر تحریر کر کے اوتھ کمشنر / نوٹری پبلک سے تصدیق کروایا جائے۔"
+      },
+      {
+        "type": "heading",
+        "text": "بیانِ حلفی"
+      },
+      {
+        "type": "text",
+        "text": "(عمومی)",
+        "align": "center"
+      },
+      {
+        "type": "paragraph",
+        "text": "منکہ {name} {relation} {father_name}، شناختی کارڈ نمبر {cnic}، ساکن {address}، حلفاً اقرار {relation:son=کرتا|*=کرتی} ہوں کہ:"
+      },
+      {
+        "type": "numbered",
+        "items": [
+          "یہ کہ {statement1}",
+          "یہ کہ {statement2}",
+          "یہ کہ {statement3}",
+          "یہ کہ یہ بیانِ حلفی {purpose} کے لیے دیا جا رہا ہے۔",
+          "یہ کہ میرا مندرجہ بالا بیان میرے علم و یقین کے مطابق درست ہے۔"
+        ]
+      },
+      {
+        "type": "signature",
+        "text": "حلف کنندہ\n{name}\nشناختی کارڈ نمبر: {cnic}"
+      },
+      {
+        "type": "heading",
+        "text": "تصدیق"
+      },
+      {
+        "type": "paragraph",
+        "text": "تصدیق کی جاتی ہے کہ مندرجہ بالا بیانِ حلفی میرے علم و یقین کے مطابق درست ہے اور اس میں کوئی بات پوشیدہ نہیں رکھی گئی۔ آج مورخہ {today} کو بمقام {city} تصدیق کیا گیا۔"
+      },
+      {
+        "type": "signature",
+        "text": "حلف کنندہ"
+      }
+    ]
+  }
+}

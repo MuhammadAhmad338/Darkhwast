@@ -1,0 +1,311 @@
+{
+  "id": "leave_marriage",
+  "title": {
+    "en": "Marriage Leave",
+    "ur": "شادی کی چھٹی"
+  },
+  "fields": [
+    {
+      "key": "applicant",
+      "type": "dropdown",
+      "label": {
+        "en": "You are a",
+        "ur": "آپ"
+      },
+      "options": [
+        {
+          "value": "student",
+          "label": {
+            "en": "Student",
+            "ur": "طالب علم"
+          }
+        },
+        {
+          "value": "employee",
+          "label": {
+            "en": "Office employee",
+            "ur": "ملازم"
+          }
+        }
+      ],
+      "default": "student"
+    },
+    {
+      "key": "recipient",
+      "type": "dropdown",
+      "label": {
+        "en": "Application to",
+        "ur": "درخواست کس کے نام"
+      },
+      "options": [
+        {
+          "value": "principal",
+          "label": {
+            "en": "Principal",
+            "ur": "پرنسپل"
+          },
+          "text": {
+            "en": "The Principal",
+            "ur": "جناب پرنسپل صاحب"
+          }
+        },
+        {
+          "value": "headmaster",
+          "label": {
+            "en": "Headmaster",
+            "ur": "ہیڈ ماسٹر"
+          },
+          "text": {
+            "en": "The Headmaster",
+            "ur": "جناب ہیڈ ماسٹر صاحب"
+          }
+        },
+        {
+          "value": "headmistress",
+          "label": {
+            "en": "Headmistress",
+            "ur": "ہیڈ مسٹریس"
+          },
+          "text": {
+            "en": "The Headmistress",
+            "ur": "محترمہ ہیڈ مسٹریس صاحبہ"
+          }
+        },
+        {
+          "value": "class_teacher",
+          "label": {
+            "en": "Class Teacher",
+            "ur": "کلاس ٹیچر"
+          },
+          "text": {
+            "en": "The Class Teacher",
+            "ur": "جناب کلاس ٹیچر صاحب"
+          }
+        },
+        {
+          "value": "manager",
+          "label": {
+            "en": "Manager",
+            "ur": "منیجر"
+          },
+          "text": {
+            "en": "The Manager",
+            "ur": "جناب منیجر صاحب"
+          }
+        },
+        {
+          "value": "hr_manager",
+          "label": {
+            "en": "HR Manager",
+            "ur": "ایچ آر منیجر"
+          },
+          "text": {
+            "en": "The HR Manager",
+            "ur": "جناب ایچ آر منیجر صاحب"
+          }
+        }
+      ],
+      "default": "principal"
+    },
+    {
+      "key": "institution",
+      "type": "text",
+      "label": {
+        "en": "School / office name",
+        "ur": "سکول / دفتر کا نام"
+      },
+      "hint": {
+        "en": "Govt. High School No. 1",
+        "ur": "گورنمنٹ ہائی سکول نمبر 1"
+      }
+    },
+    {
+      "key": "city",
+      "type": "text",
+      "label": {
+        "en": "City",
+        "ur": "شہر"
+      },
+      "profile": "city"
+    },
+    {
+      "key": "name",
+      "type": "text",
+      "label": {
+        "en": "Your full name",
+        "ur": "آپ کا پورا نام"
+      },
+      "profile": "name"
+    },
+    {
+      "key": "gender",
+      "type": "dropdown",
+      "label": {
+        "en": "You are a",
+        "ur": "آپ"
+      },
+      "options": [
+        {
+          "value": "male",
+          "label": {
+            "en": "Man",
+            "ur": "مرد"
+          }
+        },
+        {
+          "value": "female",
+          "label": {
+            "en": "Woman",
+            "ur": "خاتون"
+          }
+        }
+      ],
+      "default": "male"
+    },
+    {
+      "key": "role",
+      "type": "text",
+      "label": {
+        "en": "Class (student) or job title (employee)",
+        "ur": "جماعت (طالب علم) یا عہدہ (ملازم)"
+      },
+      "hint": {
+        "en": "8th B / Clerk",
+        "ur": "ہشتم ب / کلرک"
+      }
+    },
+    {
+      "key": "whose",
+      "type": "dropdown",
+      "label": {
+        "en": "Whose marriage?",
+        "ur": "کس کی شادی؟"
+      },
+      "options": [
+        {
+          "value": "own",
+          "label": {
+            "en": "My own",
+            "ur": "میری اپنی"
+          },
+          "text": {
+            "en": "my own marriage",
+            "ur": "میری اپنی شادی"
+          }
+        },
+        {
+          "value": "brother",
+          "label": {
+            "en": "My brother's",
+            "ur": "میرے بھائی کی"
+          },
+          "text": {
+            "en": "my brother's marriage",
+            "ur": "میرے بھائی کی شادی"
+          }
+        },
+        {
+          "value": "sister",
+          "label": {
+            "en": "My sister's",
+            "ur": "میری بہن کی"
+          },
+          "text": {
+            "en": "my sister's marriage",
+            "ur": "میری بہن کی شادی"
+          }
+        },
+        {
+          "value": "relative",
+          "label": {
+            "en": "A close relative's",
+            "ur": "قریبی عزیز کی"
+          },
+          "text": {
+            "en": "a close relative's marriage",
+            "ur": "ایک قریبی عزیز کی شادی"
+          }
+        }
+      ],
+      "default": "own"
+    },
+    {
+      "key": "wedding_date",
+      "type": "date",
+      "label": {
+        "en": "Wedding date",
+        "ur": "شادی کی تاریخ"
+      }
+    },
+    {
+      "key": "from_date",
+      "type": "date",
+      "label": {
+        "en": "Leave from",
+        "ur": "چھٹی کب سے"
+      }
+    },
+    {
+      "key": "to_date",
+      "type": "date",
+      "label": {
+        "en": "Leave until",
+        "ur": "چھٹی کب تک"
+      }
+    }
+  ],
+  "letter": {
+    "en": [
+      {
+        "type": "text",
+        "text": "To\n{recipient},\n{institution},\n{city}."
+      },
+      {
+        "type": "subject",
+        "text": "Subject: Application for Marriage Leave"
+      },
+      {
+        "type": "text",
+        "text": "{recipient:headmistress=Respected Madam,|*=Respected Sir/Madam,}"
+      },
+      {
+        "type": "paragraph",
+        "text": "With due respect, I beg to state that {applicant:student=I am a student of class {role} in your school|employee=I am working as {role} in your office}. I wish to inform you that {whose} is to take place on {wedding_date}. Due to the arrangements and ceremonies, I am unable to {applicant:student=attend school|employee=attend the office} during these days."
+      },
+      {
+        "type": "paragraph",
+        "text": "Kindly grant me leave from {from_date} to {to_date}. I shall be very thankful to you."
+      },
+      {
+        "type": "text",
+        "text": "Yours obediently,\n{name}\n{applicant:student=Class|employee=Designation}: {role}\nDate: {today}"
+      }
+    ],
+    "ur": [
+      {
+        "type": "text",
+        "text": "بخدمت {recipient}\n{institution}\n{city}"
+      },
+      {
+        "type": "subject",
+        "text": "عنوان: درخواست برائے رخصت (شادی)"
+      },
+      {
+        "type": "text",
+        "text": "{recipient:headmistress=محترمہ!|*=جنابِ عالی!}"
+      },
+      {
+        "type": "paragraph",
+        "text": "گزارش ہے کہ {applicant:student=میں آپ کے سکول میں جماعت {role} میں زیرِ تعلیم ہوں|employee=میں آپ کے ادارے میں بطور {role} فرائض انجام {gender:male=دے رہا|female=دے رہی} ہوں}۔ مورخہ {wedding_date} کو {whose} طے پائی ہے۔ شادی کے انتظامات اور تقریبات کی وجہ سے میں ان دنوں {applicant:student=سکول|employee=دفتر} حاضر ہونے سے قاصر ہوں۔"
+      },
+      {
+        "type": "paragraph",
+        "text": "لہٰذا آپ سے التماس ہے کہ مجھے مورخہ {from_date} سے {to_date} تک رخصت عطا فرمائی جائے۔ آپ کی عین نوازش ہوگی۔"
+      },
+      {
+        "type": "text",
+        "text": "{gender:male=العارض|female=العارضہ}\n{name}\n{applicant:student=جماعت|employee=عہدہ}: {role}\nتاریخ: {today}"
+      }
+    ]
+  }
+}

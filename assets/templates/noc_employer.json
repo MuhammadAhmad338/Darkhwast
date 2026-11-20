@@ -1,0 +1,260 @@
+{
+  "id": "noc_employer",
+  "title": {
+    "en": "NOC from Employer",
+    "ur": "دفتر سے این او سی"
+  },
+  "fields": [
+    {
+      "key": "recipient",
+      "type": "dropdown",
+      "label": {
+        "en": "Application to",
+        "ur": "درخواست کس کے نام"
+      },
+      "options": [
+        {
+          "value": "manager",
+          "label": {
+            "en": "Manager",
+            "ur": "منیجر"
+          },
+          "text": {
+            "en": "The Manager",
+            "ur": "جناب منیجر صاحب"
+          }
+        },
+        {
+          "value": "hr_manager",
+          "label": {
+            "en": "HR Manager",
+            "ur": "ایچ آر منیجر"
+          },
+          "text": {
+            "en": "The HR Manager",
+            "ur": "جناب ایچ آر منیجر صاحب"
+          }
+        },
+        {
+          "value": "director",
+          "label": {
+            "en": "Director",
+            "ur": "ڈائریکٹر"
+          },
+          "text": {
+            "en": "The Director",
+            "ur": "جناب ڈائریکٹر صاحب"
+          }
+        },
+        {
+          "value": "incharge",
+          "label": {
+            "en": "Officer In-charge",
+            "ur": "انچارج"
+          },
+          "text": {
+            "en": "The Officer In-charge",
+            "ur": "جناب انچارج صاحب"
+          }
+        }
+      ],
+      "default": "manager"
+    },
+    {
+      "key": "office",
+      "type": "text",
+      "label": {
+        "en": "Office / company name",
+        "ur": "دفتر / کمپنی کا نام"
+      },
+      "hint": {
+        "en": "ABC Traders",
+        "ur": "اے بی سی ٹریڈرز"
+      }
+    },
+    {
+      "key": "city",
+      "type": "text",
+      "label": {
+        "en": "City",
+        "ur": "شہر"
+      },
+      "profile": "city"
+    },
+    {
+      "key": "name",
+      "type": "text",
+      "label": {
+        "en": "Your full name",
+        "ur": "آپ کا پورا نام"
+      },
+      "profile": "name"
+    },
+    {
+      "key": "gender",
+      "type": "dropdown",
+      "label": {
+        "en": "You are a",
+        "ur": "آپ"
+      },
+      "options": [
+        {
+          "value": "male",
+          "label": {
+            "en": "Man",
+            "ur": "مرد"
+          }
+        },
+        {
+          "value": "female",
+          "label": {
+            "en": "Woman",
+            "ur": "خاتون"
+          }
+        }
+      ],
+      "default": "male"
+    },
+    {
+      "key": "designation",
+      "type": "text",
+      "label": {
+        "en": "Your job title",
+        "ur": "آپ کا عہدہ"
+      },
+      "hint": {
+        "en": "Clerk",
+        "ur": "کلرک"
+      }
+    },
+    {
+      "key": "employee_id",
+      "type": "text",
+      "label": {
+        "en": "Employee ID",
+        "ur": "ملازمت نمبر"
+      },
+      "required": false
+    },
+    {
+      "key": "purpose",
+      "type": "dropdown",
+      "label": {
+        "en": "NOC needed for",
+        "ur": "این او سی کس لیے"
+      },
+      "options": [
+        {
+          "value": "higher_studies",
+          "label": {
+            "en": "Higher studies",
+            "ur": "اعلیٰ تعلیم"
+          },
+          "text": {
+            "en": "to apply for higher studies",
+            "ur": "اعلیٰ تعلیم کے لیے درخواست دینے"
+          }
+        },
+        {
+          "value": "passport",
+          "label": {
+            "en": "Passport",
+            "ur": "پاسپورٹ"
+          },
+          "text": {
+            "en": "to apply for a passport",
+            "ur": "پاسپورٹ بنوانے"
+          }
+        },
+        {
+          "value": "visa",
+          "label": {
+            "en": "Visa / travel abroad",
+            "ur": "ویزا / بیرونِ ملک سفر"
+          },
+          "text": {
+            "en": "to apply for a visa to travel abroad",
+            "ur": "بیرونِ ملک سفر کا ویزا حاصل کرنے"
+          }
+        },
+        {
+          "value": "new_job",
+          "label": {
+            "en": "Another job",
+            "ur": "دوسری ملازمت"
+          },
+          "text": {
+            "en": "to apply for another job",
+            "ur": "دوسری ملازمت کے لیے درخواست دینے"
+          }
+        },
+        {
+          "value": "loan",
+          "label": {
+            "en": "Bank loan",
+            "ur": "بینک قرض"
+          },
+          "text": {
+            "en": "to apply for a bank loan",
+            "ur": "بینک سے قرض حاصل کرنے"
+          }
+        }
+      ],
+      "default": "higher_studies"
+    }
+  ],
+  "letter": {
+    "en": [
+      {
+        "type": "text",
+        "text": "To\n{recipient},\n{office},\n{city}."
+      },
+      {
+        "type": "subject",
+        "text": "Subject: Request for No Objection Certificate (NOC)"
+      },
+      {
+        "type": "text",
+        "text": "Respected Sir/Madam,"
+      },
+      {
+        "type": "paragraph",
+        "text": "With due respect, I beg to state that I am working as {designation} in your office. I need a No Objection Certificate (NOC) from the office {purpose}."
+      },
+      {
+        "type": "paragraph",
+        "text": "I assure you that this will not affect my official duties. Kindly issue me the NOC at your earliest. I shall be very thankful to you."
+      },
+      {
+        "type": "text",
+        "text": "Yours obediently,\n{name}\nDesignation: {designation}\nEmployee ID: {employee_id}\nDate: {today}"
+      }
+    ],
+    "ur": [
+      {
+        "type": "text",
+        "text": "بخدمت {recipient}\n{office}\n{city}"
+      },
+      {
+        "type": "subject",
+        "text": "عنوان: درخواست برائے عدم اعتراض سرٹیفکیٹ (این او سی)"
+      },
+      {
+        "type": "text",
+        "text": "جنابِ عالی!"
+      },
+      {
+        "type": "paragraph",
+        "text": "گزارش ہے کہ میں آپ کے ادارے میں بطور {designation} فرائض انجام {gender:male=دے رہا|female=دے رہی} ہوں۔ مجھے {purpose} کے لیے ادارے کی جانب سے عدم اعتراض سرٹیفکیٹ (این او سی) درکار ہے۔"
+      },
+      {
+        "type": "paragraph",
+        "text": "میں یقین {gender:male=دلاتا|female=دلاتی} ہوں کہ اس سے میرے دفتری فرائض متاثر نہیں ہوں گے۔ لہٰذا آپ سے التماس ہے کہ مجھے این او سی جلد از جلد جاری کیا جائے۔ آپ کی عین نوازش ہوگی۔"
+      },
+      {
+        "type": "text",
+        "text": "{gender:male=العارض|female=العارضہ}\n{name}\nعہدہ: {designation}\nملازمت نمبر: {employee_id}\nتاریخ: {today}"
+      }
+    ]
+  }
+}

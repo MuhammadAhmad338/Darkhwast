@@ -1,0 +1,270 @@
+{
+  "id": "complaint_water",
+  "title": {
+    "en": "Water / Sewerage Complaint",
+    "ur": "پانی / سیوریج کی شکایت"
+  },
+  "fields": [
+    {
+      "key": "authority",
+      "type": "dropdown",
+      "label": {
+        "en": "Water department",
+        "ur": "محکمہ"
+      },
+      "options": [
+        {
+          "value": "wasa",
+          "label": {
+            "en": "WASA",
+            "ur": "واسا"
+          },
+          "text": {
+            "en": "Water and Sanitation Agency (WASA)",
+            "ur": "واٹر اینڈ سینی ٹیشن ایجنسی (واسا)"
+          }
+        },
+        {
+          "value": "kwsc",
+          "label": {
+            "en": "Karachi Water Corporation",
+            "ur": "کراچی واٹر کارپوریشن"
+          },
+          "text": {
+            "en": "Karachi Water and Sewerage Corporation",
+            "ur": "کراچی واٹر اینڈ سیوریج کارپوریشن"
+          }
+        },
+        {
+          "value": "tma",
+          "label": {
+            "en": "Municipal Administration (TMA)",
+            "ur": "تحصیل میونسپل ایڈمنسٹریشن"
+          },
+          "text": {
+            "en": "Tehsil Municipal Administration",
+            "ur": "تحصیل میونسپل ایڈمنسٹریشن"
+          }
+        }
+      ],
+      "default": "wasa"
+    },
+    {
+      "key": "officer",
+      "type": "dropdown",
+      "label": {
+        "en": "Letter to",
+        "ur": "خط کس کے نام"
+      },
+      "options": [
+        {
+          "value": "xen",
+          "label": {
+            "en": "XEN (Executive Engineer)",
+            "ur": "ایکسین"
+          },
+          "text": {
+            "en": "The Executive Engineer (XEN)",
+            "ur": "جناب ایکسین صاحب"
+          }
+        },
+        {
+          "value": "sdo",
+          "label": {
+            "en": "SDO",
+            "ur": "ایس ڈی او"
+          },
+          "text": {
+            "en": "The Sub Divisional Officer (SDO)",
+            "ur": "جناب ایس ڈی او صاحب"
+          }
+        }
+      ],
+      "default": "xen"
+    },
+    {
+      "key": "office",
+      "type": "text",
+      "label": {
+        "en": "Office and city",
+        "ur": "دفتر اور شہر"
+      },
+      "hint": {
+        "en": "Gulberg Sub-division, Lahore",
+        "ur": "گلبرگ سب ڈویژن، لاہور"
+      }
+    },
+    {
+      "key": "problem",
+      "type": "dropdown",
+      "label": {
+        "en": "What is the problem?",
+        "ur": "مسئلہ کیا ہے؟"
+      },
+      "options": [
+        {
+          "value": "no_water",
+          "label": {
+            "en": "No water",
+            "ur": "پانی بند ہے"
+          },
+          "text": {
+            "en": "there is no water supply in our area",
+            "ur": "ہمارے علاقے میں پانی کی فراہمی بند ہے"
+          }
+        },
+        {
+          "value": "dirty_water",
+          "label": {
+            "en": "Dirty water",
+            "ur": "گندا پانی"
+          },
+          "text": {
+            "en": "the water supplied to our area is dirty and smells bad, which is causing illnesses",
+            "ur": "ہمارے علاقے میں فراہم کیا جانے والا پانی گندا اور بدبودار ہے جس سے بیماریاں پھیل رہی ہیں"
+          }
+        },
+        {
+          "value": "low_pressure",
+          "label": {
+            "en": "Low water pressure",
+            "ur": "پانی کا کم پریشر"
+          },
+          "text": {
+            "en": "the water pressure is so low that water does not reach our tanks",
+            "ur": "پانی کا پریشر اتنا کم ہے کہ پانی ٹینکیوں تک نہیں پہنچتا"
+          }
+        },
+        {
+          "value": "sewerage",
+          "label": {
+            "en": "Blocked sewerage",
+            "ur": "سیوریج بند ہے"
+          },
+          "text": {
+            "en": "the sewerage line in our street is blocked and dirty water is overflowing into the street",
+            "ur": "ہماری گلی میں سیوریج لائن بند ہے اور گندا پانی گلی میں پھیل رہا ہے"
+          }
+        },
+        {
+          "value": "pipe_leak",
+          "label": {
+            "en": "Leaking water pipe",
+            "ur": "پائپ لائن لیک ہے"
+          },
+          "text": {
+            "en": "the main water pipe in our street is leaking and clean water is being wasted",
+            "ur": "ہماری گلی میں پانی کی مرکزی پائپ لائن لیک ہو رہی ہے اور صاف پانی ضائع ہو رہا ہے"
+          }
+        }
+      ],
+      "default": "no_water"
+    },
+    {
+      "key": "since_date",
+      "type": "date",
+      "label": {
+        "en": "Since when?",
+        "ur": "مسئلہ کب سے ہے؟"
+      }
+    },
+    {
+      "key": "details",
+      "type": "multiline",
+      "label": {
+        "en": "Any other details",
+        "ur": "مزید تفصیل"
+      },
+      "required": false
+    },
+    {
+      "key": "name",
+      "type": "text",
+      "label": {
+        "en": "Your full name",
+        "ur": "آپ کا پورا نام"
+      },
+      "profile": "name"
+    },
+    {
+      "key": "address",
+      "type": "multiline",
+      "label": {
+        "en": "Your address",
+        "ur": "آپ کا پتہ"
+      },
+      "profile": "address"
+    },
+    {
+      "key": "phone",
+      "type": "phone",
+      "label": {
+        "en": "Mobile number",
+        "ur": "موبائل نمبر"
+      },
+      "profile": "phone"
+    }
+  ],
+  "letter": {
+    "en": [
+      {
+        "type": "text",
+        "text": "To\n{officer},\n{authority},\n{office}."
+      },
+      {
+        "type": "subject",
+        "text": "Subject: Complaint Regarding {problem:no_water=No Water Supply|dirty_water=Dirty Water Supply|low_pressure=Low Water Pressure|sewerage=Blocked Sewerage|pipe_leak=Leaking Water Pipe}"
+      },
+      {
+        "type": "text",
+        "text": "Respected Sir,"
+      },
+      {
+        "type": "paragraph",
+        "text": "I am a resident of {address}. I wish to bring to your kind notice that {problem}. This problem has continued since {since_date}, and the residents of the area are facing great difficulty."
+      },
+      {
+        "type": "paragraph",
+        "text": "{details}"
+      },
+      {
+        "type": "paragraph",
+        "text": "I request you to kindly look into this matter and take the necessary action at the earliest. I shall be grateful to you."
+      },
+      {
+        "type": "text",
+        "text": "Yours faithfully,\n{name}\nAddress: {address}\nMobile: {phone}\nDate: {today}"
+      }
+    ],
+    "ur": [
+      {
+        "type": "text",
+        "text": "بخدمت {officer}\n{authority}\n{office}"
+      },
+      {
+        "type": "subject",
+        "text": "عنوان: {problem:no_water=پانی کی عدم فراہمی|dirty_water=گندے پانی کی فراہمی|low_pressure=پانی کے کم پریشر|sewerage=سیوریج کی بندش|pipe_leak=پائپ لائن کے لیک ہونے} کے بارے میں شکایت"
+      },
+      {
+        "type": "text",
+        "text": "جنابِ عالی!"
+      },
+      {
+        "type": "paragraph",
+        "text": "گزارش ہے کہ میری رہائش {address} پر ہے۔ آپ کی توجہ اس جانب مبذول کرائی جاتی ہے کہ {problem}۔ یہ مسئلہ مورخہ {since_date} سے جاری ہے جس کی وجہ سے اہلِ علاقہ کو سخت پریشانی کا سامنا ہے۔"
+      },
+      {
+        "type": "paragraph",
+        "text": "{details}"
+      },
+      {
+        "type": "paragraph",
+        "text": "لہٰذا آپ سے التماس ہے کہ اس معاملے کا فوری نوٹس لیتے ہوئے ضروری کارروائی کی جائے۔ آپ کی عین نوازش ہوگی۔"
+      },
+      {
+        "type": "text",
+        "text": "فقط\n{name}\nپتہ: {address}\nموبائل نمبر: {phone}\nتاریخ: {today}"
+      }
+    ]
+  }
+}

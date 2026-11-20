@@ -1,0 +1,54 @@
+{
+  "id": "leave_sick_student",
+  "title": { "en": "Sick Leave (Student)", "ur": "بیماری کی چھٹی (طالب علم)" },
+  "fields": [
+    {
+      "key": "recipient",
+      "type": "dropdown",
+      "label": { "en": "Application to", "ur": "درخواست کس کے نام" },
+      "default": "principal",
+      "options": [
+        { "value": "principal", "label": { "en": "Principal", "ur": "پرنسپل" }, "text": { "en": "The Principal", "ur": "جناب پرنسپل صاحب" } },
+        { "value": "headmaster", "label": { "en": "Headmaster", "ur": "ہیڈ ماسٹر" }, "text": { "en": "The Headmaster", "ur": "جناب ہیڈ ماسٹر صاحب" } },
+        { "value": "headmistress", "label": { "en": "Headmistress", "ur": "ہیڈ مسٹریس" }, "text": { "en": "The Headmistress", "ur": "محترمہ ہیڈ مسٹریس صاحبہ" } },
+        { "value": "class_teacher", "label": { "en": "Class Teacher", "ur": "کلاس ٹیچر" }, "text": { "en": "The Class Teacher", "ur": "جناب کلاس ٹیچر صاحب" } }
+      ]
+    },
+    { "key": "school", "type": "text", "label": { "en": "School name", "ur": "سکول کا نام" }, "hint": { "en": "Govt. High School No. 1", "ur": "گورنمنٹ ہائی سکول نمبر 1" } },
+    { "key": "city", "type": "text", "profile": "city", "label": { "en": "City", "ur": "شہر" } },
+    { "key": "name", "type": "text", "profile": "name", "label": { "en": "Student's name", "ur": "طالب علم کا نام" } },
+    {
+      "key": "gender",
+      "type": "dropdown",
+      "label": { "en": "Student is a", "ur": "طالب علم" },
+      "default": "boy",
+      "options": [
+        { "value": "boy", "label": { "en": "Boy", "ur": "لڑکا" } },
+        { "value": "girl", "label": { "en": "Girl", "ur": "لڑکی" } }
+      ]
+    },
+    { "key": "class", "type": "text", "label": { "en": "Class", "ur": "جماعت" }, "hint": { "en": "8th B", "ur": "ہشتم ب" } },
+    { "key": "roll_no", "type": "text", "required": false, "label": { "en": "Roll number", "ur": "رول نمبر" } },
+    { "key": "illness", "type": "text", "label": { "en": "Illness", "ur": "بیماری" }, "hint": { "en": "fever", "ur": "بخار" } },
+    { "key": "from_date", "type": "date", "label": { "en": "Leave from", "ur": "چھٹی کب سے" } },
+    { "key": "to_date", "type": "date", "label": { "en": "Leave until", "ur": "چھٹی کب تک" } }
+  ],
+  "letter": {
+    "en": [
+      { "type": "text", "text": "To\n{recipient},\n{school},\n{city}." },
+      { "type": "subject", "text": "Subject: Application for Sick Leave" },
+      { "type": "text", "text": "{recipient:headmistress=Respected Madam,|*=Respected Sir/Madam,}" },
+      { "type": "paragraph", "text": "With due respect, I beg to state that I am a student of class {class} in your school. I am suffering from {illness}, and the doctor has advised me to take complete rest. Therefore, I am unable to attend school." },
+      { "type": "paragraph", "text": "Kindly grant me leave from {from_date} to {to_date}. I shall be very thankful to you." },
+      { "type": "text", "text": "Yours obediently,\n{name}\nClass: {class}\nRoll No: {roll_no}\nDate: {today}" }
+    ],
+    "ur": [
+      { "type": "text", "text": "بخدمت {recipient}\n{school}\n{city}" },
+      { "type": "subject", "text": "عنوان: درخواست برائے رخصتِ علالت" },
+      { "type": "text", "text": "{recipient:headmistress=محترمہ!|*=جنابِ عالی!}" },
+      { "type": "paragraph", "text": "گزارش ہے کہ میں آپ کے سکول میں جماعت {class} {gender:boy=کا طالب علم|girl=کی طالبہ} ہوں۔ میں {illness} میں مبتلا ہوں اور ڈاکٹر نے مجھے مکمل آرام کا مشورہ دیا ہے، اس لیے میں سکول حاضر ہونے سے قاصر ہوں۔" },
+      { "type": "paragraph", "text": "لہٰذا آپ سے التماس ہے کہ مجھے مورخہ {from_date} سے {to_date} تک رخصت عطا فرمائی جائے۔ آپ کی عین نوازش ہوگی۔" },
+      { "type": "text", "text": "{gender:boy=آپ کا فرمانبردار شاگرد|girl=آپ کی فرمانبردار شاگرد}\nنام: {name}\nجماعت: {class}\nرول نمبر: {roll_no}\nتاریخ: {today}" }
+    ]
+  }
+}

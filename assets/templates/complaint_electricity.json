@@ -1,0 +1,77 @@
+{
+  "id": "complaint_electricity",
+  "title": { "en": "Electricity Complaint", "ur": "بجلی کی شکایت" },
+  "fields": [
+    {
+      "key": "company",
+      "type": "dropdown",
+      "label": { "en": "Electricity company", "ur": "بجلی کی کمپنی" },
+      "default": "lesco",
+      "options": [
+        { "value": "lesco", "label": { "en": "LESCO (Lahore)", "ur": "لیسکو (لاہور)" }, "text": { "en": "LESCO", "ur": "لیسکو" } },
+        { "value": "gepco", "label": { "en": "GEPCO (Gujranwala)", "ur": "گیپکو (گوجرانوالہ)" }, "text": { "en": "GEPCO", "ur": "گیپکو" } },
+        { "value": "fesco", "label": { "en": "FESCO (Faisalabad)", "ur": "فیسکو (فیصل آباد)" }, "text": { "en": "FESCO", "ur": "فیسکو" } },
+        { "value": "iesco", "label": { "en": "IESCO (Islamabad)", "ur": "آئیسکو (اسلام آباد)" }, "text": { "en": "IESCO", "ur": "آئیسکو" } },
+        { "value": "mepco", "label": { "en": "MEPCO (Multan)", "ur": "میپکو (ملتان)" }, "text": { "en": "MEPCO", "ur": "میپکو" } },
+        { "value": "pesco", "label": { "en": "PESCO (Peshawar)", "ur": "پیسکو (پشاور)" }, "text": { "en": "PESCO", "ur": "پیسکو" } },
+        { "value": "hesco", "label": { "en": "HESCO (Hyderabad)", "ur": "حیسکو (حیدرآباد)" }, "text": { "en": "HESCO", "ur": "حیسکو" } },
+        { "value": "sepco", "label": { "en": "SEPCO (Sukkur)", "ur": "سیپکو (سکھر)" }, "text": { "en": "SEPCO", "ur": "سیپکو" } },
+        { "value": "qesco", "label": { "en": "QESCO (Quetta)", "ur": "کیسکو (کوئٹہ)" }, "text": { "en": "QESCO", "ur": "کیسکو" } },
+        { "value": "tesco", "label": { "en": "TESCO (Tribal Areas)", "ur": "ٹیسکو (قبائلی علاقہ جات)" }, "text": { "en": "TESCO", "ur": "ٹیسکو" } },
+        { "value": "kelectric", "label": { "en": "K-Electric (Karachi)", "ur": "کے الیکٹرک (کراچی)" }, "text": { "en": "K-Electric", "ur": "کے الیکٹرک" } }
+      ]
+    },
+    {
+      "key": "officer",
+      "type": "dropdown",
+      "label": { "en": "Letter to", "ur": "خط کس کے نام" },
+      "default": "sdo",
+      "options": [
+        { "value": "sdo", "label": { "en": "SDO (Sub Divisional Officer)", "ur": "ایس ڈی او" }, "text": { "en": "The Sub Divisional Officer (SDO)", "ur": "جناب ایس ڈی او صاحب" } },
+        { "value": "xen", "label": { "en": "XEN (Executive Engineer)", "ur": "ایکسین" }, "text": { "en": "The Executive Engineer (XEN)", "ur": "جناب ایکسین صاحب" } },
+        { "value": "manager", "label": { "en": "Manager", "ur": "منیجر" }, "text": { "en": "The Manager", "ur": "جناب منیجر صاحب" } }
+      ]
+    },
+    { "key": "office", "type": "text", "label": { "en": "Office / Sub-division and city", "ur": "دفتر / سب ڈویژن اور شہر" }, "hint": { "en": "Model Town Sub-division, Lahore", "ur": "ماڈل ٹاؤن سب ڈویژن، لاہور" } },
+    {
+      "key": "problem",
+      "type": "dropdown",
+      "label": { "en": "What is the problem?", "ur": "مسئلہ کیا ہے؟" },
+      "default": "no_power",
+      "options": [
+        { "value": "no_power", "label": { "en": "No electricity", "ur": "بجلی بند ہے" }, "text": { "en": "there is no electricity supply at my house", "ur": "میرے گھر میں بجلی کی فراہمی بند ہے" } },
+        { "value": "low_voltage", "label": { "en": "Low voltage", "ur": "کم وولٹیج" }, "text": { "en": "the voltage at my house is extremely low, due to which electrical appliances are not working and are getting damaged", "ur": "میرے گھر میں وولٹیج انتہائی کم ہے جس کی وجہ سے بجلی کے آلات کام نہیں کر رہے اور خراب ہو رہے ہیں" } },
+        { "value": "excess_bill", "label": { "en": "Wrong / excessive bill", "ur": "غلط یا زائد بل" }, "text": { "en": "I have received an incorrect and excessive electricity bill, which is far higher than my actual consumption", "ur": "مجھے بجلی کا غلط اور زائد بل موصول ہوا ہے جو میرے اصل استعمال سے کہیں زیادہ ہے" } },
+        { "value": "broken_wire", "label": { "en": "Broken / hanging wires", "ur": "ٹوٹی یا لٹکتی تاریں" }, "text": { "en": "the electricity wires in our street are broken and hanging dangerously, which may cause a serious accident at any time", "ur": "ہماری گلی میں بجلی کی تاریں ٹوٹ کر خطرناک حالت میں لٹک رہی ہیں جن سے کسی بھی وقت سنگین حادثہ پیش آ سکتا ہے" } },
+        { "value": "meter_fault", "label": { "en": "Faulty meter", "ur": "خراب میٹر" }, "text": { "en": "the electricity meter installed at my house is faulty and is not recording the reading correctly", "ur": "میرے گھر میں نصب بجلی کا میٹر خراب ہے اور درست ریڈنگ نہیں دکھا رہا" } },
+        { "value": "load_shedding", "label": { "en": "Excessive load shedding", "ur": "زیادہ لوڈ شیڈنگ" }, "text": { "en": "our area is facing unscheduled and excessive load shedding for many hours every day", "ur": "ہمارے علاقے میں روزانہ کئی گھنٹوں کی غیر اعلانیہ اور طویل لوڈ شیڈنگ ہو رہی ہے" } }
+      ]
+    },
+    { "key": "since_date", "type": "date", "label": { "en": "Since when? (for a bill: date received)", "ur": "مسئلہ کب سے ہے؟ (بل کی صورت میں موصولی کی تاریخ)" } },
+    { "key": "consumer_ref", "type": "number", "label": { "en": "Reference number (printed on bill)", "ur": "ریفرنس نمبر (بل پر درج)" } },
+    { "key": "details", "type": "multiline", "required": false, "label": { "en": "Any other details", "ur": "مزید تفصیل" } },
+    { "key": "name", "type": "text", "profile": "name", "label": { "en": "Your name", "ur": "آپ کا نام" } },
+    { "key": "address", "type": "multiline", "profile": "address", "label": { "en": "Your address", "ur": "آپ کا پتہ" } },
+    { "key": "phone", "type": "phone", "profile": "phone", "label": { "en": "Mobile number", "ur": "موبائل نمبر" } }
+  ],
+  "letter": {
+    "en": [
+      { "type": "text", "text": "To\n{officer},\n{company},\n{office}." },
+      { "type": "subject", "text": "Subject: Complaint Regarding {problem:no_power=No Electricity Supply|low_voltage=Low Voltage|excess_bill=Incorrect and Excessive Bill|broken_wire=Broken and Hanging Wires|meter_fault=Faulty Electricity Meter|load_shedding=Excessive Load Shedding}" },
+      { "type": "text", "text": "Respected Sir," },
+      { "type": "paragraph", "text": "I am a resident of {address} and a consumer of {company} with reference number {consumer_ref}. I wish to bring to your kind notice that {problem}. {problem:excess_bill=I received this bill on {since_date}.|*=This problem has continued since {since_date}, and my family is facing great difficulty.}" },
+      { "type": "paragraph", "text": "{details}" },
+      { "type": "paragraph", "text": "I request you to kindly look into this matter and take the necessary action at the earliest. I shall be grateful to you." },
+      { "type": "text", "text": "Yours faithfully,\n{name}\nAddress: {address}\nMobile: {phone}\nDate: {today}" }
+    ],
+    "ur": [
+      { "type": "text", "text": "بخدمت {officer}\n{company}\n{office}" },
+      { "type": "subject", "text": "عنوان: {problem:no_power=بجلی کی عدم فراہمی|low_voltage=کم وولٹیج|excess_bill=غلط اور زائد بل|broken_wire=ٹوٹی ہوئی تاروں|meter_fault=خراب میٹر|load_shedding=غیر اعلانیہ لوڈ شیڈنگ} کے بارے میں شکایت" },
+      { "type": "text", "text": "جنابِ عالی!" },
+      { "type": "paragraph", "text": "گزارش ہے کہ میری رہائش {address} پر ہے اور میرے بجلی کے کنکشن کا ریفرنس نمبر {consumer_ref} ہے۔ آپ کی توجہ اس جانب مبذول کرائی جاتی ہے کہ {problem}۔ {problem:excess_bill=یہ بل مجھے مورخہ {since_date} کو موصول ہوا۔|*=یہ مسئلہ مورخہ {since_date} سے جاری ہے جس کی وجہ سے میرے گھر والوں کو سخت پریشانی کا سامنا ہے۔}" },
+      { "type": "paragraph", "text": "{details}" },
+      { "type": "paragraph", "text": "لہٰذا آپ سے التماس ہے کہ اس معاملے کا فوری نوٹس لیتے ہوئے ضروری کارروائی کی جائے۔ آپ کی عین نوازش ہوگی۔" },
+      { "type": "text", "text": "العارض\n{name}\nپتہ: {address}\nموبائل نمبر: {phone}\nتاریخ: {today}" }
+    ]
+  }
+}

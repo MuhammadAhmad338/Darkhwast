@@ -1,0 +1,296 @@
+{
+  "id": "police_fir_request",
+  "title": {
+    "en": "FIR Registration Request",
+    "ur": "ایف آئی آر درج کروانے کی درخواست"
+  },
+  "fields": [
+    {
+      "key": "police_station",
+      "type": "text",
+      "label": {
+        "en": "Police station name",
+        "ur": "تھانے کا نام"
+      },
+      "hint": {
+        "en": "Model Town",
+        "ur": "ماڈل ٹاؤن"
+      }
+    },
+    {
+      "key": "city",
+      "type": "text",
+      "label": {
+        "en": "City",
+        "ur": "شہر"
+      },
+      "profile": "city"
+    },
+    {
+      "key": "name",
+      "type": "text",
+      "label": {
+        "en": "Your full name",
+        "ur": "آپ کا پورا نام"
+      },
+      "profile": "name"
+    },
+    {
+      "key": "relation",
+      "type": "dropdown",
+      "label": {
+        "en": "You are",
+        "ur": "آپ"
+      },
+      "options": [
+        {
+          "value": "son",
+          "label": {
+            "en": "Son of",
+            "ur": "ولد"
+          },
+          "text": {
+            "en": "son of",
+            "ur": "ولد"
+          }
+        },
+        {
+          "value": "daughter",
+          "label": {
+            "en": "Daughter of",
+            "ur": "دختر"
+          },
+          "text": {
+            "en": "daughter of",
+            "ur": "دختر"
+          }
+        },
+        {
+          "value": "wife",
+          "label": {
+            "en": "Wife of",
+            "ur": "زوجہ"
+          },
+          "text": {
+            "en": "wife of",
+            "ur": "زوجہ"
+          }
+        }
+      ],
+      "default": "son"
+    },
+    {
+      "key": "father_name",
+      "type": "text",
+      "label": {
+        "en": "Father's / husband's name",
+        "ur": "والد / شوہر کا نام"
+      },
+      "profile": "father_name"
+    },
+    {
+      "key": "cnic",
+      "type": "cnic",
+      "label": {
+        "en": "Your CNIC number",
+        "ur": "آپ کا شناختی کارڈ نمبر"
+      },
+      "profile": "cnic"
+    },
+    {
+      "key": "address",
+      "type": "multiline",
+      "label": {
+        "en": "Your address",
+        "ur": "آپ کا پتہ"
+      },
+      "profile": "address"
+    },
+    {
+      "key": "phone",
+      "type": "phone",
+      "label": {
+        "en": "Mobile number",
+        "ur": "موبائل نمبر"
+      },
+      "profile": "phone"
+    },
+    {
+      "key": "incident",
+      "type": "dropdown",
+      "label": {
+        "en": "What happened?",
+        "ur": "کیا واقعہ پیش آیا؟"
+      },
+      "options": [
+        {
+          "value": "theft",
+          "label": {
+            "en": "Theft",
+            "ur": "چوری"
+          },
+          "text": {
+            "en": "theft",
+            "ur": "چوری"
+          }
+        },
+        {
+          "value": "robbery",
+          "label": {
+            "en": "Robbery",
+            "ur": "ڈکیتی"
+          },
+          "text": {
+            "en": "robbery",
+            "ur": "ڈکیتی"
+          }
+        },
+        {
+          "value": "snatching",
+          "label": {
+            "en": "Snatching (mobile / purse)",
+            "ur": "چھینا جھپٹی (موبائل / پرس)"
+          },
+          "text": {
+            "en": "snatching",
+            "ur": "چھینا جھپٹی"
+          }
+        },
+        {
+          "value": "fraud",
+          "label": {
+            "en": "Fraud",
+            "ur": "دھوکہ دہی"
+          },
+          "text": {
+            "en": "fraud",
+            "ur": "دھوکہ دہی"
+          }
+        },
+        {
+          "value": "assault",
+          "label": {
+            "en": "Assault / fight",
+            "ur": "مار پیٹ"
+          },
+          "text": {
+            "en": "assault",
+            "ur": "مار پیٹ"
+          }
+        }
+      ],
+      "default": "theft"
+    },
+    {
+      "key": "incident_date",
+      "type": "date",
+      "label": {
+        "en": "Date of incident",
+        "ur": "واقعے کی تاریخ"
+      }
+    },
+    {
+      "key": "incident_place",
+      "type": "text",
+      "label": {
+        "en": "Place of incident",
+        "ur": "واقعے کی جگہ"
+      },
+      "hint": {
+        "en": "near Liberty Market",
+        "ur": "لبرٹی مارکیٹ کے قریب"
+      }
+    },
+    {
+      "key": "details",
+      "type": "multiline",
+      "label": {
+        "en": "What happened? (short)",
+        "ur": "واقعے کی مختصر تفصیل"
+      },
+      "hint": {
+        "en": "Two men on a motorbike took my mobile phone and wallet",
+        "ur": "موٹر سائیکل پر سوار دو افراد میرا موبائل فون اور بٹوہ چھین کر فرار ہو گئے"
+      }
+    },
+    {
+      "key": "accused",
+      "type": "text",
+      "label": {
+        "en": "Suspect name / description (if known)",
+        "ur": "ملزم کا نام / حلیہ (اگر معلوم ہو)"
+      },
+      "required": false
+    }
+  ],
+  "letter": {
+    "en": [
+      {
+        "type": "text",
+        "text": "To\nThe Station House Officer (SHO),\nPolice Station {police_station},\n{city}."
+      },
+      {
+        "type": "subject",
+        "text": "Subject: Application for Registration of FIR"
+      },
+      {
+        "type": "text",
+        "text": "Respected Sir,"
+      },
+      {
+        "type": "paragraph",
+        "text": "I, {name}, {relation} {father_name}, holder of CNIC No. {cnic}, resident of {address}, respectfully state that an incident of {incident} took place with me on {incident_date} at {incident_place}."
+      },
+      {
+        "type": "paragraph",
+        "text": "Details of the incident: {details}"
+      },
+      {
+        "type": "paragraph",
+        "text": "Suspect(s): {accused}"
+      },
+      {
+        "type": "paragraph",
+        "text": "I request you to kindly register an FIR against the culprits under the relevant sections of law and take strict legal action. I shall be grateful to you."
+      },
+      {
+        "type": "text",
+        "text": "Yours faithfully,\n{name}\nCNIC: {cnic}\nMobile: {phone}\nDate: {today}"
+      }
+    ],
+    "ur": [
+      {
+        "type": "text",
+        "text": "بخدمت جناب ایس ایچ او صاحب\nتھانہ {police_station}\n{city}"
+      },
+      {
+        "type": "subject",
+        "text": "عنوان: درخواست برائے اندراجِ مقدمہ (ایف آئی آر)"
+      },
+      {
+        "type": "text",
+        "text": "جنابِ عالی!"
+      },
+      {
+        "type": "paragraph",
+        "text": "گزارش ہے کہ میں {name} {relation} {father_name}، شناختی کارڈ نمبر {cnic}، ساکن {address} ہوں۔ مورخہ {incident_date} کو میرے ساتھ {incident} کی واردات پیش آئی۔ واردات کی جگہ: {incident_place}۔"
+      },
+      {
+        "type": "paragraph",
+        "text": "واقعے کی تفصیل: {details}"
+      },
+      {
+        "type": "paragraph",
+        "text": "ملزمان: {accused}"
+      },
+      {
+        "type": "paragraph",
+        "text": "لہٰذا آپ سے التماس ہے کہ ملزمان کے خلاف متعلقہ دفعات کے تحت مقدمہ درج کر کے سخت قانونی کارروائی کی جائے۔ آپ کی عین نوازش ہوگی۔"
+      },
+      {
+        "type": "text",
+        "text": "{relation:son=العارض|*=العارضہ}\n{name}\nشناختی کارڈ نمبر: {cnic}\nموبائل نمبر: {phone}\nتاریخ: {today}"
+      }
+    ]
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "categories": [
+    {
+      "id": "leave",
+      "icon": "leave",
+      "title": {
+        "en": "Leave Applications",
+        "ur": "چھٹی کی درخواستیں"
+      },
+      "letters": [
+        "leave_sick_student",
+        "leave_sick_employee",
+        "leave_urgent_work",
+        "leave_marriage",
+        "leave_death_family"
+      ]
+    },
+    {
+      "id": "school",
+      "icon": "school",
+      "title": {
+        "en": "School Applications",
+        "ur": "سکول کی درخواستیں"
+      },
+      "letters": [
+        "school_fee_concession",
+        "school_leaving_certificate",
+        "school_character_certificate",
+        "school_change_section"
+      ]
+    },
+    {
+      "id": "complaint",
+      "icon": "complaint",
+      "title": {
+        "en": "Complaint Letters",
+        "ur": "شکایتی خطوط"
+      },
+      "letters": [
+        "complaint_electricity",
+        "complaint_sui_gas",
+        "complaint_water",
+        "complaint_municipal",
+        "complaint_landlord"
+      ]
+    },
+    {
+      "id": "affidavit",
+      "icon": "affidavit",
+      "title": {
+        "en": "Affidavits",
+        "ur": "بیانِ حلفی"
+      },
+      "letters": [
+        "affidavit_general",
+        "affidavit_lost_document",
+        "affidavit_name_change",
+        "affidavit_income"
+      ]
+    },
+    {
+      "id": "noc",
+      "icon": "noc",
+      "title": {
+        "en": "NOC Requests",
+        "ur": "این او سی کی درخواستیں"
+      },
+      "letters": [
+        "noc_employer",
+        "noc_landlord",
+        "noc_school"
+      ]
+    },
+    {
+      "id": "bank",
+      "icon": "bank",
+      "title": {
+        "en": "Bank Letters",
+        "ur": "بینک کے خطوط"
+      },
+      "letters": [
+        "bank_account_opening",
+        "bank_account_closing",
+        "bank_atm_block",
+        "bank_statement",
+        "bank_address_change"
+      ]
+    },
+    {
+      "id": "police",
+      "icon": "police",
+      "title": {
+        "en": "Police Letters",
+        "ur": "پولیس کی درخواستیں"
+      },
+      "letters": [
+        "police_fir_request",
+        "police_lost_report",
+        "police_character_certificate"
+      ]
+    }
+  ]
+}

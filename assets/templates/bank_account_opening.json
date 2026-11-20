@@ -1,0 +1,167 @@
+{
+  "id": "bank_account_opening",
+  "title": {
+    "en": "Account Opening Request",
+    "ur": "اکاؤنٹ کھلوانے کی درخواست"
+  },
+  "fields": [
+    {
+      "key": "bank_name",
+      "type": "text",
+      "label": {
+        "en": "Bank name",
+        "ur": "بینک کا نام"
+      },
+      "hint": {
+        "en": "Habib Bank Limited",
+        "ur": "حبیب بینک لمیٹڈ"
+      }
+    },
+    {
+      "key": "branch",
+      "type": "text",
+      "label": {
+        "en": "Branch name and city",
+        "ur": "برانچ کا نام اور شہر"
+      },
+      "hint": {
+        "en": "Mall Road Branch, Lahore",
+        "ur": "مال روڈ برانچ، لاہور"
+      }
+    },
+    {
+      "key": "account_type",
+      "type": "dropdown",
+      "label": {
+        "en": "Account type",
+        "ur": "اکاؤنٹ کی قسم"
+      },
+      "options": [
+        {
+          "value": "savings",
+          "label": {
+            "en": "Savings account",
+            "ur": "سیونگ اکاؤنٹ"
+          },
+          "text": {
+            "en": "Savings Account",
+            "ur": "سیونگ اکاؤنٹ"
+          }
+        },
+        {
+          "value": "current",
+          "label": {
+            "en": "Current account",
+            "ur": "کرنٹ اکاؤنٹ"
+          },
+          "text": {
+            "en": "Current Account",
+            "ur": "کرنٹ اکاؤنٹ"
+          }
+        },
+        {
+          "value": "salary",
+          "label": {
+            "en": "Salary account",
+            "ur": "سیلری اکاؤنٹ"
+          },
+          "text": {
+            "en": "Salary Account",
+            "ur": "سیلری اکاؤنٹ"
+          }
+        }
+      ],
+      "default": "savings"
+    },
+    {
+      "key": "address",
+      "type": "multiline",
+      "label": {
+        "en": "Your address",
+        "ur": "آپ کا پتہ"
+      },
+      "profile": "address"
+    },
+    {
+      "key": "name",
+      "type": "text",
+      "label": {
+        "en": "Your full name",
+        "ur": "آپ کا پورا نام"
+      },
+      "profile": "name"
+    },
+    {
+      "key": "cnic",
+      "type": "cnic",
+      "label": {
+        "en": "Your CNIC number",
+        "ur": "آپ کا شناختی کارڈ نمبر"
+      },
+      "profile": "cnic"
+    },
+    {
+      "key": "phone",
+      "type": "phone",
+      "label": {
+        "en": "Mobile number",
+        "ur": "موبائل نمبر"
+      },
+      "profile": "phone"
+    }
+  ],
+  "letter": {
+    "en": [
+      {
+        "type": "text",
+        "text": "To\nThe Branch Manager,\n{bank_name},\n{branch}."
+      },
+      {
+        "type": "subject",
+        "text": "Subject: Request to Open a Bank Account"
+      },
+      {
+        "type": "text",
+        "text": "Respected Sir/Madam,"
+      },
+      {
+        "type": "paragraph",
+        "text": "I, {name}, holder of CNIC No. {cnic}, resident of {address}, wish to open a {account_type} in your branch. Copies of my CNIC and other required documents are attached with this application."
+      },
+      {
+        "type": "paragraph",
+        "text": "Kindly open my account and guide me about any further requirements. I shall be thankful to you."
+      },
+      {
+        "type": "text",
+        "text": "Yours faithfully,\n{name}\nCNIC: {cnic}\nMobile: {phone}\nDate: {today}"
+      }
+    ],
+    "ur": [
+      {
+        "type": "text",
+        "text": "بخدمت جناب برانچ منیجر صاحب\n{bank_name}\n{branch}"
+      },
+      {
+        "type": "subject",
+        "text": "عنوان: درخواست برائے اکاؤنٹ کھلوانا"
+      },
+      {
+        "type": "text",
+        "text": "جنابِ عالی!"
+      },
+      {
+        "type": "paragraph",
+        "text": "گزارش ہے کہ مجھے آپ کی برانچ میں {account_type} کھلوانا ہے۔ میرا نام {name}، شناختی کارڈ نمبر {cnic} اور پتہ {address} ہے۔ اس درخواست کے ساتھ شناختی کارڈ کی نقل اور دیگر ضروری کاغذات منسلک ہیں۔"
+      },
+      {
+        "type": "paragraph",
+        "text": "لہٰذا آپ سے التماس ہے کہ میرا اکاؤنٹ کھول دیا جائے اور مزید ضروری کارروائی سے آگاہ کیا جائے۔ آپ کی عین نوازش ہوگی۔"
+      },
+      {
+        "type": "text",
+        "text": "فقط\n{name}\nشناختی کارڈ نمبر: {cnic}\nموبائل نمبر: {phone}\nتاریخ: {today}"
+      }
+    ]
+  }
+}

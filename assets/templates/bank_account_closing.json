@@ -1,0 +1,199 @@
+{
+  "id": "bank_account_closing",
+  "title": {
+    "en": "Account Closing Request",
+    "ur": "اکاؤنٹ بند کروانے کی درخواست"
+  },
+  "fields": [
+    {
+      "key": "bank_name",
+      "type": "text",
+      "label": {
+        "en": "Bank name",
+        "ur": "بینک کا نام"
+      },
+      "hint": {
+        "en": "Habib Bank Limited",
+        "ur": "حبیب بینک لمیٹڈ"
+      }
+    },
+    {
+      "key": "branch",
+      "type": "text",
+      "label": {
+        "en": "Branch name and city",
+        "ur": "برانچ کا نام اور شہر"
+      },
+      "hint": {
+        "en": "Mall Road Branch, Lahore",
+        "ur": "مال روڈ برانچ، لاہور"
+      }
+    },
+    {
+      "key": "account_no",
+      "type": "text",
+      "label": {
+        "en": "Account number / IBAN",
+        "ur": "اکاؤنٹ نمبر / آئی بین"
+      }
+    },
+    {
+      "key": "reason",
+      "type": "dropdown",
+      "label": {
+        "en": "Why close it?",
+        "ur": "اکاؤنٹ کیوں بند کروانا ہے؟"
+      },
+      "options": [
+        {
+          "value": "shifting",
+          "label": {
+            "en": "Moving to another city",
+            "ur": "دوسرے شہر منتقلی"
+          },
+          "text": {
+            "en": "I am moving to another city",
+            "ur": "میری رہائش دوسرے شہر منتقل ہو رہی ہے"
+          }
+        },
+        {
+          "value": "not_needed",
+          "label": {
+            "en": "No longer needed",
+            "ur": "اب ضرورت نہیں"
+          },
+          "text": {
+            "en": "I no longer need this account",
+            "ur": "مجھے اب اس اکاؤنٹ کی ضرورت نہیں رہی"
+          }
+        },
+        {
+          "value": "other_bank",
+          "label": {
+            "en": "Opened account elsewhere",
+            "ur": "دوسرے بینک میں اکاؤنٹ"
+          },
+          "text": {
+            "en": "I have opened an account in another bank",
+            "ur": "میں نے دوسرے بینک میں اکاؤنٹ کھلوا لیا ہے"
+          }
+        }
+      ],
+      "default": "shifting"
+    },
+    {
+      "key": "payout",
+      "type": "dropdown",
+      "label": {
+        "en": "Remaining balance",
+        "ur": "بقیہ رقم"
+      },
+      "options": [
+        {
+          "value": "cash",
+          "label": {
+            "en": "In cash",
+            "ur": "نقد"
+          },
+          "text": {
+            "en": "in cash",
+            "ur": "نقد"
+          }
+        },
+        {
+          "value": "pay_order",
+          "label": {
+            "en": "By pay order",
+            "ur": "پے آرڈر کے ذریعے"
+          },
+          "text": {
+            "en": "through a pay order",
+            "ur": "پے آرڈر کے ذریعے"
+          }
+        }
+      ],
+      "default": "cash"
+    },
+    {
+      "key": "name",
+      "type": "text",
+      "label": {
+        "en": "Your full name",
+        "ur": "آپ کا پورا نام"
+      },
+      "profile": "name"
+    },
+    {
+      "key": "cnic",
+      "type": "cnic",
+      "label": {
+        "en": "Your CNIC number",
+        "ur": "آپ کا شناختی کارڈ نمبر"
+      },
+      "profile": "cnic"
+    },
+    {
+      "key": "phone",
+      "type": "phone",
+      "label": {
+        "en": "Mobile number",
+        "ur": "موبائل نمبر"
+      },
+      "profile": "phone"
+    }
+  ],
+  "letter": {
+    "en": [
+      {
+        "type": "text",
+        "text": "To\nThe Branch Manager,\n{bank_name},\n{branch}."
+      },
+      {
+        "type": "subject",
+        "text": "Subject: Request to Close Bank Account"
+      },
+      {
+        "type": "text",
+        "text": "Respected Sir/Madam,"
+      },
+      {
+        "type": "paragraph",
+        "text": "I have an account (No. {account_no}) in your branch. I wish to close this account because {reason}."
+      },
+      {
+        "type": "paragraph",
+        "text": "Kindly close my account and pay me the remaining balance {payout}. The unused cheque book and ATM card are returned with this application. I shall be thankful to you."
+      },
+      {
+        "type": "text",
+        "text": "Yours faithfully,\n{name}\nCNIC: {cnic}\nAccount No: {account_no}\nMobile: {phone}\nDate: {today}"
+      }
+    ],
+    "ur": [
+      {
+        "type": "text",
+        "text": "بخدمت جناب برانچ منیجر صاحب\n{bank_name}\n{branch}"
+      },
+      {
+        "type": "subject",
+        "text": "عنوان: درخواست برائے اکاؤنٹ بند کروانا"
+      },
+      {
+        "type": "text",
+        "text": "جنابِ عالی!"
+      },
+      {
+        "type": "paragraph",
+        "text": "گزارش ہے کہ آپ کی برانچ میں میرا اکاؤنٹ نمبر {account_no} ہے۔ {reason}، اس لیے یہ اکاؤنٹ بند کروانا مقصود ہے۔"
+      },
+      {
+        "type": "paragraph",
+        "text": "لہٰذا آپ سے التماس ہے کہ میرا اکاؤنٹ بند کر کے بقیہ رقم مجھے {payout} ادا کی جائے۔ غیر استعمال شدہ چیک بک اور اے ٹی ایم کارڈ اس درخواست کے ساتھ واپس کیے جا رہے ہیں۔ آپ کی عین نوازش ہوگی۔"
+      },
+      {
+        "type": "text",
+        "text": "فقط\n{name}\nشناختی کارڈ نمبر: {cnic}\nاکاؤنٹ نمبر: {account_no}\nموبائل نمبر: {phone}\nتاریخ: {today}"
+      }
+    ]
+  }
+}

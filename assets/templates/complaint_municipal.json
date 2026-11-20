@@ -1,0 +1,241 @@
+{
+  "id": "complaint_municipal",
+  "title": {
+    "en": "Municipal Committee Complaint",
+    "ur": "میونسپل کمیٹی کی شکایت"
+  },
+  "fields": [
+    {
+      "key": "officer",
+      "type": "dropdown",
+      "label": {
+        "en": "Letter to",
+        "ur": "خط کس کے نام"
+      },
+      "options": [
+        {
+          "value": "chief_officer",
+          "label": {
+            "en": "Chief Officer",
+            "ur": "چیف آفیسر"
+          },
+          "text": {
+            "en": "The Chief Officer",
+            "ur": "جناب چیف آفیسر صاحب"
+          }
+        },
+        {
+          "value": "administrator",
+          "label": {
+            "en": "Administrator",
+            "ur": "ایڈمنسٹریٹر"
+          },
+          "text": {
+            "en": "The Administrator",
+            "ur": "جناب ایڈمنسٹریٹر صاحب"
+          }
+        },
+        {
+          "value": "chairman",
+          "label": {
+            "en": "Chairman",
+            "ur": "چیئرمین"
+          },
+          "text": {
+            "en": "The Chairman",
+            "ur": "جناب چیئرمین صاحب"
+          }
+        }
+      ],
+      "default": "chief_officer"
+    },
+    {
+      "key": "committee",
+      "type": "text",
+      "label": {
+        "en": "Municipal committee / corporation",
+        "ur": "میونسپل کمیٹی / کارپوریشن"
+      },
+      "hint": {
+        "en": "Municipal Committee Sahiwal",
+        "ur": "میونسپل کمیٹی ساہیوال"
+      }
+    },
+    {
+      "key": "problem",
+      "type": "dropdown",
+      "label": {
+        "en": "What is the problem?",
+        "ur": "مسئلہ کیا ہے؟"
+      },
+      "options": [
+        {
+          "value": "garbage",
+          "label": {
+            "en": "Garbage not collected",
+            "ur": "کوڑا نہیں اٹھایا جاتا"
+          },
+          "text": {
+            "en": "garbage has not been collected from our street for many days, and the heaps of waste are spreading disease",
+            "ur": "ہماری گلی سے کئی دنوں سے کوڑا نہیں اٹھایا گیا اور کوڑے کے ڈھیر بیماریاں پھیلا رہے ہیں"
+          }
+        },
+        {
+          "value": "street_lights",
+          "label": {
+            "en": "Street lights not working",
+            "ur": "اسٹریٹ لائٹس خراب"
+          },
+          "text": {
+            "en": "the street lights in our area are not working, and the streets remain dark at night, which has increased the risk of theft and accidents",
+            "ur": "ہمارے علاقے کی اسٹریٹ لائٹس خراب ہیں اور رات کو گلیاں تاریک رہتی ہیں جس سے چوری اور حادثات کا خطرہ بڑھ گیا ہے"
+          }
+        },
+        {
+          "value": "roads",
+          "label": {
+            "en": "Broken road",
+            "ur": "ٹوٹی ہوئی سڑک"
+          },
+          "text": {
+            "en": "the road in our street is broken and full of potholes, which causes accidents",
+            "ur": "ہماری گلی کی سڑک ٹوٹ پھوٹ کا شکار ہے اور اس میں گڑھے پڑ گئے ہیں جن سے حادثات ہوتے ہیں"
+          }
+        },
+        {
+          "value": "drains",
+          "label": {
+            "en": "Blocked drains",
+            "ur": "نالیاں بند"
+          },
+          "text": {
+            "en": "the drains in our area are blocked, and dirty water is standing in the streets",
+            "ur": "ہمارے علاقے کی نالیاں بند ہیں اور گلیوں میں گندا پانی کھڑا ہے"
+          }
+        },
+        {
+          "value": "stray_dogs",
+          "label": {
+            "en": "Stray dogs",
+            "ur": "آوارہ کتے"
+          },
+          "text": {
+            "en": "there are many stray dogs in our area, which attack children and passers-by",
+            "ur": "ہمارے علاقے میں آوارہ کتوں کی بہتات ہے جو بچوں اور راہگیروں پر حملہ کرتے ہیں"
+          }
+        }
+      ],
+      "default": "garbage"
+    },
+    {
+      "key": "area",
+      "type": "text",
+      "label": {
+        "en": "Area / street with the problem",
+        "ur": "متاثرہ علاقہ / گلی"
+      },
+      "hint": {
+        "en": "Street 4, Farid Town",
+        "ur": "گلی نمبر 4، فرید ٹاؤن"
+      }
+    },
+    {
+      "key": "details",
+      "type": "multiline",
+      "label": {
+        "en": "Any other details",
+        "ur": "مزید تفصیل"
+      },
+      "required": false
+    },
+    {
+      "key": "name",
+      "type": "text",
+      "label": {
+        "en": "Your full name",
+        "ur": "آپ کا پورا نام"
+      },
+      "profile": "name"
+    },
+    {
+      "key": "address",
+      "type": "multiline",
+      "label": {
+        "en": "Your address",
+        "ur": "آپ کا پتہ"
+      },
+      "profile": "address"
+    },
+    {
+      "key": "phone",
+      "type": "phone",
+      "label": {
+        "en": "Mobile number",
+        "ur": "موبائل نمبر"
+      },
+      "profile": "phone"
+    }
+  ],
+  "letter": {
+    "en": [
+      {
+        "type": "text",
+        "text": "To\n{officer},\n{committee}."
+      },
+      {
+        "type": "subject",
+        "text": "Subject: Complaint Regarding {problem:garbage=Garbage Collection|street_lights=Street Lights|roads=Broken Road|drains=Blocked Drains|stray_dogs=Stray Dogs}"
+      },
+      {
+        "type": "text",
+        "text": "Respected Sir,"
+      },
+      {
+        "type": "paragraph",
+        "text": "I wish to bring to your kind notice that in our area, {area}, {problem}. The residents of the area are facing great difficulty because of this problem."
+      },
+      {
+        "type": "paragraph",
+        "text": "{details}"
+      },
+      {
+        "type": "paragraph",
+        "text": "I request you to kindly look into this matter and take the necessary action at the earliest. I shall be grateful to you."
+      },
+      {
+        "type": "text",
+        "text": "Yours faithfully,\n{name}\nAddress: {address}\nMobile: {phone}\nDate: {today}"
+      }
+    ],
+    "ur": [
+      {
+        "type": "text",
+        "text": "بخدمت {officer}\n{committee}"
+      },
+      {
+        "type": "subject",
+        "text": "عنوان: {problem:garbage=کوڑا نہ اٹھائے جانے|street_lights=خراب اسٹریٹ لائٹس|roads=ٹوٹی ہوئی سڑک|drains=بند نالیوں|stray_dogs=آوارہ کتوں} کے بارے میں شکایت"
+      },
+      {
+        "type": "text",
+        "text": "جنابِ عالی!"
+      },
+      {
+        "type": "paragraph",
+        "text": "گزارش ہے کہ ہمارے علاقے {area} میں یہ مسئلہ درپیش ہے کہ {problem}۔ اس مسئلے کی وجہ سے اہلِ علاقہ کو سخت پریشانی کا سامنا ہے۔"
+      },
+      {
+        "type": "paragraph",
+        "text": "{details}"
+      },
+      {
+        "type": "paragraph",
+        "text": "لہٰذا آپ سے التماس ہے کہ اس معاملے کا فوری نوٹس لیتے ہوئے ضروری کارروائی کی جائے۔ آپ کی عین نوازش ہوگی۔"
+      },
+      {
+        "type": "text",
+        "text": "فقط\n{name}\nپتہ: {address}\nموبائل نمبر: {phone}\nتاریخ: {today}"
+      }
+    ]
+  }
+}

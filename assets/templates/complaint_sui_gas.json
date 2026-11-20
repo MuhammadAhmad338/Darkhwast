@@ -1,0 +1,267 @@
+{
+  "id": "complaint_sui_gas",
+  "title": {
+    "en": "Sui Gas Complaint",
+    "ur": "سوئی گیس کی شکایت"
+  },
+  "fields": [
+    {
+      "key": "company",
+      "type": "dropdown",
+      "label": {
+        "en": "Gas company",
+        "ur": "گیس کمپنی"
+      },
+      "options": [
+        {
+          "value": "sngpl",
+          "label": {
+            "en": "SNGPL (Punjab, KP, Islamabad)",
+            "ur": "سوئی ناردرن (پنجاب، کے پی، اسلام آباد)"
+          },
+          "text": {
+            "en": "Sui Northern Gas Pipelines Limited (SNGPL)",
+            "ur": "سوئی ناردرن گیس پائپ لائنز لمیٹڈ"
+          }
+        },
+        {
+          "value": "ssgc",
+          "label": {
+            "en": "SSGC (Sindh, Balochistan)",
+            "ur": "سوئی سدرن (سندھ، بلوچستان)"
+          },
+          "text": {
+            "en": "Sui Southern Gas Company (SSGC)",
+            "ur": "سوئی سدرن گیس کمپنی"
+          }
+        }
+      ],
+      "default": "sngpl"
+    },
+    {
+      "key": "officer",
+      "type": "dropdown",
+      "label": {
+        "en": "Letter to",
+        "ur": "خط کس کے نام"
+      },
+      "options": [
+        {
+          "value": "manager",
+          "label": {
+            "en": "Manager Customer Services",
+            "ur": "منیجر کسٹمر سروسز"
+          },
+          "text": {
+            "en": "The Manager (Customer Services)",
+            "ur": "جناب منیجر کسٹمر سروسز صاحب"
+          }
+        },
+        {
+          "value": "engineer",
+          "label": {
+            "en": "Distribution Engineer",
+            "ur": "ڈسٹری بیوشن انجینئر"
+          },
+          "text": {
+            "en": "The Distribution Engineer",
+            "ur": "جناب ڈسٹری بیوشن انجینئر صاحب"
+          }
+        }
+      ],
+      "default": "manager"
+    },
+    {
+      "key": "office",
+      "type": "text",
+      "label": {
+        "en": "Office and city",
+        "ur": "دفتر اور شہر"
+      },
+      "hint": {
+        "en": "Regional Office, Lahore",
+        "ur": "ریجنل آفس، لاہور"
+      }
+    },
+    {
+      "key": "problem",
+      "type": "dropdown",
+      "label": {
+        "en": "What is the problem?",
+        "ur": "مسئلہ کیا ہے؟"
+      },
+      "options": [
+        {
+          "value": "no_gas",
+          "label": {
+            "en": "No gas",
+            "ur": "گیس بند ہے"
+          },
+          "text": {
+            "en": "there is no gas supply at my house",
+            "ur": "میرے گھر میں گیس کی فراہمی بند ہے"
+          }
+        },
+        {
+          "value": "low_pressure",
+          "label": {
+            "en": "Low gas pressure",
+            "ur": "گیس کا کم پریشر"
+          },
+          "text": {
+            "en": "the gas pressure at my house is so low that we cannot even cook food",
+            "ur": "میرے گھر میں گیس کا پریشر اتنا کم ہے کہ کھانا پکانا بھی ممکن نہیں"
+          }
+        },
+        {
+          "value": "leakage",
+          "label": {
+            "en": "Gas leakage",
+            "ur": "گیس لیک ہو رہی ہے"
+          },
+          "text": {
+            "en": "gas is leaking near my house, which is extremely dangerous",
+            "ur": "میرے گھر کے قریب گیس لیک ہو رہی ہے جو انتہائی خطرناک ہے"
+          }
+        },
+        {
+          "value": "excess_bill",
+          "label": {
+            "en": "Wrong / excessive bill",
+            "ur": "غلط یا زائد بل"
+          },
+          "text": {
+            "en": "I have received an incorrect and excessive gas bill, which is far higher than my actual consumption",
+            "ur": "مجھے گیس کا غلط اور زائد بل موصول ہوا ہے جو میرے اصل استعمال سے کہیں زیادہ ہے"
+          }
+        },
+        {
+          "value": "meter_fault",
+          "label": {
+            "en": "Faulty meter",
+            "ur": "خراب میٹر"
+          },
+          "text": {
+            "en": "the gas meter installed at my house is faulty",
+            "ur": "میرے گھر میں نصب گیس کا میٹر خراب ہے"
+          }
+        }
+      ],
+      "default": "no_gas"
+    },
+    {
+      "key": "since_date",
+      "type": "date",
+      "label": {
+        "en": "Since when? (for a bill: date received)",
+        "ur": "مسئلہ کب سے ہے؟ (بل کی صورت میں موصولی کی تاریخ)"
+      }
+    },
+    {
+      "key": "consumer_no",
+      "type": "text",
+      "label": {
+        "en": "Consumer number (printed on bill)",
+        "ur": "کنزیومر نمبر (بل پر درج)"
+      }
+    },
+    {
+      "key": "details",
+      "type": "multiline",
+      "label": {
+        "en": "Any other details",
+        "ur": "مزید تفصیل"
+      },
+      "required": false
+    },
+    {
+      "key": "name",
+      "type": "text",
+      "label": {
+        "en": "Your full name",
+        "ur": "آپ کا پورا نام"
+      },
+      "profile": "name"
+    },
+    {
+      "key": "address",
+      "type": "multiline",
+      "label": {
+        "en": "Your address",
+        "ur": "آپ کا پتہ"
+      },
+      "profile": "address"
+    },
+    {
+      "key": "phone",
+      "type": "phone",
+      "label": {
+        "en": "Mobile number",
+        "ur": "موبائل نمبر"
+      },
+      "profile": "phone"
+    }
+  ],
+  "letter": {
+    "en": [
+      {
+        "type": "text",
+        "text": "To\n{officer},\n{company},\n{office}."
+      },
+      {
+        "type": "subject",
+        "text": "Subject: Complaint Regarding {problem:no_gas=No Gas Supply|low_pressure=Low Gas Pressure|leakage=Gas Leakage|excess_bill=Incorrect and Excessive Bill|meter_fault=Faulty Gas Meter}"
+      },
+      {
+        "type": "text",
+        "text": "Respected Sir,"
+      },
+      {
+        "type": "paragraph",
+        "text": "I am a resident of {address} and a consumer of {company} with consumer number {consumer_no}. I wish to bring to your kind notice that {problem}. {problem:excess_bill=I received this bill on {since_date}.|*=This problem has continued since {since_date}, and my family is facing great difficulty.}"
+      },
+      {
+        "type": "paragraph",
+        "text": "{details}"
+      },
+      {
+        "type": "paragraph",
+        "text": "I request you to kindly look into this matter and take the necessary action at the earliest. I shall be grateful to you."
+      },
+      {
+        "type": "text",
+        "text": "Yours faithfully,\n{name}\nAddress: {address}\nMobile: {phone}\nDate: {today}"
+      }
+    ],
+    "ur": [
+      {
+        "type": "text",
+        "text": "بخدمت {officer}\n{company}\n{office}"
+      },
+      {
+        "type": "subject",
+        "text": "عنوان: {problem:no_gas=گیس کی عدم فراہمی|low_pressure=گیس کے کم پریشر|leakage=گیس کے اخراج|excess_bill=غلط اور زائد بل|meter_fault=خراب گیس میٹر} کے بارے میں شکایت"
+      },
+      {
+        "type": "text",
+        "text": "جنابِ عالی!"
+      },
+      {
+        "type": "paragraph",
+        "text": "گزارش ہے کہ میری رہائش {address} پر ہے اور میرا کنزیومر نمبر {consumer_no} ہے۔ آپ کی توجہ اس جانب مبذول کرائی جاتی ہے کہ {problem}۔ {problem:excess_bill=یہ بل مجھے مورخہ {since_date} کو موصول ہوا۔|*=یہ مسئلہ مورخہ {since_date} سے جاری ہے جس کی وجہ سے میرے گھر والوں کو سخت پریشانی کا سامنا ہے۔}"
+      },
+      {
+        "type": "paragraph",
+        "text": "{details}"
+      },
+      {
+        "type": "paragraph",
+        "text": "لہٰذا آپ سے التماس ہے کہ اس معاملے کا فوری نوٹس لیتے ہوئے ضروری کارروائی کی جائے۔ آپ کی عین نوازش ہوگی۔"
+      },
+      {
+        "type": "text",
+        "text": "فقط\n{name}\nپتہ: {address}\nموبائل نمبر: {phone}\nتاریخ: {today}"
+      }
+    ]
+  }
+}

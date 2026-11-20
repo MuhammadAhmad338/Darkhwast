@@ -1,0 +1,181 @@
+{
+  "id": "complaint_landlord",
+  "title": {
+    "en": "Complaint to Landlord",
+    "ur": "مالک مکان کو شکایت"
+  },
+  "fields": [
+    {
+      "key": "landlord_name",
+      "type": "text",
+      "label": {
+        "en": "Landlord's name",
+        "ur": "مالک مکان کا نام"
+      }
+    },
+    {
+      "key": "property_address",
+      "type": "multiline",
+      "label": {
+        "en": "Address of the rented house",
+        "ur": "کرائے کے مکان کا پتہ"
+      },
+      "profile": "address"
+    },
+    {
+      "key": "problem",
+      "type": "dropdown",
+      "label": {
+        "en": "What is the problem?",
+        "ur": "مسئلہ کیا ہے؟"
+      },
+      "options": [
+        {
+          "value": "repairs",
+          "label": {
+            "en": "Repairs needed",
+            "ur": "مرمت کی ضرورت"
+          },
+          "text": {
+            "en": "the house needs urgent repairs, about which you have already been informed several times",
+            "ur": "مکان میں فوری مرمت کی ضرورت ہے جس کے بارے میں آپ کو کئی بار آگاہ کیا جا چکا ہے"
+          }
+        },
+        {
+          "value": "utilities",
+          "label": {
+            "en": "Electricity / gas / water fault",
+            "ur": "بجلی / گیس / پانی کی خرابی"
+          },
+          "text": {
+            "en": "the electricity, gas or water fittings of the house are not working properly",
+            "ur": "مکان میں بجلی، گیس یا پانی کی فٹنگز ٹھیک کام نہیں کر رہیں"
+          }
+        },
+        {
+          "value": "deposit",
+          "label": {
+            "en": "Security deposit not returned",
+            "ur": "ایڈوانس واپس نہیں کیا"
+          },
+          "text": {
+            "en": "my security deposit has not been returned even though I have vacated the house",
+            "ur": "مکان خالی کرنے کے باوجود میری سکیورٹی رقم (ایڈوانس) واپس نہیں کی گئی"
+          }
+        },
+        {
+          "value": "rent_increase",
+          "label": {
+            "en": "Rent raised without notice",
+            "ur": "بغیر اطلاع کرایہ بڑھا دیا"
+          },
+          "text": {
+            "en": "the rent has been increased without notice and against our agreement",
+            "ur": "معاہدے کے برخلاف اور بغیر پیشگی اطلاع کے کرایہ بڑھا دیا گیا ہے"
+          }
+        },
+        {
+          "value": "privacy",
+          "label": {
+            "en": "Entering without permission",
+            "ur": "بغیر اجازت داخلہ"
+          },
+          "text": {
+            "en": "you or your representatives often enter the house without prior permission",
+            "ur": "آپ یا آپ کے نمائندے اکثر بغیر اجازت مکان میں داخل ہوتے ہیں"
+          }
+        }
+      ],
+      "default": "repairs"
+    },
+    {
+      "key": "details",
+      "type": "multiline",
+      "label": {
+        "en": "Any other details",
+        "ur": "مزید تفصیل"
+      },
+      "required": false
+    },
+    {
+      "key": "name",
+      "type": "text",
+      "label": {
+        "en": "Your full name",
+        "ur": "آپ کا پورا نام"
+      },
+      "profile": "name"
+    },
+    {
+      "key": "phone",
+      "type": "phone",
+      "label": {
+        "en": "Mobile number",
+        "ur": "موبائل نمبر"
+      },
+      "profile": "phone"
+    }
+  ],
+  "letter": {
+    "en": [
+      {
+        "type": "text",
+        "text": "To\n{landlord_name},\nOwner of the house at {property_address}."
+      },
+      {
+        "type": "subject",
+        "text": "Subject: Complaint Regarding the Rented House"
+      },
+      {
+        "type": "text",
+        "text": "Dear Sir/Madam,"
+      },
+      {
+        "type": "paragraph",
+        "text": "I am a tenant in your house at {property_address}. I wish to bring to your notice that {problem}."
+      },
+      {
+        "type": "paragraph",
+        "text": "{details}"
+      },
+      {
+        "type": "paragraph",
+        "text": "I request you to resolve this matter as soon as possible, as per our rental agreement. I hope for your cooperation."
+      },
+      {
+        "type": "text",
+        "text": "Yours sincerely,\n{name}\nMobile: {phone}\nDate: {today}"
+      }
+    ],
+    "ur": [
+      {
+        "type": "text",
+        "text": "بخدمت جناب {landlord_name}\nمالک مکان، {property_address}"
+      },
+      {
+        "type": "subject",
+        "text": "عنوان: کرائے کے مکان کے بارے میں شکایت"
+      },
+      {
+        "type": "text",
+        "text": "محترم!"
+      },
+      {
+        "type": "paragraph",
+        "text": "گزارش ہے کہ میں {property_address} پر واقع آپ کے مکان میں بطور کرایہ دار مقیم ہوں۔ آپ کی توجہ اس جانب مبذول کرائی جاتی ہے کہ {problem}۔"
+      },
+      {
+        "type": "paragraph",
+        "text": "{details}"
+      },
+      {
+        "type": "paragraph",
+        "text": "لہٰذا آپ سے گزارش ہے کہ کرایہ داری کے معاہدے کے مطابق اس مسئلے کو جلد از جلد حل کیا جائے۔ امید ہے آپ تعاون فرمائیں گے۔"
+      },
+      {
+        "type": "text",
+        "text": "فقط\n{name}\nموبائل نمبر: {phone}\nتاریخ: {today}"
+      }
+    ]
+  }
+}
