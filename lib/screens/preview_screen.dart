@@ -9,6 +9,7 @@ import '../providers/pro_store.dart';
 import '../services/letter_builder.dart';
 import '../services/share_service.dart';
 import '../widgets/letter_view.dart';
+import '../widgets/motion.dart';
 import 'pro/paywall_screen.dart';
 
 /// Shows the finished letter with Copy / WhatsApp / Edit buttons.
@@ -45,17 +46,27 @@ class PreviewScreen extends StatelessWidget {
       body: ListView(
         padding: const EdgeInsets.all(12),
         children: [
-          Container(
-            padding: const EdgeInsets.fromLTRB(22, 28, 22, 28),
-            decoration: BoxDecoration(
-              color: Colors.white,
-              borderRadius: BorderRadius.circular(4),
-              boxShadow: const [BoxShadow(color: Colors.black26, blurRadius: 6, offset: Offset(0, 2))],
+          FadeSlideIn(child: _ReadyBanner(text: s.letterReady)),
+          const SizedBox(height: 12),
+          // The letter "page" slides up into view.
+          FadeSlideIn(
+            index: 1,
+            offset: 60,
+            child: Container(
+              padding: const EdgeInsets.fromLTRB(22, 28, 22, 28),
+              decoration: BoxDecoration(
+                color: Colors.white,
+                borderRadius: BorderRadius.circular(6),
+                boxShadow: const [
+                  BoxShadow(color: Color(0x1A000000), blurRadius: 24, offset: Offset(0, 10)),
+                  BoxShadow(color: Color(0x14000000), blurRadius: 4, offset: Offset(0, 1)),
+                ],
+              ),
+              child: LetterView(letter: letter, letterhead: letterhead, signature: signature),
             ),
-            child: LetterView(letter: letter, letterhead: letterhead, signature: signature),
           ),
           const SizedBox(height: 16),
-          _ProExtras(strings: s, isPro: isPro),
+          FadeSlideIn(index: 3, child: _ProExtras(strings: s, isPro: isPro)),
         ],
       ),
       bottomNavigationBar: SafeArea(
@@ -96,6 +107,41 @@ class PreviewScreen extends StatelessWidget {
             ],
           ),
         ),
+      ),
+    );
+  }
+}
+
+/// Green "Your letter is ready" strip with a tick that pops in.
+class _ReadyBanner extends StatelessWidget {
+  const _ReadyBanner({required this.text});
+
+  final String text;
+
+  @override
+  Widget build(BuildContext context) {
+    const green = Color(0xFF2E7D32);
+    return Container(
+      padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
+      decoration: BoxDecoration(
+        color: const Color(0xFFE8F5E9),
+        borderRadius: BorderRadius.circular(14),
+        border: Border.all(color: green.withValues(alpha: 0.25)),
+      ),
+      child: Row(
+        children: [
+          TweenAnimationBuilder<double>(
+            tween: Tween(begin: 0, end: 1),
+            duration: const Duration(milliseconds: 500),
+            curve: Curves.elasticOut,
+            builder: (context, v, child) => Transform.scale(scale: v, child: child),
+            child: const Icon(Icons.check_circle, color: green, size: 26),
+          ),
+          const SizedBox(width: 10),
+          Expanded(
+            child: Text(text, style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w700, color: green)),
+          ),
+        ],
       ),
     );
   }

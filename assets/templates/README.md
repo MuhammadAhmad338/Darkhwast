@@ -3,7 +3,8 @@
 1. Copy an existing file in this folder (e.g. `leave_sick_student.json`) and rename it, e.g. `leave_urgent_work.json`.
 2. Change `"id"` inside the file to the same name: `"leave_urgent_work"`.
 3. Add the id to the right category's `"letters"` list in `index.json`.
-4. Run `flutter test`. It checks every template and tells you exactly what is wrong.
+4. Optional: add the id to `"popular"` at the top of `index.json` to show it in "Popular letters" on the home screen.
+5. Run `flutter test`. It checks every template and tells you exactly what is wrong.
 
 ## Fields (the form)
 

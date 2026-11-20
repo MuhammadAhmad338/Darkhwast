@@ -10,6 +10,13 @@ class AppStrings {
 
   static const _en = {
     'appName': 'Darkhwast',
+    'goodMorning': 'Good morning',
+    'goodAfternoon': 'Good afternoon',
+    'goodEvening': 'Good evening',
+    'searchHint': 'Search letters, e.g. leave, CNIC',
+    'noResults': 'No letter found. Try another word.',
+    'popular': 'Popular letters',
+    'letterReady': 'Your letter is ready',
     'pro': 'Darkhwast Pro',
     'proTagline': 'Make your letters look professional',
     'proBenefitSignature': 'Your signature on every letter',
@@ -91,6 +98,13 @@ class AppStrings {
 
   static const _ur = {
     'appName': 'درخواست',
+    'goodMorning': 'صبح بخیر',
+    'goodAfternoon': 'السلام علیکم',
+    'goodEvening': 'شام بخیر',
+    'searchHint': 'خط تلاش کریں، مثلاً چھٹی، شناختی کارڈ',
+    'noResults': 'کوئی خط نہیں ملا۔ کوئی اور لفظ آزمائیں۔',
+    'popular': 'مقبول خطوط',
+    'letterReady': 'آپ کا خط تیار ہے',
     'pro': 'درخواست پرو',
     'proTagline': 'اپنے خطوط کو پروفیشنل بنائیں',
     'proBenefitSignature': 'ہر خط پر آپ کے دستخط',
@@ -256,4 +270,24 @@ class AppStrings {
 
   /// "Save 40%" / "40٪ بچت"
   String savePercent(int n) => isUrdu ? '$n٪ بچت' : 'Save $n%';
+  String get goodMorning => _t('goodMorning');
+  String get goodAfternoon => _t('goodAfternoon');
+  String get goodEvening => _t('goodEvening');
+  String get searchHint => _t('searchHint');
+  String get noResults => _t('noResults');
+  String get popular => _t('popular');
+  String get letterReady => _t('letterReady');
+
+  /// Greeting for the time of day.
+  String greeting(DateTime now) => now.hour < 12
+      ? goodMorning
+      : now.hour < 17
+          ? goodAfternoon
+          : goodEvening;
+
+  /// "9 questions" / "9 سوالات"
+  String questionCount(int n) => isUrdu ? '$n سوالات' : '$n ${n == 1 ? 'question' : 'questions'}';
+
+  /// "4 of 9 done" / "9 میں سے 4 مکمل"
+  String progress(int done, int total) => isUrdu ? '$total میں سے $done مکمل' : '$done of $total done';
 }

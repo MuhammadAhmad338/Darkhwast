@@ -66,10 +66,28 @@ class _LetterFormScreenState extends State<LetterFormScreen> {
           if (saved != null && saved.isNotEmpty) _choices[field.key] = saved;
         default:
           final fromProfile = field.profileKey == null ? null : profile.get(field.profileKey!);
-          _controllers[field.key] = TextEditingController(text: saved ?? fromProfile ?? '');
+          _controllers[field.key] = TextEditingController(text: saved ?? fromProfile ?? '')
+            // Update the progress bar while typing.
+            ..addListener(_onTyping);
       }
     }
   }
+
+  int _filledCount = -1;
+
+  void _onTyping() {
+    final count = _filledRequired();
+    if (count != _filledCount) setState(() => _filledCount = count);
+  }
+
+  /// Is this box answered?
+  bool _isFilled(FieldDef field) => switch (field.type) {
+        FieldType.dropdown => true,
+        FieldType.date => (_choices[field.key] ?? '').isNotEmpty,
+        _ => _controllers[field.key]!.text.trim().isNotEmpty,
+      };
+
+  int _filledRequired() => template.fields.where((f) => f.required && _isFilled(f)).length;
 
   @override
   void didChangeDependencies() {
@@ -147,9 +165,17 @@ class _LetterFormScreenState extends State<LetterFormScreen> {
   @override
   Widget build(BuildContext context) {
     final s = context.watch<AppSettings>().strings;
+    final total = template.fields.where((f) => f.required).length;
+    final done = _filledRequired();
 
     return Scaffold(
-      appBar: AppBar(title: Text(template.title.get(s.lang))),
+      appBar: AppBar(
+        title: Text(template.title.get(s.lang)),
+        bottom: PreferredSize(
+          preferredSize: const Size.fromHeight(46),
+          child: _ProgressBar(label: s.progress(done, total), value: total == 0 ? 1 : done / total),
+        ),
+      ),
       body: Form(
         key: _formKey,
         child: ListView(
@@ -168,6 +194,7 @@ class _LetterFormScreenState extends State<LetterFormScreen> {
               _FieldLabel(
                 text: field.label.get(s.lang),
                 optional: field.required ? null : s.optional,
+                done: field.type != FieldType.dropdown && _isFilled(field),
               ),
               const SizedBox(height: 6),
               _buildField(field, s),
@@ -283,15 +310,33 @@ class _LetterFormScreenState extends State<LetterFormScreen> {
 /// The field's name, shown above its box (easier to read than a floating label,
 /// and long Urdu labels are never cut off).
 class _FieldLabel extends StatelessWidget {
-  const _FieldLabel({required this.text, this.optional});
+  const _FieldLabel({required this.text, this.optional, this.done = false});
 
   final String text;
 
   /// "optional" word, or null for required fields.
   final String? optional;
 
+  /// Shows a green tick once the box is answered.
+  final bool done;
+
   @override
   Widget build(BuildContext context) {
+    return Row(
+      children: [
+        Flexible(child: _text(context)),
+        const SizedBox(width: 6),
+        AnimatedScale(
+          scale: done ? 1 : 0,
+          duration: const Duration(milliseconds: 250),
+          curve: Curves.easeOutBack,
+          child: const Icon(Icons.check_circle, size: 18, color: Color(0xFF2E7D32)),
+        ),
+      ],
+    );
+  }
+
+  Widget _text(BuildContext context) {
     return Text.rich(
       TextSpan(
         text: text,
@@ -302,6 +347,58 @@ class _FieldLabel extends StatelessWidget {
               text: '  ($optional)',
               style: TextStyle(fontWeight: FontWeight.w400, color: Theme.of(context).colorScheme.onSurfaceVariant),
             ),
+        ],
+      ),
+    );
+  }
+}
+
+/// "4 of 9 done" with a bar that fills up, under the title.
+class _ProgressBar extends StatelessWidget {
+  const _ProgressBar({required this.label, required this.value});
+
+  final String label;
+  final double value;
+
+  @override
+  Widget build(BuildContext context) {
+    final complete = value >= 1;
+    final color = complete ? const Color(0xFF2E7D32) : Theme.of(context).colorScheme.primary;
+    return Padding(
+      padding: const EdgeInsets.fromLTRB(16, 0, 16, 10),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Row(
+            children: [
+              AnimatedSwitcher(
+                duration: const Duration(milliseconds: 250),
+                child: Icon(
+                  complete ? Icons.check_circle : Icons.edit_note,
+                  key: ValueKey(complete),
+                  size: 18,
+                  color: color,
+                ),
+              ),
+              const SizedBox(width: 6),
+              Text(label, style: TextStyle(fontSize: 13.5, fontWeight: FontWeight.w600, color: color)),
+            ],
+          ),
+          const SizedBox(height: 6),
+          ClipRRect(
+            borderRadius: BorderRadius.circular(8),
+            child: TweenAnimationBuilder<double>(
+              tween: Tween(end: value),
+              duration: const Duration(milliseconds: 350),
+              curve: Curves.easeOutCubic,
+              builder: (context, v, _) => LinearProgressIndicator(
+                value: v,
+                minHeight: 8,
+                color: color,
+                backgroundColor: color.withValues(alpha: 0.12),
+              ),
+            ),
+          ),
         ],
       ),
     );

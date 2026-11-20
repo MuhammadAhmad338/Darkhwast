@@ -216,13 +216,46 @@ class LetterCategory {
 
 /// Everything loaded from assets/templates/.
 class TemplateLibrary {
-  const TemplateLibrary({required this.categories, required this.templates});
+  const TemplateLibrary({required this.categories, required this.templates, this.popularIds = const []});
 
   final List<LetterCategory> categories;
   final Map<String, LetterTemplate> templates;
+
+  /// Letters shown in "Popular letters" on the home screen (from index.json).
+  final List<String> popularIds;
 
   List<LetterTemplate> lettersIn(LetterCategory category) => [
         for (final id in category.letterIds)
           if (templates[id] != null) templates[id]!,
       ];
+
+  List<LetterTemplate> get popular => [
+        for (final id in popularIds)
+          if (templates[id] != null) templates[id]!,
+      ];
+
+  /// The category a letter belongs to.
+  LetterCategory? categoryOf(String letterId) {
+    for (final c in categories) {
+      if (c.letterIds.contains(letterId)) return c;
+    }
+    return null;
+  }
+
+  /// Letters whose name or category matches [query], in English or Urdu.
+  List<LetterTemplate> search(String query) {
+    final words = query.toLowerCase().split(RegExp(r'\s+')).where((w) => w.isNotEmpty).toList();
+    if (words.isEmpty) return const [];
+    final results = <LetterTemplate>[];
+    for (final category in categories) {
+      for (final letter in lettersIn(category)) {
+        final haystack = [
+          ...letter.title.values.values,
+          ...category.title.values.values,
+        ].join(' ').toLowerCase();
+        if (words.every(haystack.contains)) results.add(letter);
+      }
+    }
+    return results;
+  }
 }

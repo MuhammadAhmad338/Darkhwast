@@ -30,6 +30,10 @@ class TemplateService {
         }
       }
     }
-    return TemplateLibrary(categories: categories, templates: templates);
+    return TemplateLibrary(
+      categories: categories,
+      templates: templates,
+      popularIds: [for (final id in (index['popular'] as List? ?? const [])) id.toString()],
+    );
   }
 }

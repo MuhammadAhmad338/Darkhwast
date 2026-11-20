@@ -4,10 +4,12 @@ import 'package:material_ui/material_ui.dart';
 import '../models/letter_template.dart';
 import '../providers/app_settings.dart';
 import '../providers/template_store.dart';
+import '../widgets/letter_card.dart';
+import '../widgets/motion.dart';
 import 'home_screen.dart';
 import 'letter_form_screen.dart';
 
-/// The letters inside one category.
+/// The letters inside one category, under a coloured banner.
 class LetterListScreen extends StatelessWidget {
   const LetterListScreen({super.key, required this.category});
 
@@ -20,76 +22,102 @@ class LetterListScreen extends StatelessWidget {
     final letters = context.watch<TemplateStore>().library?.lettersIn(category) ?? const [];
     final color = categoryColor(category.icon);
     final icon = categoryIcon(category.icon);
+    final dark = Color.lerp(color, Colors.black, 0.3)!;
     final muted = Theme.of(context).colorScheme.onSurfaceVariant;
 
     return Scaffold(
-      appBar: AppBar(title: Text(category.title.get(lang))),
-      body: letters.isEmpty
-          ? Center(
-              child: Padding(
-                padding: const EdgeInsets.all(32),
-                child: Column(
-                  mainAxisSize: MainAxisSize.min,
+      body: CustomScrollView(
+        slivers: [
+          SliverAppBar(
+            pinned: true,
+            expandedHeight: 190,
+            backgroundColor: color,
+            foregroundColor: Colors.white,
+            title: Text(category.title.get(lang), style: const TextStyle(color: Colors.white)),
+            flexibleSpace: FlexibleSpaceBar(
+              background: DecoratedBox(
+                decoration: BoxDecoration(
+                  gradient: LinearGradient(begin: Alignment.topLeft, end: Alignment.bottomRight, colors: [color, dark]),
+                ),
+                child: Stack(
                   children: [
-                    Container(
-                      width: 96,
-                      height: 96,
-                      decoration: BoxDecoration(color: color.withValues(alpha: 0.12), shape: BoxShape.circle),
-                      child: Icon(icon, size: 48, color: color),
+                    PositionedDirectional(
+                      end: -30,
+                      bottom: -30,
+                      child: Icon(icon, size: 170, color: Colors.white.withValues(alpha: 0.10)),
                     ),
-                    const SizedBox(height: 20),
-                    Text(s.soon, style: Theme.of(context).textTheme.titleLarge),
-                    const SizedBox(height: 8),
-                    Text(s.comingSoon, textAlign: TextAlign.center, style: TextStyle(fontSize: 17, color: muted)),
+                    PositionedDirectional(
+                      start: 20,
+                      bottom: 22,
+                      child: Row(
+                        children: [
+                          Hero(
+                            tag: categoryHeroTag(category),
+                            child: Container(
+                              width: 60,
+                              height: 60,
+                              decoration: BoxDecoration(
+                                color: Colors.white.withValues(alpha: 0.2),
+                                borderRadius: BorderRadius.circular(18),
+                              ),
+                              child: Icon(icon, size: 32, color: Colors.white),
+                            ),
+                          ),
+                          const SizedBox(width: 14),
+                          Text(
+                            s.letterCount(letters.length),
+                            style: TextStyle(fontSize: 16, color: Colors.white.withValues(alpha: 0.9), fontWeight: FontWeight.w600),
+                          ),
+                        ],
+                      ),
+                    ),
                   ],
                 ),
               ),
-            )
-          : ListView(
-              padding: const EdgeInsets.fromLTRB(16, 4, 16, 24),
-              children: [
-                Padding(
-                  padding: const EdgeInsets.fromLTRB(4, 0, 4, 12),
-                  child: Text(s.chooseLetter, style: TextStyle(fontSize: 16, color: muted)),
+            ),
+          ),
+          if (letters.isEmpty)
+            SliverFillRemaining(
+              hasScrollBody: false,
+              child: Center(
+                child: Padding(
+                  padding: const EdgeInsets.all(32),
+                  child: Text(s.comingSoon, textAlign: TextAlign.center, style: TextStyle(fontSize: 17, color: muted)),
                 ),
-                for (final letter in letters)
-                  Padding(
-                    padding: const EdgeInsets.only(bottom: 12),
-                    child: Card(
-                      clipBehavior: Clip.antiAlias,
-                      child: InkWell(
-                        onTap: () => Navigator.of(context).push(
-                          MaterialPageRoute<void>(builder: (_) => LetterFormScreen(template: letter)),
-                        ),
-                        child: Padding(
-                          padding: const EdgeInsets.all(16),
-                          child: Row(
-                            children: [
-                              Container(
-                                width: 52,
-                                height: 52,
-                                decoration: BoxDecoration(
-                                  color: color.withValues(alpha: 0.12),
-                                  borderRadius: BorderRadius.circular(14),
-                                ),
-                                child: Icon(Icons.description_outlined, color: color, size: 28),
-                              ),
-                              const SizedBox(width: 16),
-                              Expanded(
-                                child: Text(
-                                  letter.title.get(lang),
-                                  style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w600),
-                                ),
-                              ),
-                              Icon(Icons.chevron_right, color: muted),
-                            ],
-                          ),
-                        ),
+              ),
+            )
+          else ...[
+            SliverPadding(
+              padding: const EdgeInsets.fromLTRB(20, 18, 20, 10),
+              sliver: SliverToBoxAdapter(
+                child: Text(s.chooseLetter, style: TextStyle(fontSize: 16, color: muted, fontWeight: FontWeight.w500)),
+              ),
+            ),
+            SliverPadding(
+              padding: const EdgeInsets.fromLTRB(16, 0, 16, 28),
+              sliver: SliverList.separated(
+                itemCount: letters.length,
+                separatorBuilder: (_, _) => const SizedBox(height: 12),
+                itemBuilder: (context, i) {
+                  final letter = letters[i];
+                  return FadeSlideIn(
+                    index: i,
+                    child: LetterCard(
+                      title: letter.title.get(lang),
+                      subtitle: s.questionCount(letter.fields.length),
+                      color: color,
+                      icon: Icons.description_outlined,
+                      onTap: () => Navigator.of(context).push(
+                        MaterialPageRoute<void>(builder: (_) => LetterFormScreen(template: letter)),
                       ),
                     ),
-                  ),
-              ],
+                  );
+                },
+              ),
             ),
+          ],
+        ],
+      ),
     );
   }
 }

@@ -29,6 +29,12 @@ void main() {
     }
   });
 
+  test('every "popular" letter exists', () {
+    for (final id in (index['popular'] as List? ?? const [])) {
+      expect(ids, contains(id), reason: 'Popular letter "$id" is not in any category');
+    }
+  });
+
   test('every template file is listed in index.json', () {
     final files = Directory('assets/templates')
         .listSync()

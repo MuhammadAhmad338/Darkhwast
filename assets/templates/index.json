@@ -1,4 +1,12 @@
 {
+  "popular": [
+    "leave_sick_student",
+    "complaint_electricity",
+    "affidavit_lost_document",
+    "police_lost_report",
+    "school_character_certificate",
+    "bank_atm_block"
+  ],
   "categories": [
     {
       "id": "leave",

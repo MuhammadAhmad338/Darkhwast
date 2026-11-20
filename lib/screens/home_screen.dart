@@ -2,17 +2,21 @@ import 'package:provider/provider.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../l10n/app_strings.dart';
+import '../models/letter_template.dart';
 import '../providers/app_settings.dart';
 import '../providers/template_store.dart';
 import '../theme.dart';
 import '../widgets/app_logo.dart';
 import '../widgets/category_tile.dart';
+import '../widgets/motion.dart';
 import 'language_select_screen.dart';
+import 'letter_form_screen.dart';
 import 'letter_list_screen.dart';
 import 'onboarding/overview_screen.dart';
 import 'pro/paywall_screen.dart';
+import 'search_screen.dart';
 
-/// Green header + grid of letter categories.
+/// Blue header with search, "Popular letters", and the grid of categories.
 class HomeScreen extends StatelessWidget {
   const HomeScreen({super.key});
 
@@ -38,22 +42,24 @@ class HomeScreen extends StatelessWidget {
               ),
             )
           else ...[
-              SliverPadding(
-                padding: const EdgeInsets.fromLTRB(20, 24, 20, 12),
-                sliver: SliverToBoxAdapter(
-                  child: Text(s.categories, style: Theme.of(context).textTheme.titleLarge),
-                ),
-              ),
-              SliverPadding(
-                padding: const EdgeInsets.fromLTRB(16, 0, 16, 32),
-                sliver: SliverGrid.count(
-                  crossAxisCount: 2,
-                  mainAxisSpacing: 12,
-                  crossAxisSpacing: 12,
-                  childAspectRatio: s.isUrdu ? 0.82 : 0.9,
-                  children: [
-                    for (final category in lib.categories)
-                      CategoryTile(
+            if (lib.popular.isNotEmpty) ...[
+              _SectionTitle(text: s.popular, icon: Icons.local_fire_department, iconColor: const Color(0xFFF4511E)),
+              SliverToBoxAdapter(child: _PopularRow(library: lib, strings: s)),
+            ],
+            _SectionTitle(text: s.categories, icon: Icons.apps_rounded, iconColor: brandColor),
+            SliverPadding(
+              padding: const EdgeInsets.fromLTRB(16, 0, 16, 32),
+              sliver: SliverGrid.count(
+                crossAxisCount: 2,
+                mainAxisSpacing: 12,
+                crossAxisSpacing: 12,
+                childAspectRatio: s.isUrdu ? 0.86 : 0.95,
+                children: [
+                  for (final (i, category) in lib.categories.indexed)
+                    FadeSlideIn(
+                      index: i + 2,
+                      child: CategoryTile(
+                        heroTag: categoryHeroTag(category),
                         icon: categoryIcon(category.icon),
                         color: categoryColor(category.icon),
                         title: category.title.get(s.lang),
@@ -63,11 +69,38 @@ class HomeScreen extends StatelessWidget {
                           MaterialPageRoute<void>(builder: (_) => LetterListScreen(category: category)),
                         ),
                       ),
-                  ],
-                ),
+                    ),
+                ],
               ),
+            ),
           ],
         ],
+      ),
+    );
+  }
+}
+
+class _SectionTitle extends StatelessWidget {
+  const _SectionTitle({required this.text, required this.icon, required this.iconColor});
+
+  final String text;
+  final IconData icon;
+  final Color iconColor;
+
+  @override
+  Widget build(BuildContext context) {
+    return SliverPadding(
+      padding: const EdgeInsets.fromLTRB(20, 22, 20, 12),
+      sliver: SliverToBoxAdapter(
+        child: Row(
+          children: [
+            Icon(icon, color: iconColor, size: 22),
+            const SizedBox(width: 8),
+            Flexible(
+              child: Text(text, maxLines: 1, overflow: TextOverflow.ellipsis, style: Theme.of(context).textTheme.titleLarge),
+            ),
+          ],
+        ),
       ),
     );
   }
@@ -81,78 +114,195 @@ class _Header extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final s = strings;
-    return Container(
-      decoration: const BoxDecoration(
-        gradient: LinearGradient(
-          begin: Alignment.topLeft,
-          end: Alignment.bottomRight,
-          colors: [brandColor, brandColorDark],
+    return ClipRRect(
+      borderRadius: const BorderRadius.vertical(bottom: Radius.circular(32)),
+      child: Container(
+        decoration: const BoxDecoration(
+          gradient: LinearGradient(
+            begin: Alignment.topLeft,
+            end: Alignment.bottomRight,
+            colors: [Color(0xFF2A5FBF), brandColor, brandColorDark],
+          ),
         ),
-        borderRadius: BorderRadius.vertical(bottom: Radius.circular(28)),
-      ),
-      child: SafeArea(
-        bottom: false,
-        child: Padding(
-          padding: const EdgeInsets.fromLTRB(20, 12, 8, 24),
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              Row(
-                children: [
-                  const AppLogo(size: 44),
-                  const SizedBox(width: 12),
-                  Expanded(
-                    child: Text(
-                      s.appName,
-                      style: const TextStyle(fontSize: 24, fontWeight: FontWeight.w700, color: Colors.white),
+        child: Stack(
+          children: [
+            // Soft circles in the background, just for looks.
+            const PositionedDirectional(top: -60, end: -40, child: _Bubble(size: 200, opacity: 0.08)),
+            const PositionedDirectional(top: 90, end: 70, child: _Bubble(size: 70, opacity: 0.07)),
+            const PositionedDirectional(bottom: -50, start: -30, child: _Bubble(size: 150, opacity: 0.06)),
+            SafeArea(
+              bottom: false,
+              child: Padding(
+                padding: const EdgeInsets.fromLTRB(20, 10, 8, 22),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Row(
+                      children: [
+                        const AppLogo(size: 42),
+                        const SizedBox(width: 12),
+                        Expanded(
+                          child: Text(
+                            s.appName,
+                            style: const TextStyle(fontSize: 23, fontWeight: FontWeight.w700, color: Colors.white),
+                          ),
+                        ),
+                        _HeaderButton(
+                          icon: Icons.workspace_premium,
+                          color: const Color(0xFFFFD54F),
+                          tooltip: s.pro,
+                          onTap: () => openProFeature(context),
+                        ),
+                        _HeaderButton(
+                          icon: Icons.help_outline,
+                          tooltip: s.help,
+                          onTap: () => Navigator.of(context).push(
+                            MaterialPageRoute<void>(
+                              builder: (context) => OverviewScreen(onFinish: () => Navigator.of(context).pop()),
+                            ),
+                          ),
+                        ),
+                        _HeaderButton(
+                          icon: Icons.translate,
+                          tooltip: s.language,
+                          onTap: () => Navigator.of(context).push(
+                            MaterialPageRoute<void>(builder: (_) => const LanguageSelectScreen()),
+                          ),
+                        ),
+                      ],
                     ),
-                  ),
-                  IconButton(
-                    icon: const Icon(Icons.workspace_premium, color: Color(0xFFFFD54F)),
-                    tooltip: s.pro,
-                    onPressed: () => openProFeature(context),
-                  ),
-                  IconButton(
-                    icon: const Icon(Icons.help_outline, color: Colors.white),
-                    tooltip: s.help,
-                    onPressed: () => Navigator.of(context).push(
-                      MaterialPageRoute<void>(
-                        builder: (context) => OverviewScreen(onFinish: () => Navigator.of(context).pop()),
+                    const SizedBox(height: 18),
+                    Padding(
+                      padding: const EdgeInsetsDirectional.only(end: 12),
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          Text(
+                            '${s.greeting(DateTime.now())} 👋',
+                            style: TextStyle(fontSize: 16, color: Colors.white.withValues(alpha: 0.8)),
+                          ),
+                          // Nastaliq letters are tall, so Urdu needs more room between lines.
+                          SizedBox(height: s.isUrdu ? 16 : 2),
+                          Text(
+                            s.homeQuestion,
+                            style: const TextStyle(fontSize: 24, fontWeight: FontWeight.w700, color: Colors.white),
+                          ),
+                          const SizedBox(height: 16),
+                          _SearchBar(hint: s.searchHint),
+                          const SizedBox(height: 12),
+                          Wrap(
+                            spacing: 8,
+                            runSpacing: 8,
+                            children: [
+                              _Chip(icon: Icons.wifi_off, label: s.offline),
+                              const _Chip(icon: Icons.translate, label: 'English · اردو'),
+                            ],
+                          ),
+                        ],
                       ),
                     ),
-                  ),
-                  IconButton(
-                    icon: const Icon(Icons.translate, color: Colors.white),
-                    tooltip: s.language,
-                    onPressed: () => Navigator.of(context).push(
-                      MaterialPageRoute<void>(builder: (_) => const LanguageSelectScreen()),
-                    ),
-                  ),
-                ],
-              ),
-              const SizedBox(height: 20),
-              Padding(
-                padding: const EdgeInsetsDirectional.only(end: 12),
-                child: Text(
-                  s.homeQuestion,
-                  style: const TextStyle(fontSize: 22, fontWeight: FontWeight.w600, color: Colors.white),
+                  ],
                 ),
               ),
-              const SizedBox(height: 12),
-              Wrap(
-                spacing: 8,
-                runSpacing: 8,
-                children: [
-                  _Chip(icon: Icons.wifi_off, label: s.offline),
-                  const _Chip(icon: Icons.translate, label: 'English · اردو'),
-                ],
-              ),
-            ],
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+/// White round icon button on the blue header.
+class _HeaderButton extends StatelessWidget {
+  const _HeaderButton({required this.icon, required this.tooltip, required this.onTap, this.color = Colors.white});
+
+  final IconData icon;
+  final String tooltip;
+  final VoidCallback onTap;
+  final Color color;
+
+  @override
+  Widget build(BuildContext context) {
+    return Padding(
+      padding: const EdgeInsetsDirectional.only(end: 6),
+      child: Tooltip(
+        message: tooltip,
+        child: Pressable(
+          onTap: onTap,
+          scale: 0.88,
+          child: Container(
+            width: 42,
+            height: 42,
+            decoration: BoxDecoration(color: Colors.white.withValues(alpha: 0.14), shape: BoxShape.circle),
+            child: Icon(icon, color: color, size: 22),
           ),
         ),
       ),
     );
   }
+}
+
+/// Looks like a search box; tapping it opens the search screen.
+class _SearchBar extends StatelessWidget {
+  const _SearchBar({required this.hint});
+
+  final String hint;
+
+  @override
+  Widget build(BuildContext context) {
+    return Pressable(
+      scale: 0.98,
+      onTap: () => Navigator.of(context).push(
+        PageRouteBuilder<void>(
+          transitionDuration: const Duration(milliseconds: 250),
+          pageBuilder: (_, _, _) => const SearchScreen(),
+          transitionsBuilder: (_, animation, _, child) => FadeTransition(opacity: animation, child: child),
+        ),
+      ),
+      child: Hero(
+        tag: 'search-bar',
+        child: Material(
+          color: Colors.white,
+          borderRadius: BorderRadius.circular(16),
+          elevation: 3,
+          shadowColor: Colors.black26,
+          child: SizedBox(
+            height: 54,
+            child: Row(
+              children: [
+                const SizedBox(width: 14),
+                const Icon(Icons.search, color: brandColor),
+                const SizedBox(width: 10),
+                Expanded(
+                  child: Text(
+                    hint,
+                    maxLines: 1,
+                    overflow: TextOverflow.ellipsis,
+                    style: TextStyle(fontSize: 15, color: Theme.of(context).colorScheme.onSurfaceVariant),
+                  ),
+                ),
+                const SizedBox(width: 14),
+              ],
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+class _Bubble extends StatelessWidget {
+  const _Bubble({required this.size, required this.opacity});
+
+  final double size;
+  final double opacity;
+
+  @override
+  Widget build(BuildContext context) => Container(
+        width: size,
+        height: size,
+        decoration: BoxDecoration(color: Colors.white.withValues(alpha: opacity), shape: BoxShape.circle),
+      );
 }
 
 class _Chip extends StatelessWidget {
@@ -180,6 +330,86 @@ class _Chip extends StatelessWidget {
     );
   }
 }
+
+/// Side-scrolling cards for the most-used letters: one tap to the form.
+class _PopularRow extends StatelessWidget {
+  const _PopularRow({required this.library, required this.strings});
+
+  final TemplateLibrary library;
+  final AppStrings strings;
+
+  @override
+  Widget build(BuildContext context) {
+    final letters = library.popular;
+    return SizedBox(
+      height: strings.isUrdu ? 156 : 128,
+      child: ListView.separated(
+        scrollDirection: Axis.horizontal,
+        padding: const EdgeInsets.symmetric(horizontal: 16),
+        itemCount: letters.length,
+        separatorBuilder: (_, _) => const SizedBox(width: 12),
+        itemBuilder: (context, i) {
+          final letter = letters[i];
+          final category = library.categoryOf(letter.id);
+          final color = categoryColor(category?.icon ?? '');
+          return FadeSlideIn(
+            index: i,
+            child: Pressable(
+              onTap: () => Navigator.of(context).push(
+                MaterialPageRoute<void>(builder: (_) => LetterFormScreen(template: letter)),
+              ),
+              child: Container(
+                width: 158,
+                padding: const EdgeInsets.all(14),
+                decoration: BoxDecoration(
+                  borderRadius: BorderRadius.circular(20),
+                  gradient: LinearGradient(
+                    begin: Alignment.topLeft,
+                    end: Alignment.bottomRight,
+                    colors: [color, Color.lerp(color, Colors.black, 0.25)!],
+                  ),
+                  boxShadow: [BoxShadow(color: color.withValues(alpha: 0.35), blurRadius: 12, offset: const Offset(0, 5))],
+                ),
+                child: Stack(
+                  children: [
+                    PositionedDirectional(
+                      end: -14,
+                      bottom: -14,
+                      child: Icon(categoryIcon(category?.icon ?? ''), size: 70, color: Colors.white.withValues(alpha: 0.15)),
+                    ),
+                    Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Container(
+                          width: 34,
+                          height: 34,
+                          decoration: BoxDecoration(color: Colors.white.withValues(alpha: 0.2), borderRadius: BorderRadius.circular(10)),
+                          child: Icon(categoryIcon(category?.icon ?? ''), size: 19, color: Colors.white),
+                        ),
+                        const Spacer(),
+                        Text(
+                          letter.title.get(strings.lang),
+                          maxLines: 2,
+                          overflow: TextOverflow.ellipsis,
+                          style: TextStyle(fontSize: strings.isUrdu ? 14 : 15, fontWeight: FontWeight.w700, color: Colors.white),
+                        ),
+                        // Room for Nastaliq's low strokes, which hang below the line.
+                        if (strings.isUrdu) const SizedBox(height: 6),
+                      ],
+                    ),
+                  ],
+                ),
+              ),
+            ),
+          );
+        },
+      ),
+    );
+  }
+}
+
+/// Shared by the home tile and the category screen, so the icon "flies" across.
+String categoryHeroTag(LetterCategory category) => 'category-icon-${category.id}';
 
 /// Icon names used in index.json → icons. Add a line here for a new icon.
 IconData categoryIcon(String name) => switch (name) {
