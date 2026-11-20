@@ -1,4 +1,4 @@
-package pk.darkhwast.app
+package com.darkhwast.app
 
 import io.flutter.embedding.android.FlutterActivity
 

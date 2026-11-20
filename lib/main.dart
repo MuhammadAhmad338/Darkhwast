@@ -1,15 +1,14 @@
+import 'app.dart';
 import 'package:flutter/services.dart';
 import 'package:intl/date_symbol_data_local.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 import 'package:shared_preferences/shared_preferences.dart';
-
-import 'app.dart';
+import 'providers/pro_store.dart';
+import 'services/pro_backend.dart';
 import 'providers/app_settings.dart';
 import 'providers/branding_store.dart';
-import 'providers/pro_store.dart';
 import 'providers/template_store.dart';
-import 'services/pro_backend.dart';
 import 'services/profile_repository.dart';
 
 Future<void> main() async {
@@ -27,7 +26,7 @@ Future<void> main() async {
       // Pro status is checked in the background; the app doesn't wait for it.
       pro: ProStore(ProBackend.create(), prefs)..init(),
       branding: BrandingStore(prefs)..load(),
-      child: const DarkhwastApp(),
+      child: const DarkhwastApp()
     ),
   );
 }
