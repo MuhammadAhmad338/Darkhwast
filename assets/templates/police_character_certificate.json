@@ -27,12 +27,12 @@
         {
           "value": "sho",
           "label": {
-            "en": "SHO (Police Station)",
-            "ur": "ایس ایچ او"
+            "en": "Officer in Charge (Police Station)",
+            "ur": "انچارج تھانہ"
           },
           "text": {
-            "en": "The Station House Officer (SHO)",
-            "ur": "جناب ایس ایچ او صاحب"
+            "en": "The Officer in Charge",
+            "ur": "جناب انچارج تھانہ صاحب"
           }
         }
       ],
@@ -46,8 +46,8 @@
         "ur": "دفتر / تھانہ اور شہر"
       },
       "hint": {
-        "en": "District Police Office, Lahore",
-        "ur": "ڈسٹرکٹ پولیس آفس، لاہور"
+        "en": "Central Police Station, City name",
+        "ur": "مرکزی تھانہ، شہر کا نام"
       }
     },
     {
@@ -116,8 +116,8 @@
       "key": "cnic",
       "type": "cnic",
       "label": {
-        "en": "Your CNIC number",
-        "ur": "آپ کا شناختی کارڈ نمبر"
+        "en": "Your ID / Passport number",
+        "ur": "آپ کا شناختی کارڈ / پاسپورٹ نمبر"
       },
       "profile": "cnic"
     },
@@ -211,15 +211,15 @@
       },
       {
         "type": "paragraph",
-        "text": "I, {name}, {relation} {father_name}, holder of CNIC No. {cnic}, resident of {address}, need a Police Character Certificate for {purpose}. No case has ever been registered against me, and I have no criminal record."
+        "text": "I, {name}, {relation} {father_name}, holder of ID / Passport No. {cnic}, resident of {address}, need a Police Character Certificate for {purpose}. No case has ever been registered against me, and I have no criminal record."
       },
       {
         "type": "paragraph",
-        "text": "Kindly verify my record and issue me a Character Certificate. Copies of my CNIC and photographs are attached. I shall be grateful to you."
+        "text": "Kindly verify my record and issue me a Character Certificate. Copies of my ID card / passport and photographs are attached. I shall be grateful to you."
       },
       {
         "type": "text",
-        "text": "Yours faithfully,\n{name}\nCNIC: {cnic}\nMobile: {phone}\nDate: {today}"
+        "text": "Yours faithfully,\n{name}\nID No: {cnic}\nMobile: {phone}\nDate: {today}"
       }
     ],
     "ur": [
@@ -237,15 +237,15 @@
       },
       {
         "type": "paragraph",
-        "text": "گزارش ہے کہ میں {name} {relation} {father_name}، شناختی کارڈ نمبر {cnic}، ساکن {address} ہوں۔ مجھے {purpose} کے لیے پولیس کریکٹر سرٹیفکیٹ درکار ہے۔ میرے خلاف کبھی کوئی مقدمہ درج نہیں ہوا اور نہ ہی میرا کوئی مجرمانہ ریکارڈ ہے۔"
+        "text": "گزارش ہے کہ میں {name} {relation} {father_name}، شناختی / پاسپورٹ نمبر {cnic}، ساکن {address} ہوں۔ مجھے {purpose} کے لیے پولیس کریکٹر سرٹیفکیٹ درکار ہے۔ میرے خلاف کبھی کوئی مقدمہ درج نہیں ہوا اور نہ ہی میرا کوئی مجرمانہ ریکارڈ ہے۔"
       },
       {
         "type": "paragraph",
-        "text": "لہٰذا آپ سے التماس ہے کہ میرے ریکارڈ کی تصدیق کر کے مجھے کریکٹر سرٹیفکیٹ جاری کیا جائے۔ شناختی کارڈ کی نقل اور تصاویر منسلک ہیں۔ آپ کی عین نوازش ہوگی۔"
+        "text": "لہٰذا آپ سے التماس ہے کہ میرے ریکارڈ کی تصدیق کر کے مجھے کریکٹر سرٹیفکیٹ جاری کیا جائے۔ شناختی کارڈ / پاسپورٹ کی نقل اور تصاویر منسلک ہیں۔ آپ کی عین نوازش ہوگی۔"
       },
       {
         "type": "text",
-        "text": "{relation:son=العارض|*=العارضہ}\n{name}\nشناختی کارڈ نمبر: {cnic}\nموبائل نمبر: {phone}\nتاریخ: {today}"
+        "text": "{relation:son=العارض|*=العارضہ}\n{name}\nشناختی / پاسپورٹ نمبر: {cnic}\nموبائل نمبر: {phone}\nتاریخ: {today}"
       }
     ]
   }

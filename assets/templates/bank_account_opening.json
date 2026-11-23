@@ -25,8 +25,8 @@
         "ur": "برانچ کا نام اور شہر"
       },
       "hint": {
-        "en": "Mall Road Branch, Lahore",
-        "ur": "مال روڈ برانچ، لاہور"
+        "en": "Main Street Branch, City name",
+        "ur": "مین برانچ، شہر کا نام"
       }
     },
     {
@@ -95,8 +95,8 @@
       "key": "cnic",
       "type": "cnic",
       "label": {
-        "en": "Your CNIC number",
-        "ur": "آپ کا شناختی کارڈ نمبر"
+        "en": "Your ID / Passport number",
+        "ur": "آپ کا شناختی کارڈ / پاسپورٹ نمبر"
       },
       "profile": "cnic"
     },
@@ -126,7 +126,7 @@
       },
       {
         "type": "paragraph",
-        "text": "I, {name}, holder of CNIC No. {cnic}, resident of {address}, wish to open a {account_type} in your branch. Copies of my CNIC and other required documents are attached with this application."
+        "text": "I, {name}, holder of ID / Passport No. {cnic}, resident of {address}, wish to open a {account_type} in your branch. Copies of my ID card / passport and other required documents are attached with this application."
       },
       {
         "type": "paragraph",
@@ -134,7 +134,7 @@
       },
       {
         "type": "text",
-        "text": "Yours faithfully,\n{name}\nCNIC: {cnic}\nMobile: {phone}\nDate: {today}"
+        "text": "Yours faithfully,\n{name}\nID No: {cnic}\nMobile: {phone}\nDate: {today}"
       }
     ],
     "ur": [
@@ -152,7 +152,7 @@
       },
       {
         "type": "paragraph",
-        "text": "گزارش ہے کہ مجھے آپ کی برانچ میں {account_type} کھلوانا ہے۔ میرا نام {name}، شناختی کارڈ نمبر {cnic} اور پتہ {address} ہے۔ اس درخواست کے ساتھ شناختی کارڈ کی نقل اور دیگر ضروری کاغذات منسلک ہیں۔"
+        "text": "گزارش ہے کہ مجھے آپ کی برانچ میں {account_type} کھلوانا ہے۔ میرا نام {name}، شناختی / پاسپورٹ نمبر {cnic} اور پتہ {address} ہے۔ اس درخواست کے ساتھ شناختی کارڈ / پاسپورٹ کی نقل اور دیگر ضروری کاغذات منسلک ہیں۔"
       },
       {
         "type": "paragraph",
@@ -160,7 +160,7 @@
       },
       {
         "type": "text",
-        "text": "فقط\n{name}\nشناختی کارڈ نمبر: {cnic}\nموبائل نمبر: {phone}\nتاریخ: {today}"
+        "text": "فقط\n{name}\nشناختی / پاسپورٹ نمبر: {cnic}\nموبائل نمبر: {phone}\nتاریخ: {today}"
       }
     ]
   }

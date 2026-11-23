@@ -254,16 +254,17 @@ class _LetterFormScreenState extends State<LetterFormScreen> {
         );
 
       case FieldType.cnic:
+        // ID / passport number: any country's format is accepted.
         return TextFormField(
           controller: _controllers[field.key],
-          keyboardType: TextInputType.number,
+          keyboardType: TextInputType.visiblePassword, // letters + numbers, no autocorrect
           textDirection: TextDirection.ltr,
-          inputFormatters: [CnicInputFormatter()],
-          decoration: InputDecoration(hintText: '12345-1234567-1'),
+          textCapitalization: TextCapitalization.characters,
+          decoration: InputDecoration(hintText: hint ?? 'e.g. AB1234567'),
           validator: (v) {
             final empty = requiredCheck(v);
             if (empty != null) return empty;
-            if (v != null && v.isNotEmpty && !cnicPattern.hasMatch(v)) return s.cnicError;
+            if (v != null && v.isNotEmpty && !idPattern.hasMatch(v.trim())) return s.idError;
             return null;
           },
         );
@@ -274,7 +275,7 @@ class _LetterFormScreenState extends State<LetterFormScreen> {
           keyboardType: TextInputType.phone,
           textDirection: TextDirection.ltr,
           inputFormatters: [FilteringTextInputFormatter.allow(RegExp(r'[0-9+]'))],
-          decoration: InputDecoration(hintText: '03001234567'),
+          decoration: InputDecoration(hintText: '+14155550123'),
           validator: (v) {
             final empty = requiredCheck(v);
             if (empty != null) return empty;

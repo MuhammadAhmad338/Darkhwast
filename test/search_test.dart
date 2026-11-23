@@ -11,7 +11,7 @@ void main() {
   List<String> ids(String q) => lib.search(q).map((t) => t.id).toList();
 
   test('finds letters by English words, ignoring capitals', () {
-    expect(ids('cnic'), contains('police_lost_report'));
+    expect(ids('id card'), contains('police_lost_report'));
     expect(ids('Sick Leave'), containsAll(['leave_sick_student', 'leave_sick_employee']));
   });
 

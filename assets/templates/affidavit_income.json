@@ -71,8 +71,8 @@
       "key": "cnic",
       "type": "cnic",
       "label": {
-        "en": "Your CNIC number",
-        "ur": "آپ کا شناختی کارڈ نمبر"
+        "en": "Your ID / Passport number",
+        "ur": "آپ کا شناختی کارڈ / پاسپورٹ نمبر"
       },
       "profile": "cnic"
     },
@@ -99,10 +99,14 @@
     },
     {
       "key": "monthly_income",
-      "type": "number",
+      "type": "text",
       "label": {
-        "en": "Total monthly income (Rs.)",
-        "ur": "کل ماہانہ آمدنی (روپے)"
+        "en": "Total monthly income (with currency)",
+        "ur": "کل ماہانہ آمدنی (کرنسی کے ساتھ)"
+      },
+      "hint": {
+        "en": "e.g. $1,200 or Rs 40,000",
+        "ur": "مثلاً 40,000 روپے"
       }
     },
     {
@@ -139,7 +143,7 @@
     "en": [
       {
         "type": "note",
-        "text": "To be printed on stamp paper of the required value and attested by an Oath Commissioner / Notary Public."
+        "text": "To be signed before a Notary Public / Commissioner for Oaths. Print it on stamp paper if your country requires it."
       },
       {
         "type": "heading",
@@ -152,13 +156,13 @@
       },
       {
         "type": "paragraph",
-        "text": "I, {name}, {relation} {father_name}, holder of CNIC No. {cnic}, resident of {address}, do hereby solemnly affirm and declare as under:"
+        "text": "I, {name}, {relation} {father_name}, holder of ID / Passport No. {cnic}, resident of {address}, do hereby solemnly affirm and declare as under:"
       },
       {
         "type": "numbered",
         "items": [
           "That I earn my living as {income_source}.",
-          "That my total monthly income from all sources is Rs. {monthly_income}.",
+          "That my total monthly income from all sources is {monthly_income}.",
           "That I have no other source of income.",
           "That {dependents} members of my family depend on my income.",
           "That this affidavit is being made for {purpose}.",
@@ -167,7 +171,7 @@
       },
       {
         "type": "signature",
-        "text": "DEPONENT\n{name}\nCNIC: {cnic}"
+        "text": "DEPONENT\n{name}\nID No: {cnic}"
       },
       {
         "type": "heading",
@@ -185,7 +189,7 @@
     "ur": [
       {
         "type": "note",
-        "text": "یہ بیانِ حلفی مطلوبہ مالیت کے اشٹام پیپر پر تحریر کر کے اوتھ کمشنر / نوٹری پبلک سے تصدیق کروایا جائے۔"
+        "text": "یہ بیانِ حلفی نوٹری پبلک / اوتھ کمشنر کے سامنے دستخط کر کے تصدیق کروایا جائے۔ اگر آپ کے ملک میں ضروری ہو تو اسے اشٹام پیپر پر تحریر کریں۔"
       },
       {
         "type": "heading",
@@ -198,13 +202,13 @@
       },
       {
         "type": "paragraph",
-        "text": "منکہ {name} {relation} {father_name}، شناختی کارڈ نمبر {cnic}، ساکن {address}، حلفاً اقرار {relation:son=کرتا|*=کرتی} ہوں کہ:"
+        "text": "منکہ {name} {relation} {father_name}، شناختی / پاسپورٹ نمبر {cnic}، ساکن {address}، حلفاً اقرار {relation:son=کرتا|*=کرتی} ہوں کہ:"
       },
       {
         "type": "numbered",
         "items": [
           "یہ کہ میرا ذریعہ معاش {income_source} ہے۔",
-          "یہ کہ تمام ذرائع سے میری کل ماہانہ آمدنی {monthly_income} روپے ہے۔",
+          "یہ کہ تمام ذرائع سے میری کل ماہانہ آمدنی {monthly_income} ہے۔",
           "یہ کہ اس کے علاوہ میرا کوئی اور ذریعہ آمدن نہیں ہے۔",
           "یہ کہ میرے خاندان کے {dependents} افراد میری آمدنی پر انحصار کرتے ہیں۔",
           "یہ کہ یہ بیانِ حلفی {purpose} کے لیے دیا جا رہا ہے۔",
@@ -213,7 +217,7 @@
       },
       {
         "type": "signature",
-        "text": "حلف کنندہ\n{name}\nشناختی کارڈ نمبر: {cnic}"
+        "text": "حلف کنندہ\n{name}\nشناختی / پاسپورٹ نمبر: {cnic}"
       },
       {
         "type": "heading",

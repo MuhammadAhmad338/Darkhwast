@@ -92,8 +92,8 @@
       "key": "cnic",
       "type": "cnic",
       "label": {
-        "en": "Your CNIC number",
-        "ur": "آپ کا شناختی کارڈ نمبر"
+        "en": "Your ID / Passport number",
+        "ur": "آپ کا شناختی کارڈ / پاسپورٹ نمبر"
       },
       "profile": "cnic"
     },
@@ -227,7 +227,7 @@
     "en": [
       {
         "type": "text",
-        "text": "To\nThe Station House Officer (SHO),\nPolice Station {police_station},\n{city}."
+        "text": "To\nThe Officer in Charge,\n{police_station} Police Station,\n{city}."
       },
       {
         "type": "subject",
@@ -239,7 +239,7 @@
       },
       {
         "type": "paragraph",
-        "text": "I, {name}, {relation} {father_name}, holder of CNIC No. {cnic}, resident of {address}, respectfully state that an incident of {incident} took place with me on {incident_date} at {incident_place}."
+        "text": "I, {name}, {relation} {father_name}, holder of ID / Passport No. {cnic}, resident of {address}, respectfully state that an incident of {incident} took place with me on {incident_date} at {incident_place}."
       },
       {
         "type": "paragraph",
@@ -255,13 +255,13 @@
       },
       {
         "type": "text",
-        "text": "Yours faithfully,\n{name}\nCNIC: {cnic}\nMobile: {phone}\nDate: {today}"
+        "text": "Yours faithfully,\n{name}\nID No: {cnic}\nMobile: {phone}\nDate: {today}"
       }
     ],
     "ur": [
       {
         "type": "text",
-        "text": "بخدمت جناب ایس ایچ او صاحب\nتھانہ {police_station}\n{city}"
+        "text": "بخدمت جناب انچارج صاحب\nتھانہ {police_station}\n{city}"
       },
       {
         "type": "subject",
@@ -273,7 +273,7 @@
       },
       {
         "type": "paragraph",
-        "text": "گزارش ہے کہ میں {name} {relation} {father_name}، شناختی کارڈ نمبر {cnic}، ساکن {address} ہوں۔ مورخہ {incident_date} کو میرے ساتھ {incident} کی واردات پیش آئی۔ واردات کی جگہ: {incident_place}۔"
+        "text": "گزارش ہے کہ میں {name} {relation} {father_name}، شناختی / پاسپورٹ نمبر {cnic}، ساکن {address} ہوں۔ مورخہ {incident_date} کو میرے ساتھ {incident} کی واردات پیش آئی۔ واردات کی جگہ: {incident_place}۔"
       },
       {
         "type": "paragraph",
@@ -289,7 +289,7 @@
       },
       {
         "type": "text",
-        "text": "{relation:son=العارض|*=العارضہ}\n{name}\nشناختی کارڈ نمبر: {cnic}\nموبائل نمبر: {phone}\nتاریخ: {today}"
+        "text": "{relation:son=العارض|*=العارضہ}\n{name}\nشناختی / پاسپورٹ نمبر: {cnic}\nموبائل نمبر: {phone}\nتاریخ: {today}"
       }
     ]
   }

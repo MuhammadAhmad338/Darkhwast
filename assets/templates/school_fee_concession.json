@@ -139,10 +139,14 @@
     },
     {
       "key": "monthly_income",
-      "type": "number",
+      "type": "text",
       "label": {
-        "en": "Family monthly income (Rs.)",
-        "ur": "گھر کی ماہانہ آمدنی (روپے)"
+        "en": "Family monthly income (with currency)",
+        "ur": "گھر کی ماہانہ آمدنی (کرنسی کے ساتھ)"
+      },
+      "hint": {
+        "en": "e.g. $1,200 or Rs 40,000",
+        "ur": "مثلاً 40,000 روپے"
       }
     },
     {
@@ -204,7 +208,7 @@
       },
       {
         "type": "paragraph",
-        "text": "With due respect, I beg to state that I am a student of class {class} in your school. My father, {father_name}, is {father_job}, and our family's monthly income is only Rs. {monthly_income}. It is very difficult for him to pay my school fee along with the other household expenses."
+        "text": "With due respect, I beg to state that I am a student of class {class} in your school. My father, {father_name}, is {father_job}, and our family's monthly income is only {monthly_income}. It is very difficult for him to pay my school fee along with the other household expenses."
       },
       {
         "type": "paragraph",
@@ -230,7 +234,7 @@
       },
       {
         "type": "paragraph",
-        "text": "گزارش ہے کہ میں آپ کے سکول میں جماعت {class} میں زیرِ تعلیم ہوں۔ میرے والد {father_name} {father_job} ہیں اور ہمارے گھر کی ماہانہ آمدنی صرف {monthly_income} روپے ہے۔ گھر کے دیگر اخراجات کے ساتھ میری فیس ادا کرنا ان کے لیے بہت مشکل ہے۔"
+        "text": "گزارش ہے کہ میں آپ کے سکول میں جماعت {class} میں زیرِ تعلیم ہوں۔ میرے والد {father_name} {father_job} ہیں اور ہمارے گھر کی ماہانہ آمدنی صرف {monthly_income} ہے۔ گھر کے دیگر اخراجات کے ساتھ میری فیس ادا کرنا ان کے لیے بہت مشکل ہے۔"
       },
       {
         "type": "paragraph",

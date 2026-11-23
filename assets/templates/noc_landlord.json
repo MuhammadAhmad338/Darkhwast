@@ -109,8 +109,8 @@
       "key": "cnic",
       "type": "cnic",
       "label": {
-        "en": "Your CNIC number",
-        "ur": "آپ کا شناختی کارڈ نمبر"
+        "en": "Your ID / Passport number",
+        "ur": "آپ کا شناختی کارڈ / پاسپورٹ نمبر"
       },
       "profile": "cnic"
     },
@@ -148,7 +148,7 @@
       },
       {
         "type": "text",
-        "text": "Yours sincerely,\n{name}\nCNIC: {cnic}\nMobile: {phone}\nDate: {today}"
+        "text": "Yours sincerely,\n{name}\nID No: {cnic}\nMobile: {phone}\nDate: {today}"
       }
     ],
     "ur": [
@@ -174,7 +174,7 @@
       },
       {
         "type": "text",
-        "text": "فقط\n{name}\nشناختی کارڈ نمبر: {cnic}\nموبائل نمبر: {phone}\nتاریخ: {today}"
+        "text": "فقط\n{name}\nشناختی / پاسپورٹ نمبر: {cnic}\nموبائل نمبر: {phone}\nتاریخ: {today}"
       }
     ]
   }

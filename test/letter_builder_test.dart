@@ -94,13 +94,17 @@ void main() {
     expect(_build(blocks, {'name': 'علی'}, lang: 'ur'), '1۔ A علی\n2۔ C');
   });
 
-  test('CNIC formatter adds dashes and stops at 13 digits', () {
-    final f = CnicInputFormatter();
-    String fmt(String s) => f.formatEditUpdate(TextEditingValue.empty, TextEditingValue(text: s)).text;
-    expect(fmt('3520212345671'), '35202-1234567-1');
-    expect(fmt('352021'), '35202-1');
-    expect(fmt('35202123456719999'), '35202-1234567-1');
-    expect(cnicPattern.hasMatch('35202-1234567-1'), isTrue);
-    expect(cnicPattern.hasMatch('35202-123456-1'), isFalse);
+  test('ID number and phone accept international formats', () {
+    // ID / passport numbers from different countries.
+    expect(idPattern.hasMatch('35202-1234567-1'), isTrue); // Pakistan CNIC
+    expect(idPattern.hasMatch('AB1234567'), isTrue); // passport
+    expect(idPattern.hasMatch('123 456 789'), isTrue);
+    expect(idPattern.hasMatch('A'), isFalse); // too short
+    expect(idPattern.hasMatch('12#45'), isFalse); // odd symbols
+    // Phone numbers from different countries.
+    expect(phonePattern.hasMatch('+14155550123'), isTrue);
+    expect(phonePattern.hasMatch('03001234567'), isTrue);
+    expect(phonePattern.hasMatch('+447911123456'), isTrue);
+    expect(phonePattern.hasMatch('12345'), isFalse);
   });
 }

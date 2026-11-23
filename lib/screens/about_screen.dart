@@ -1,43 +1,12 @@
-import 'package:url_launcher/url_launcher.dart';
 import 'package:material_ui/material_ui.dart';
 import '../providers/app_settings.dart';
 import 'package:provider/provider.dart';
-import 'package:flutter/services.dart';
 import '../widgets/app_logo.dart';
 import '../theme.dart';
 
-// One official website shown on the About screen.
-class OfficialLink {
-  const OfficialLink({required this.en, required this.ur, required this.url});
-
-  final String en;
-  final String ur;
-  final String url;
-}
-
-/// Official websites. To add or change one, edit this list.
-/// Check each link opens the right site before releasing.
-const officialLinks = [
-  OfficialLink(en: 'NADRA (CNIC, B-Form)', ur: 'نادرا (شناختی کارڈ، ب فارم)', url: 'https://www.nadra.gov.pk'),
-  OfficialLink(en: 'Pakistan Citizen\'s Portal (complaints)', ur: 'پاکستان سٹیزن پورٹل (شکایات)', url: 'https://citizenportal.gov.pk'),
-  OfficialLink(en: 'Punjab Police', ur: 'پنجاب پولیس', url: 'https://punjabpolice.gov.pk'),
-  OfficialLink(en: 'State Bank of Pakistan', ur: 'سٹیٹ بینک آف پاکستان', url: 'https://www.sbp.org.pk'),
-];
-
-/// App info, the full disclaimer, and links to official websites.
+/// App info and the full disclaimer.
 class AboutScreen extends StatelessWidget {
   const AboutScreen({super.key});
-
-  Future<void> _open(BuildContext context, String url, String errorText) async {
-    final messenger = ScaffoldMessenger.of(context);
-    bool ok;
-    try {
-      ok = await launchUrl(Uri.parse(url), mode: LaunchMode.externalApplication);
-    } on PlatformException {
-      ok = false;
-    }
-    if (!ok) messenger.showSnackBar(SnackBar(content: Text(errorText)));
-  }
 
   @override
   Widget build(BuildContext context) {
@@ -83,40 +52,6 @@ class AboutScreen extends StatelessWidget {
               ),
             ),
           ),
-          const SizedBox(height: 16),
-
-          // Official websites.
-          Card(
-            elevation: 0,
-            color: Colors.white,
-            clipBehavior: Clip.antiAlias,
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Padding(
-                  padding: const EdgeInsets.fromLTRB(16, 16, 16, 4),
-                  child: Text(s.officialLinks, style: textTheme.titleMedium?.copyWith(fontWeight: FontWeight.w700)),
-                ),
-                Padding(
-                  padding: const EdgeInsets.symmetric(horizontal: 16),
-                  child: Text(s.officialLinksHelp, style: textTheme.bodySmall),
-                ),
-                for (final link in officialLinks)
-                  ListTile(
-                    leading: const Icon(Icons.public, color: brandColor),
-                    title: Text(s.isUrdu ? link.ur : link.en),
-                    subtitle: Text(
-                      link.url.replaceFirst('https://', ''),
-                      textDirection: TextDirection.ltr,
-                    ),
-                    trailing: const Icon(Icons.open_in_new, size: 20),
-                    onTap: () => _open(context, link.url, s.linkOpenError),
-                  ),
-                const SizedBox(height: 8),
-              ]
-            )
-          )
-
         ]
       )
     );

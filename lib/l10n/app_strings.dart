@@ -13,7 +13,7 @@ class AppStrings {
     'goodMorning': 'Good morning',
     'goodAfternoon': 'Good afternoon',
     'goodEvening': 'Good evening',
-    'searchHint': 'Search letters, e.g. leave, CNIC',
+    'searchHint': 'Search letters, e.g. leave, complaint',
     'noResults': 'No letter found. Try another word.',
     'popular': 'Popular letters',
     'letterReady': 'Your letter is ready',
@@ -84,7 +84,7 @@ class AppStrings {
     'makeLetter': 'Make Letter',
     'pleaseFill': 'Please fill this',
     'fixErrors': 'Please fill the boxes marked in red',
-    'cnicError': 'Write CNIC like 12345-1234567-1',
+    'idError': 'Use only letters, numbers, spaces and dashes',
     'phoneError': 'Write mobile number like 03001234567',
     'tapToChooseDate': 'Tap to choose a date',
     'optional': 'optional',
@@ -100,12 +100,10 @@ class AppStrings {
     'disclaimerTitle': 'Disclaimer',
     'disclaimerBody':
         'Darkhwast is an independent app made to help people write letters and applications. '
-            'It is not affiliated with, endorsed by, or connected to the Government of Pakistan or any government department, office or agency.\n\n'
+            'It is not affiliated with, endorsed by, or connected to any government, government department, office or agency.\n\n'
             'The letters in this app are general templates only. They are not legal advice. '
-            'Rules and formats can differ by office, city and province, so always confirm the requirements with the relevant official office before you submit anything.',
+            'Rules and formats differ by country, office and city, so always confirm the requirements with the relevant official office before you submit anything.',
     'templateNote': 'This is only a template. Confirm requirements with the relevant official office.',
-    'officialLinks': 'Official websites',
-    'officialLinksHelp': 'For correct and up-to-date information, visit the official websites:',
     'linkOpenError': 'Could not open the link',
   };
 
@@ -114,7 +112,7 @@ class AppStrings {
     'goodMorning': 'صبح بخیر',
     'goodAfternoon': 'السلام علیکم',
     'goodEvening': 'شام بخیر',
-    'searchHint': 'خط تلاش کریں، مثلاً چھٹی، شناختی کارڈ',
+    'searchHint': 'خط تلاش کریں، مثلاً چھٹی، شکایت',
     'noResults': 'کوئی خط نہیں ملا۔ کوئی اور لفظ آزمائیں۔',
     'popular': 'مقبول خطوط',
     'letterReady': 'آپ کا خط تیار ہے',
@@ -185,7 +183,7 @@ class AppStrings {
     'makeLetter': 'خط تیار کریں',
     'pleaseFill': 'یہ خانہ پُر کریں',
     'fixErrors': 'سرخ نشان والے خانے پُر کریں',
-    'cnicError': 'شناختی کارڈ نمبر اس طرح لکھیں: 12345-1234567-1',
+    'idError': 'صرف حروف، نمبر، خالی جگہ اور ڈیش استعمال کریں',
     'phoneError': 'موبائل نمبر اس طرح لکھیں: 03001234567',
     'tapToChooseDate': 'تاریخ منتخب کرنے کے لیے دبائیں',
     'optional': 'اختیاری',
@@ -200,12 +198,10 @@ class AppStrings {
     'disclaimerTitle': 'اعلانِ لاتعلقی',
     'disclaimerBody':
         'درخواست ایک آزاد ایپ ہے جو لوگوں کو خطوط اور درخواستیں لکھنے میں مدد کے لیے بنائی گئی ہے۔ '
-            'اس کا حکومتِ پاکستان یا کسی سرکاری محکمے، دفتر یا ادارے سے کوئی تعلق نہیں، اور نہ ہی یہ ان کی طرف سے منظور شدہ ہے۔\n\n'
+            'اس کا کسی بھی ملک کی حکومت یا کسی سرکاری محکمے، دفتر یا ادارے سے کوئی تعلق نہیں، اور نہ ہی یہ ان کی طرف سے منظور شدہ ہے۔\n\n'
             'اس ایپ کے خطوط صرف عام نمونے ہیں، قانونی مشورہ نہیں۔ '
-            'قواعد اور طریقہ کار ہر دفتر، شہر اور صوبے میں مختلف ہو سکتے ہیں، اس لیے کچھ بھی جمع کرانے سے پہلے متعلقہ سرکاری دفتر سے تصدیق ضرور کریں۔',
+            'قواعد اور طریقہ کار ہر ملک، دفتر اور شہر میں مختلف ہو سکتے ہیں، اس لیے کچھ بھی جمع کرانے سے پہلے متعلقہ سرکاری دفتر سے تصدیق ضرور کریں۔',
     'templateNote': 'یہ صرف ایک نمونہ ہے۔ متعلقہ سرکاری دفتر سے شرائط کی تصدیق کریں۔',
-    'officialLinks': 'سرکاری ویب سائٹس',
-    'officialLinksHelp': 'درست اور تازہ معلومات کے لیے سرکاری ویب سائٹس دیکھیں:',
     'linkOpenError': 'لنک نہیں کھل سکا',
   };
 
@@ -224,7 +220,7 @@ class AppStrings {
   String get makeLetter => _t('makeLetter');
   String get pleaseFill => _t('pleaseFill');
   String get fixErrors => _t('fixErrors');
-  String get cnicError => _t('cnicError');
+  String get idError => _t('idError');
   String get phoneError => _t('phoneError');
   String get tapToChooseDate => _t('tapToChooseDate');
   String get optional => _t('optional');
@@ -239,8 +235,6 @@ class AppStrings {
   String get disclaimerTitle => _t('disclaimerTitle');
   String get disclaimerBody => _t('disclaimerBody');
   String get templateNote => _t('templateNote');
-  String get officialLinks => _t('officialLinks');
-  String get officialLinksHelp => _t('officialLinksHelp');
   String get linkOpenError => _t('linkOpenError');
   String get tagline => _t('tagline');
   String get getStarted => _t('getStarted');

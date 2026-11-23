@@ -19,7 +19,7 @@ class ProPlan {
   final String id;
   final bool isYearly;
 
-  /// Price as the store shows it, e.g. "Rs 250.00".
+  /// Price as the store shows it, in the buyer's own currency, e.g. "\$4.99" or "Rs 250.00".
   final String priceString;
   final double price;
 
@@ -142,8 +142,8 @@ class FakeProBackend implements ProBackend {
   Future<bool> isPro() async => pro;
   @override
   Future<List<ProPlan>> plans() async => const [
-        ProPlan(id: 'monthly', isYearly: false, priceString: 'Rs 250', price: 250),
-        ProPlan(id: 'yearly', isYearly: true, priceString: 'Rs 1,500', price: 1500),
+        ProPlan(id: 'monthly', isYearly: false, priceString: '\$4.99', price: 4.99),
+        ProPlan(id: 'yearly', isYearly: true, priceString: '\$29.99', price: 29.99),
       ];
   @override
   Future<PurchaseOutcome> buy(ProPlan plan) async {

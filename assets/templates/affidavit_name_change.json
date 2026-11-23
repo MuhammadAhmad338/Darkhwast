@@ -79,8 +79,8 @@
       "key": "cnic",
       "type": "cnic",
       "label": {
-        "en": "Your CNIC number",
-        "ur": "آپ کا شناختی کارڈ نمبر"
+        "en": "Your ID / Passport number",
+        "ur": "آپ کا شناختی کارڈ / پاسپورٹ نمبر"
       },
       "profile": "cnic"
     },
@@ -151,7 +151,7 @@
     "en": [
       {
         "type": "note",
-        "text": "To be printed on stamp paper of the required value and attested by an Oath Commissioner / Notary Public."
+        "text": "To be signed before a Notary Public / Commissioner for Oaths. Print it on stamp paper if your country requires it."
       },
       {
         "type": "heading",
@@ -164,7 +164,7 @@
       },
       {
         "type": "paragraph",
-        "text": "I, {new_name} (formerly known as {old_name}), {relation} {father_name}, holder of CNIC No. {cnic}, resident of {address}, do hereby solemnly affirm and declare as under:"
+        "text": "I, {new_name} (formerly known as {old_name}), {relation} {father_name}, holder of ID / Passport No. {cnic}, resident of {address}, do hereby solemnly affirm and declare as under:"
       },
       {
         "type": "numbered",
@@ -178,7 +178,7 @@
       },
       {
         "type": "signature",
-        "text": "DEPONENT\n{new_name}\nCNIC: {cnic}"
+        "text": "DEPONENT\n{new_name}\nID No: {cnic}"
       },
       {
         "type": "heading",
@@ -196,7 +196,7 @@
     "ur": [
       {
         "type": "note",
-        "text": "یہ بیانِ حلفی مطلوبہ مالیت کے اشٹام پیپر پر تحریر کر کے اوتھ کمشنر / نوٹری پبلک سے تصدیق کروایا جائے۔"
+        "text": "یہ بیانِ حلفی نوٹری پبلک / اوتھ کمشنر کے سامنے دستخط کر کے تصدیق کروایا جائے۔ اگر آپ کے ملک میں ضروری ہو تو اسے اشٹام پیپر پر تحریر کریں۔"
       },
       {
         "type": "heading",
@@ -209,7 +209,7 @@
       },
       {
         "type": "paragraph",
-        "text": "منکہ {new_name} (سابقہ نام {old_name}) {relation} {father_name}، شناختی کارڈ نمبر {cnic}، ساکن {address}، حلفاً اقرار {relation:son=کرتا|*=کرتی} ہوں کہ:"
+        "text": "منکہ {new_name} (سابقہ نام {old_name}) {relation} {father_name}، شناختی / پاسپورٹ نمبر {cnic}، ساکن {address}، حلفاً اقرار {relation:son=کرتا|*=کرتی} ہوں کہ:"
       },
       {
         "type": "numbered",
@@ -223,7 +223,7 @@
       },
       {
         "type": "signature",
-        "text": "حلف کنندہ\n{new_name}\nشناختی کارڈ نمبر: {cnic}"
+        "text": "حلف کنندہ\n{new_name}\nشناختی / پاسپورٹ نمبر: {cnic}"
       },
       {
         "type": "heading",

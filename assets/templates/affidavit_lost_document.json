@@ -15,20 +15,20 @@
       ]
     },
     { "key": "father_name", "type": "text", "profile": "father_name", "label": { "en": "Father's / husband's name", "ur": "والد / شوہر کا نام" } },
-    { "key": "cnic", "type": "cnic", "profile": "cnic", "label": { "en": "Your CNIC number", "ur": "آپ کا شناختی کارڈ نمبر" } },
+    { "key": "cnic", "type": "cnic", "profile": "cnic", "label": { "en": "Your ID / Passport number", "ur": "آپ کا شناختی کارڈ / پاسپورٹ نمبر" } },
     { "key": "address", "type": "multiline", "profile": "address", "label": { "en": "Your address", "ur": "آپ کا پتہ" } },
-    { "key": "document", "type": "text", "label": { "en": "Which document was lost?", "ur": "کون سی دستاویز گم ہوئی؟" }, "hint": { "en": "Matriculation certificate", "ur": "میٹرک کی سند" } },
+    { "key": "document", "type": "text", "label": { "en": "Which document was lost?", "ur": "کون سی دستاویز گم ہوئی؟" }, "hint": { "en": "School certificate", "ur": "تعلیمی سند" } },
     { "key": "doc_number", "type": "text", "required": false, "label": { "en": "Document number (if known)", "ur": "دستاویز کا نمبر (اگر معلوم ہو)" } },
     { "key": "lost_date", "type": "date", "label": { "en": "Date it was lost", "ur": "گم ہونے کی تاریخ" } },
-    { "key": "lost_place", "type": "text", "label": { "en": "Place where it was lost", "ur": "گم ہونے کی جگہ" }, "hint": { "en": "Anarkali Bazaar, Lahore", "ur": "انارکلی بازار، لاہور" } },
+    { "key": "lost_place", "type": "text", "label": { "en": "Place where it was lost", "ur": "گم ہونے کی جگہ" }, "hint": { "en": "Main Market, City name", "ur": "مین بازار، شہر کا نام" } },
     { "key": "city", "type": "text", "profile": "city", "label": { "en": "City (where you will sign)", "ur": "شہر (جہاں دستخط کریں گے)" } }
   ],
   "letter": {
     "en": [
-      { "type": "note", "text": "To be printed on stamp paper of the required value and attested by an Oath Commissioner / Notary Public." },
+      { "type": "note", "text": "To be signed before a Notary Public / Commissioner for Oaths. Print it on stamp paper if your country requires it." },
       { "type": "heading", "text": "AFFIDAVIT" },
       { "type": "text", "align": "center", "text": "(Loss of Document)" },
-      { "type": "paragraph", "text": "I, {name}, {relation} {father_name}, holder of CNIC No. {cnic}, resident of {address}, do hereby solemnly affirm and declare as under:" },
+      { "type": "paragraph", "text": "I, {name}, {relation} {father_name}, holder of ID / Passport No. {cnic}, resident of {address}, do hereby solemnly affirm and declare as under:" },
       {
         "type": "numbered",
         "items": [
@@ -41,16 +41,16 @@
           "That whatever has been stated above is true and correct to the best of my knowledge and belief."
         ]
       },
-      { "type": "signature", "text": "DEPONENT\n{name}\nCNIC: {cnic}" },
+      { "type": "signature", "text": "DEPONENT\n{name}\nID No: {cnic}" },
       { "type": "heading", "text": "VERIFICATION" },
       { "type": "paragraph", "text": "Verified on oath at {city} on {today} that the contents of the above affidavit are true and correct to the best of my knowledge and belief, and nothing has been concealed therein." },
       { "type": "signature", "text": "DEPONENT" }
     ],
     "ur": [
-      { "type": "note", "text": "یہ بیانِ حلفی مطلوبہ مالیت کے اشٹام پیپر پر تحریر کر کے اوتھ کمشنر / نوٹری پبلک سے تصدیق کروایا جائے۔" },
+      { "type": "note", "text": "یہ بیانِ حلفی نوٹری پبلک / اوتھ کمشنر کے سامنے دستخط کر کے تصدیق کروایا جائے۔ اگر آپ کے ملک میں ضروری ہو تو اسے اشٹام پیپر پر تحریر کریں۔" },
       { "type": "heading", "text": "بیانِ حلفی" },
       { "type": "text", "align": "center", "text": "(دستاویز کی گمشدگی)" },
-      { "type": "paragraph", "text": "منکہ {name} {relation} {father_name}، شناختی کارڈ نمبر {cnic}، ساکن {address}، حلفاً اقرار {relation:son=کرتا|*=کرتی} ہوں کہ:" },
+      { "type": "paragraph", "text": "منکہ {name} {relation} {father_name}، شناختی / پاسپورٹ نمبر {cnic}، ساکن {address}، حلفاً اقرار {relation:son=کرتا|*=کرتی} ہوں کہ:" },
       {
         "type": "numbered",
         "items": [
@@ -63,7 +63,7 @@
           "یہ کہ میرا مندرجہ بالا بیان میرے علم و یقین کے مطابق درست ہے۔"
         ]
       },
-      { "type": "signature", "text": "حلف کنندہ\n{name}\nشناختی کارڈ نمبر: {cnic}" },
+      { "type": "signature", "text": "حلف کنندہ\n{name}\nشناختی / پاسپورٹ نمبر: {cnic}" },
       { "type": "heading", "text": "تصدیق" },
       { "type": "paragraph", "text": "تصدیق کی جاتی ہے کہ مندرجہ بالا بیانِ حلفی میرے علم و یقین کے مطابق درست ہے اور اس میں کوئی بات پوشیدہ نہیں رکھی گئی۔ آج مورخہ {today} کو بمقام {city} تصدیق کیا گیا۔" },
       { "type": "signature", "text": "حلف کنندہ" }

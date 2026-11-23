@@ -129,7 +129,7 @@ void main() {
     await tester.tap(find.text('Signature'));
     await tester.pumpAndSettle();
     expect(find.text('Darkhwast Pro'), findsOneWidget);
-    expect(find.text('Save 50%'), findsOneWidget); // Rs 1,500/year vs Rs 250 × 12.
+    expect(find.text('Save 50%'), findsOneWidget); // $29.99/year vs $4.99 × 12.
 
     await tester.tap(find.text('Subscribe'));
     await tester.pumpAndSettle();

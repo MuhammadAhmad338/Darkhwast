@@ -20,6 +20,8 @@ class LocalizedText {
 }
 
 /// The kinds of input a form field can have.
+/// Note: `cnic` now means any ID / passport number (any country). The name is
+/// kept so templates and details people already saved keep working.
 enum FieldType { text, multiline, number, phone, cnic, date, dropdown }
 
 /// One choice in a dropdown field.

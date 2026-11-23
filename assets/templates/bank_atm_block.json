@@ -25,8 +25,8 @@
         "ur": "برانچ کا نام اور شہر"
       },
       "hint": {
-        "en": "Mall Road Branch, Lahore",
-        "ur": "مال روڈ برانچ، لاہور"
+        "en": "Main Street Branch, City name",
+        "ur": "مین برانچ، شہر کا نام"
       }
     },
     {
@@ -99,8 +99,8 @@
       "key": "cnic",
       "type": "cnic",
       "label": {
-        "en": "Your CNIC number",
-        "ur": "آپ کا شناختی کارڈ نمبر"
+        "en": "Your ID / Passport number",
+        "ur": "آپ کا شناختی کارڈ / پاسپورٹ نمبر"
       },
       "profile": "cnic"
     },
@@ -142,7 +142,7 @@
       },
       {
         "type": "text",
-        "text": "Yours faithfully,\n{name}\nCNIC: {cnic}\nAccount No: {account_no}\nMobile: {phone}\nDate: {today}"
+        "text": "Yours faithfully,\n{name}\nID No: {cnic}\nAccount No: {account_no}\nMobile: {phone}\nDate: {today}"
       }
     ],
     "ur": [
@@ -172,7 +172,7 @@
       },
       {
         "type": "text",
-        "text": "فقط\n{name}\nشناختی کارڈ نمبر: {cnic}\nاکاؤنٹ نمبر: {account_no}\nموبائل نمبر: {phone}\nتاریخ: {today}"
+        "text": "فقط\n{name}\nشناختی / پاسپورٹ نمبر: {cnic}\nاکاؤنٹ نمبر: {account_no}\nموبائل نمبر: {phone}\nتاریخ: {today}"
       }
     ]
   }

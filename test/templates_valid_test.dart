@@ -155,7 +155,7 @@ List<Map<String, String>> _sampleValueSets(LetterTemplate t, bool fillOptional) 
             f.key: switch (f.type) {
               FieldType.date => '2026-11-20',
               FieldType.cnic => '35202-1234567-1',
-              FieldType.phone => '03001234567',
+              FieldType.phone => '+14155550123',
               FieldType.number => '12345678901234',
               FieldType.dropdown => f.defaultValue ?? f.options.first.value,
               _ => 'Sample ${f.key}',

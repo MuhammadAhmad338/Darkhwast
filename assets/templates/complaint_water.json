@@ -7,47 +7,15 @@
   "fields": [
     {
       "key": "authority",
-      "type": "dropdown",
+      "type": "text",
       "label": {
-        "en": "Water department",
-        "ur": "محکمہ"
+        "en": "Water company / authority name",
+        "ur": "واٹر کمپنی / ادارے کا نام"
       },
-      "options": [
-        {
-          "value": "wasa",
-          "label": {
-            "en": "WASA",
-            "ur": "واسا"
-          },
-          "text": {
-            "en": "Water and Sanitation Agency (WASA)",
-            "ur": "واٹر اینڈ سینی ٹیشن ایجنسی (واسا)"
-          }
-        },
-        {
-          "value": "kwsc",
-          "label": {
-            "en": "Karachi Water Corporation",
-            "ur": "کراچی واٹر کارپوریشن"
-          },
-          "text": {
-            "en": "Karachi Water and Sewerage Corporation",
-            "ur": "کراچی واٹر اینڈ سیوریج کارپوریشن"
-          }
-        },
-        {
-          "value": "tma",
-          "label": {
-            "en": "Municipal Administration (TMA)",
-            "ur": "تحصیل میونسپل ایڈمنسٹریشن"
-          },
-          "text": {
-            "en": "Tehsil Municipal Administration",
-            "ur": "تحصیل میونسپل ایڈمنسٹریشن"
-          }
-        }
-      ],
-      "default": "wasa"
+      "hint": {
+        "en": "City Water Authority",
+        "ur": "سٹی واٹر اتھارٹی"
+      }
     },
     {
       "key": "officer",
@@ -58,29 +26,29 @@
       },
       "options": [
         {
-          "value": "xen",
+          "value": "manager",
           "label": {
-            "en": "XEN (Executive Engineer)",
-            "ur": "ایکسین"
+            "en": "Customer Services Manager",
+            "ur": "منیجر کسٹمر سروسز"
           },
           "text": {
-            "en": "The Executive Engineer (XEN)",
-            "ur": "جناب ایکسین صاحب"
+            "en": "The Customer Services Manager",
+            "ur": "جناب منیجر کسٹمر سروسز صاحب"
           }
         },
         {
-          "value": "sdo",
+          "value": "engineer",
           "label": {
-            "en": "SDO",
-            "ur": "ایس ڈی او"
+            "en": "Area Engineer",
+            "ur": "ایریا انجینئر"
           },
           "text": {
-            "en": "The Sub Divisional Officer (SDO)",
-            "ur": "جناب ایس ڈی او صاحب"
+            "en": "The Area Engineer",
+            "ur": "جناب ایریا انجینئر صاحب"
           }
         }
       ],
-      "default": "xen"
+      "default": "manager"
     },
     {
       "key": "office",
@@ -90,8 +58,8 @@
         "ur": "دفتر اور شہر"
       },
       "hint": {
-        "en": "Gulberg Sub-division, Lahore",
-        "ur": "گلبرگ سب ڈویژن، لاہور"
+        "en": "North Area Office, City name",
+        "ur": "نارتھ ایریا آفس، شہر کا نام"
       }
     },
     {

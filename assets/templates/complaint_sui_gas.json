@@ -1,42 +1,21 @@
 {
   "id": "complaint_sui_gas",
   "title": {
-    "en": "Sui Gas Complaint",
-    "ur": "سوئی گیس کی شکایت"
+    "en": "Gas Supply Complaint",
+    "ur": "گیس کی شکایت"
   },
   "fields": [
     {
       "key": "company",
-      "type": "dropdown",
+      "type": "text",
       "label": {
-        "en": "Gas company",
-        "ur": "گیس کمپنی"
+        "en": "Gas company name",
+        "ur": "گیس کمپنی کا نام"
       },
-      "options": [
-        {
-          "value": "sngpl",
-          "label": {
-            "en": "SNGPL (Punjab, KP, Islamabad)",
-            "ur": "سوئی ناردرن (پنجاب، کے پی، اسلام آباد)"
-          },
-          "text": {
-            "en": "Sui Northern Gas Pipelines Limited (SNGPL)",
-            "ur": "سوئی ناردرن گیس پائپ لائنز لمیٹڈ"
-          }
-        },
-        {
-          "value": "ssgc",
-          "label": {
-            "en": "SSGC (Sindh, Balochistan)",
-            "ur": "سوئی سدرن (سندھ، بلوچستان)"
-          },
-          "text": {
-            "en": "Sui Southern Gas Company (SSGC)",
-            "ur": "سوئی سدرن گیس کمپنی"
-          }
-        }
-      ],
-      "default": "sngpl"
+      "hint": {
+        "en": "City Gas Company",
+        "ur": "سٹی گیس کمپنی"
+      }
     },
     {
       "key": "officer",
@@ -79,8 +58,8 @@
         "ur": "دفتر اور شہر"
       },
       "hint": {
-        "en": "Regional Office, Lahore",
-        "ur": "ریجنل آفس، لاہور"
+        "en": "Regional Office, City name",
+        "ur": "ریجنل آفس، شہر کا نام"
       }
     },
     {

@@ -1,7 +1,7 @@
 {
   "id": "police_lost_report",
   "title": {
-    "en": "Lost CNIC / Mobile Report",
+    "en": "Lost ID Card / Mobile Report",
     "ur": "گمشدہ شناختی کارڈ / موبائل کی رپورٹ"
   },
   "fields": [
@@ -92,8 +92,8 @@
       "key": "cnic",
       "type": "cnic",
       "label": {
-        "en": "Your CNIC number",
-        "ur": "آپ کا شناختی کارڈ نمبر"
+        "en": "Your ID / Passport number",
+        "ur": "آپ کا شناختی کارڈ / پاسپورٹ نمبر"
       },
       "profile": "cnic"
     },
@@ -126,11 +126,11 @@
         {
           "value": "cnic",
           "label": {
-            "en": "CNIC",
+            "en": "ID card",
             "ur": "شناختی کارڈ"
           },
           "text": {
-            "en": "CNIC (National Identity Card)",
+            "en": "National ID card",
             "ur": "قومی شناختی کارڈ"
           }
         },
@@ -148,11 +148,11 @@
         {
           "value": "both",
           "label": {
-            "en": "CNIC and mobile",
+            "en": "ID card and mobile",
             "ur": "شناختی کارڈ اور موبائل"
           },
           "text": {
-            "en": "CNIC and mobile phone",
+            "en": "ID card and mobile phone",
             "ur": "شناختی کارڈ اور موبائل فون"
           }
         },
@@ -215,7 +215,7 @@
     "en": [
       {
         "type": "text",
-        "text": "To\nThe Station House Officer (SHO),\nPolice Station {police_station},\n{city}."
+        "text": "To\nThe Officer in Charge,\n{police_station} Police Station,\n{city}."
       },
       {
         "type": "subject",
@@ -227,7 +227,7 @@
       },
       {
         "type": "paragraph",
-        "text": "I, {name}, {relation} {father_name}, holder of CNIC No. {cnic}, resident of {address}, respectfully state that my {item} {item:documents=were|both=were|*=was} lost on {lost_date} near {lost_place}. Despite my best efforts, I could not find {item:documents=them|both=them|*=it}."
+        "text": "I, {name}, {relation} {father_name}, holder of ID / Passport No. {cnic}, resident of {address}, respectfully state that my {item} {item:documents=were|both=were|*=was} lost on {lost_date} near {lost_place}. Despite my best efforts, I could not find {item:documents=them|both=them|*=it}."
       },
       {
         "type": "text",
@@ -239,13 +239,13 @@
       },
       {
         "type": "text",
-        "text": "Yours faithfully,\n{name}\nCNIC: {cnic}\nMobile: {phone}\nDate: {today}"
+        "text": "Yours faithfully,\n{name}\nID No: {cnic}\nMobile: {phone}\nDate: {today}"
       }
     ],
     "ur": [
       {
         "type": "text",
-        "text": "بخدمت جناب ایس ایچ او صاحب\nتھانہ {police_station}\n{city}"
+        "text": "بخدمت جناب انچارج صاحب\nتھانہ {police_station}\n{city}"
       },
       {
         "type": "subject",
@@ -257,7 +257,7 @@
       },
       {
         "type": "paragraph",
-        "text": "گزارش ہے کہ میں {name} {relation} {father_name}، شناختی کارڈ نمبر {cnic}، ساکن {address} ہوں۔ مورخہ {lost_date} کو {item:documents=میرے اہم کاغذات گم ہو گئے|both=میرا شناختی کارڈ اور موبائل فون گم ہو گئے|*=میرا {item} گم ہو گیا}۔ گم ہونے کی جگہ: {lost_place}۔ تلاشِ بسیار کے باوجود کچھ پتہ نہیں چل سکا۔"
+        "text": "گزارش ہے کہ میں {name} {relation} {father_name}، شناختی / پاسپورٹ نمبر {cnic}، ساکن {address} ہوں۔ مورخہ {lost_date} کو {item:documents=میرے اہم کاغذات گم ہو گئے|both=میرا شناختی کارڈ اور موبائل فون گم ہو گئے|*=میرا {item} گم ہو گیا}۔ گم ہونے کی جگہ: {lost_place}۔ تلاشِ بسیار کے باوجود کچھ پتہ نہیں چل سکا۔"
       },
       {
         "type": "text",
@@ -269,7 +269,7 @@
       },
       {
         "type": "text",
-        "text": "{relation:son=العارض|*=العارضہ}\n{name}\nشناختی کارڈ نمبر: {cnic}\nموبائل نمبر: {phone}\nتاریخ: {today}"
+        "text": "{relation:son=العارض|*=العارضہ}\n{name}\nشناختی / پاسپورٹ نمبر: {cnic}\nموبائل نمبر: {phone}\nتاریخ: {today}"
       }
     ]
   }
