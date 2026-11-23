@@ -148,7 +148,7 @@ class _ReadyBanner extends StatelessWidget {
 }
 
 /// Under the letter: "Signature" and "Letterhead" buttons, and for free users
-/// a note that shared letters carry a "Made with Darkhwast" line.
+/// a note that shared letters carry a "Made with Letter Writer" line.
 class _ProExtras extends StatelessWidget {
   const _ProExtras({required this.strings, required this.isPro});
 

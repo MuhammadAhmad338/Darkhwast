@@ -33,7 +33,7 @@ class GetStartedScreen extends StatelessWidget {
                       const AppLogo(size: 104),
                       const SizedBox(height: 20),
                       const Text(
-                        'Darkhwast',
+                        'Letter Writer',
                         style: TextStyle(
                           fontFamily: latinFont,
                           fontSize: 34,
@@ -42,7 +42,7 @@ class GetStartedScreen extends StatelessWidget {
                         ),
                       ),
                       const Text(
-                        'درخواست',
+                        'لیٹر رائٹر',
                         style: TextStyle(fontFamily: urduFont, fontSize: 28, color: Colors.white, height: 1.8),
                       ),
                       const SizedBox(height: 8),

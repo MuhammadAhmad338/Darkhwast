@@ -16,7 +16,7 @@ class DarkhwastApp extends StatelessWidget {
     final onboardingDone = settings.onboardingDone;
 
     return MaterialApp(
-      title: 'Darkhwast',
+      title: 'Letter Writer',
       debugShowCheckedModeBanner: false,
       theme: buildTheme(lang),
       // Setting the locale to Urdu makes the whole app right-to-left, and

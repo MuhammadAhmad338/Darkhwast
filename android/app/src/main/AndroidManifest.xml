@@ -1,8 +1,8 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
-    <!-- Only used to buy / check Darkhwast Pro. Letters work fully offline. -->
+    <!-- Only used to buy / check Letter Writer Pro. Letters work fully offline. -->
     <uses-permission android:name="android.permission.INTERNET"/>
     <application
-        android:label="Darkhwast"
+        android:label="Letter Writer"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity

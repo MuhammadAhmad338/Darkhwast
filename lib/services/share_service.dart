@@ -8,7 +8,7 @@ import 'letter_builder.dart';
 class ShareService {
   /// Line added at the end of letters shared by free users.
   static String madeWithLine(String language) =>
-      language == 'ur' ? '— درخواست ایپ سے تیار کردہ' : '— Made with Darkhwast app';
+      language == 'ur' ? '— لیٹر رائٹر ایپ سے تیار کردہ' : '— Made with Letter Writer app';
 
   /// The text that is copied or sent on WhatsApp.
   /// Pro users: their letterhead on top (if set), and no "Made with" line.

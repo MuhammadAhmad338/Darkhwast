@@ -9,7 +9,7 @@ class AppStrings {
   final String lang;
 
   static const _en = {
-    'appName': 'Darkhwast',
+    'appName': 'Letter Writer',
     'goodMorning': 'Good morning',
     'goodAfternoon': 'Good afternoon',
     'goodEvening': 'Good evening',
@@ -17,11 +17,11 @@ class AppStrings {
     'noResults': 'No letter found. Try another word.',
     'popular': 'Popular letters',
     'letterReady': 'Your letter is ready',
-    'pro': 'Darkhwast Pro',
+    'pro': 'Letter Writer Pro',
     'proTagline': 'Make your letters look professional',
     'proBenefitSignature': 'Your signature on every letter',
     'proBenefitLetterhead': 'Your own letterhead: name, shop or office',
-    'proBenefitNoFooter': 'No "Made with Darkhwast" line on shared letters',
+    'proBenefitNoFooter': 'No "Made with Letter Writer" line on shared letters',
     'proBenefitSupport': 'Support new letters and features',
     'monthly': 'Monthly',
     'yearly': 'Yearly',
@@ -53,7 +53,7 @@ class AppStrings {
     'clear': 'Clear',
     'save': 'Save',
     'saved': 'Saved',
-    'footerNote': 'Shared letters end with "Made with Darkhwast".',
+    'footerNote': 'Shared letters end with "Made with Letter Writer".',
     'remove': 'Remove',
     'proBadge': 'PRO',
     'tagline': 'Write any application in a minute',
@@ -96,10 +96,10 @@ class AppStrings {
     'edit': 'Edit',
     // Disclaimer (home screen, About screen, affidavit/police forms).
     'about': 'About',
-    'notAffiliated': 'Darkhwast is an independent app and is not affiliated with any government entity.',
+    'notAffiliated': 'Letter Writer is an independent app and is not affiliated with any government entity.',
     'disclaimerTitle': 'Disclaimer',
     'disclaimerBody':
-        'Darkhwast is an independent app made to help people write letters and applications. '
+        'Letter Writer is an independent app made to help people write letters and applications. '
             'It is not affiliated with, endorsed by, or connected to any government, government department, office or agency.\n\n'
             'The letters in this app are general templates only. They are not legal advice. '
             'Rules and formats differ by country, office and city, so always confirm the requirements with the relevant official office before you submit anything.',
@@ -108,7 +108,7 @@ class AppStrings {
   };
 
   static const _ur = {
-    'appName': 'درخواست',
+    'appName': 'لیٹر رائٹر',
     'goodMorning': 'صبح بخیر',
     'goodAfternoon': 'السلام علیکم',
     'goodEvening': 'شام بخیر',
@@ -116,11 +116,11 @@ class AppStrings {
     'noResults': 'کوئی خط نہیں ملا۔ کوئی اور لفظ آزمائیں۔',
     'popular': 'مقبول خطوط',
     'letterReady': 'آپ کا خط تیار ہے',
-    'pro': 'درخواست پرو',
+    'pro': 'لیٹر رائٹر پرو',
     'proTagline': 'اپنے خطوط کو پروفیشنل بنائیں',
     'proBenefitSignature': 'ہر خط پر آپ کے دستخط',
     'proBenefitLetterhead': 'آپ کا اپنا لیٹر ہیڈ: نام، دکان یا دفتر',
-    'proBenefitNoFooter': 'شیئر کیے گئے خطوط پر "درخواست ایپ" کی سطر نہیں',
+    'proBenefitNoFooter': 'شیئر کیے گئے خطوط پر "لیٹر رائٹر ایپ" کی سطر نہیں',
     'proBenefitSupport': 'نئے خطوط اور فیچرز کی تیاری میں مدد',
     'monthly': 'ماہانہ',
     'yearly': 'سالانہ',
@@ -152,7 +152,7 @@ class AppStrings {
     'clear': 'صاف کریں',
     'save': 'محفوظ کریں',
     'saved': 'محفوظ ہو گیا',
-    'footerNote': 'شیئر کیے گئے خطوط کے آخر میں "درخواست ایپ" لکھا جاتا ہے۔',
+    'footerNote': 'شیئر کیے گئے خطوط کے آخر میں "لیٹر رائٹر ایپ" لکھا جاتا ہے۔',
     'remove': 'ہٹائیں',
     'proBadge': 'پرو',
     'tagline': 'ہر قسم کی درخواست، منٹوں میں',
@@ -194,10 +194,10 @@ class AppStrings {
     'noWhatsapp': 'اس فون میں واٹس ایپ موجود نہیں',
     'edit': 'تبدیل کریں',
     'about': 'ایپ کے بارے میں',
-    'notAffiliated': 'درخواست ایک آزاد ایپ ہے اور اس کا کسی سرکاری ادارے سے کوئی تعلق نہیں۔',
+    'notAffiliated': 'لیٹر رائٹر ایک آزاد ایپ ہے اور اس کا کسی سرکاری ادارے سے کوئی تعلق نہیں۔',
     'disclaimerTitle': 'اعلانِ لاتعلقی',
     'disclaimerBody':
-        'درخواست ایک آزاد ایپ ہے جو لوگوں کو خطوط اور درخواستیں لکھنے میں مدد کے لیے بنائی گئی ہے۔ '
+        'لیٹر رائٹر ایک آزاد ایپ ہے جو لوگوں کو خطوط اور درخواستیں لکھنے میں مدد کے لیے بنائی گئی ہے۔ '
             'اس کا کسی بھی ملک کی حکومت یا کسی سرکاری محکمے، دفتر یا ادارے سے کوئی تعلق نہیں، اور نہ ہی یہ ان کی طرف سے منظور شدہ ہے۔\n\n'
             'اس ایپ کے خطوط صرف عام نمونے ہیں، قانونی مشورہ نہیں۔ '
             'قواعد اور طریقہ کار ہر ملک، دفتر اور شہر میں مختلف ہو سکتے ہیں، اس لیے کچھ بھی جمع کرانے سے پہلے متعلقہ سرکاری دفتر سے تصدیق ضرور کریں۔',

@@ -18,7 +18,7 @@ Future<void> openProFeature(BuildContext context) {
   return Navigator.of(context).push(route);
 }
 
-/// "Darkhwast Pro": benefits, monthly / yearly plans, Subscribe, Restore.
+/// "Letter Writer Pro": benefits, monthly / yearly plans, Subscribe, Restore.
 class PaywallScreen extends StatefulWidget {
   const PaywallScreen({super.key});
 

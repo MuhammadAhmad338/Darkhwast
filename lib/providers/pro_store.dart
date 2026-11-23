@@ -3,7 +3,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 import '../services/pro_backend.dart';
 
-/// Knows whether the user has Darkhwast Pro, and handles buying/restoring.
+/// Knows whether the user has Letter Writer Pro, and handles buying/restoring.
 class ProStore extends ChangeNotifier {
   ProStore(this._backend, this._prefs) : _isPro = _prefs.getBool(_cacheKey) ?? false;
 

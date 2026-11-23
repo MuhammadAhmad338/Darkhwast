@@ -2,7 +2,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../theme.dart';
 
-/// The Darkhwast logo: a white rounded tile with a green letter-and-pen icon.
+/// The Letter Writer logo: a white rounded tile with a green letter-and-pen icon.
 class AppLogo extends StatelessWidget {
   const AppLogo({super.key, this.size = 96});
 

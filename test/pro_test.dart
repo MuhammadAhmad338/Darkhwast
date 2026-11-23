@@ -26,10 +26,10 @@ void main() {
   });
 
   group('shared text', () {
-    test('free users get the "Made with Darkhwast" line, in the letter language', () {
-      expect(ShareService.composeText(_letter, isPro: false), 'Dear Sir\n\n— Made with Darkhwast app');
+    test('free users get the "Made with Letter Writer" line, in the letter language', () {
+      expect(ShareService.composeText(_letter, isPro: false), 'Dear Sir\n\n— Made with Letter Writer app');
       const urdu = BuiltLetter(language: 'ur', blocks: [BuiltBlock(type: BlockType.text, text: 'جنابِ عالی')]);
-      expect(ShareService.composeText(urdu, isPro: false), endsWith('درخواست ایپ سے تیار کردہ'));
+      expect(ShareService.composeText(urdu, isPro: false), endsWith('لیٹر رائٹر ایپ سے تیار کردہ'));
     });
 
     test('Pro users get no line, and their letterhead on top', () {
@@ -122,20 +122,20 @@ void main() {
         )));
     await tester.pumpAndSettle();
     // The Pro buttons are under the letter: scroll down to them.
-    await tester.scrollUntilVisible(find.textContaining('Made with Darkhwast'), 300);
+    await tester.scrollUntilVisible(find.textContaining('Made with Letter Writer'), 300);
     expect(find.text('PRO'), findsNWidgets(2));
-    expect(find.textContaining('Made with Darkhwast'), findsOneWidget);
+    expect(find.textContaining('Made with Letter Writer'), findsOneWidget);
 
     await tester.tap(find.text('Signature'));
     await tester.pumpAndSettle();
-    expect(find.text('Darkhwast Pro'), findsOneWidget);
+    expect(find.text('Letter Writer Pro'), findsOneWidget);
     expect(find.text('Save 50%'), findsOneWidget); // $29.99/year vs $4.99 × 12.
 
     await tester.tap(find.text('Subscribe'));
     await tester.pumpAndSettle();
     expect(find.text('Welcome to Pro!'), findsOneWidget);
     expect(find.text('PRO'), findsNothing);
-    expect(find.textContaining('Made with Darkhwast'), findsNothing);
+    expect(find.textContaining('Made with Letter Writer'), findsNothing);
 
     await tester.pump(const Duration(seconds: 5)); // Let the "Welcome" message go away.
     await tester.pumpAndSettle();

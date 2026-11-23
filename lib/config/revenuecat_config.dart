@@ -1,4 +1,4 @@
-// RevenueCat settings for Darkhwast Pro.
+// RevenueCat settings for Letter Writer Pro.
 //
 // 1. In RevenueCat: Project settings → API keys → copy the Google Play key
 //    (starts with "goog_") and paste it below.
@@ -11,7 +11,7 @@
 // It is a "public" key, so it is safe to keep in the app's code.
 
 class RevenueCatConfig {
-  static const googleApiKey = 'goog_REPLACE_ME';
+  static const googleApiKey = 'goog_AGEdwIRcyagKzzyKvvjLxlVeHRX';
   static const appleApiKey = 'appl_REPLACE_ME'; // For iOS later.
 
   /// The entitlement that unlocks Pro features.
