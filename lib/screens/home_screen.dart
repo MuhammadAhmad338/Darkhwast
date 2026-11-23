@@ -9,6 +9,7 @@ import '../theme.dart';
 import '../widgets/app_logo.dart';
 import '../widgets/category_tile.dart';
 import '../widgets/motion.dart';
+import 'about_screen.dart';
 import 'language_select_screen.dart';
 import 'letter_form_screen.dart';
 import 'letter_list_screen.dart';
@@ -48,7 +49,7 @@ class HomeScreen extends StatelessWidget {
             ],
             _SectionTitle(text: s.categories, icon: Icons.apps_rounded, iconColor: brandColor),
             SliverPadding(
-              padding: const EdgeInsets.fromLTRB(16, 0, 16, 32),
+              padding: const EdgeInsets.fromLTRB(16, 0, 16, 8),
               sliver: SliverGrid.count(
                 crossAxisCount: 2,
                 mainAxisSpacing: 12,
@@ -74,6 +75,20 @@ class HomeScreen extends StatelessWidget {
               ),
             ),
           ],
+          // Small disclaimer line at the very bottom of the home screen.
+          SliverSafeArea(
+            top: false,
+            sliver: SliverToBoxAdapter(
+              child: Padding(
+                padding: const EdgeInsets.fromLTRB(24, 8, 24, 24),
+                child: Text(
+                  s.notAffiliated,
+                  textAlign: TextAlign.center,
+                  style: TextStyle(fontSize: 12, color: Theme.of(context).colorScheme.onSurfaceVariant),
+                ),
+              ),
+            ),
+          ),
         ],
       ),
     );
@@ -160,6 +175,13 @@ class _Header extends StatelessWidget {
                             MaterialPageRoute<void>(
                               builder: (context) => OverviewScreen(onFinish: () => Navigator.of(context).pop()),
                             ),
+                          ),
+                        ),
+                        _HeaderButton(
+                          icon: Icons.info_outline,
+                          tooltip: s.about,
+                          onTap: () => Navigator.of(context).push(
+                            MaterialPageRoute<void>(builder: (_) => const AboutScreen()),
                           ),
                         ),
                         _HeaderButton(

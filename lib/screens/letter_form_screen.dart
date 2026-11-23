@@ -181,6 +181,11 @@ class _LetterFormScreenState extends State<LetterFormScreen> {
         child: ListView(
           padding: const EdgeInsets.fromLTRB(16, 16, 16, 32),
           children: [
+            // Affidavits and police letters: remind people this is only a template.
+            if (template.id.startsWith('affidavit_') || template.id.startsWith('police_')) ...[
+              _TemplateNote(text: s.templateNote),
+              const SizedBox(height: 20),
+            ],
             if (template.languages.length > 1) ...[
               _LetterLanguagePicker(
                 strings: s,
@@ -447,6 +452,35 @@ class _LetterLanguagePicker extends StatelessWidget {
           Text(strings.urduTypingTip, style: TextStyle(color: Theme.of(context).colorScheme.outline)),
         ],
       ],
+    );
+  }
+}
+
+/// Small amber box above the form: "This is only a template..."
+class _TemplateNote extends StatelessWidget {
+  const _TemplateNote({required this.text});
+
+  final String text;
+
+  @override
+  Widget build(BuildContext context) {
+    return Container(
+      padding: const EdgeInsets.all(12),
+      decoration: BoxDecoration(
+        color: const Color(0xFFFFF8E1),
+        borderRadius: BorderRadius.circular(12),
+        border: Border.all(color: const Color(0xFFFFCC80)),
+      ),
+      child: Row(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          const Icon(Icons.info_outline, color: Color(0xFFE65100), size: 22),
+          const SizedBox(width: 10),
+          Expanded(
+            child: Text(text, style: const TextStyle(fontSize: 14, color: Color(0xFF5D4037))),
+          ),
+        ],
+      ),
     );
   }
 }

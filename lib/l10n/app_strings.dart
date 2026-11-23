@@ -94,6 +94,19 @@ class AppStrings {
     'whatsapp': 'WhatsApp',
     'noWhatsapp': 'WhatsApp is not installed on this phone',
     'edit': 'Edit',
+    // Disclaimer (home screen, About screen, affidavit/police forms).
+    'about': 'About',
+    'notAffiliated': 'Darkhwast is an independent app and is not affiliated with any government entity.',
+    'disclaimerTitle': 'Disclaimer',
+    'disclaimerBody':
+        'Darkhwast is an independent app made to help people write letters and applications. '
+            'It is not affiliated with, endorsed by, or connected to the Government of Pakistan or any government department, office or agency.\n\n'
+            'The letters in this app are general templates only. They are not legal advice. '
+            'Rules and formats can differ by office, city and province, so always confirm the requirements with the relevant official office before you submit anything.',
+    'templateNote': 'This is only a template. Confirm requirements with the relevant official office.',
+    'officialLinks': 'Official websites',
+    'officialLinksHelp': 'For correct and up-to-date information, visit the official websites:',
+    'linkOpenError': 'Could not open the link',
   };
 
   static const _ur = {
@@ -182,6 +195,18 @@ class AppStrings {
     'whatsapp': 'واٹس ایپ',
     'noWhatsapp': 'اس فون میں واٹس ایپ موجود نہیں',
     'edit': 'تبدیل کریں',
+    'about': 'ایپ کے بارے میں',
+    'notAffiliated': 'درخواست ایک آزاد ایپ ہے اور اس کا کسی سرکاری ادارے سے کوئی تعلق نہیں۔',
+    'disclaimerTitle': 'اعلانِ لاتعلقی',
+    'disclaimerBody':
+        'درخواست ایک آزاد ایپ ہے جو لوگوں کو خطوط اور درخواستیں لکھنے میں مدد کے لیے بنائی گئی ہے۔ '
+            'اس کا حکومتِ پاکستان یا کسی سرکاری محکمے، دفتر یا ادارے سے کوئی تعلق نہیں، اور نہ ہی یہ ان کی طرف سے منظور شدہ ہے۔\n\n'
+            'اس ایپ کے خطوط صرف عام نمونے ہیں، قانونی مشورہ نہیں۔ '
+            'قواعد اور طریقہ کار ہر دفتر، شہر اور صوبے میں مختلف ہو سکتے ہیں، اس لیے کچھ بھی جمع کرانے سے پہلے متعلقہ سرکاری دفتر سے تصدیق ضرور کریں۔',
+    'templateNote': 'یہ صرف ایک نمونہ ہے۔ متعلقہ سرکاری دفتر سے شرائط کی تصدیق کریں۔',
+    'officialLinks': 'سرکاری ویب سائٹس',
+    'officialLinksHelp': 'درست اور تازہ معلومات کے لیے سرکاری ویب سائٹس دیکھیں:',
+    'linkOpenError': 'لنک نہیں کھل سکا',
   };
 
   String _t(String key) => (lang == 'ur' ? _ur[key] : null) ?? _en[key] ?? key;
@@ -209,6 +234,14 @@ class AppStrings {
   String get whatsapp => _t('whatsapp');
   String get noWhatsapp => _t('noWhatsapp');
   String get edit => _t('edit');
+  String get about => _t('about');
+  String get notAffiliated => _t('notAffiliated');
+  String get disclaimerTitle => _t('disclaimerTitle');
+  String get disclaimerBody => _t('disclaimerBody');
+  String get templateNote => _t('templateNote');
+  String get officialLinks => _t('officialLinks');
+  String get officialLinksHelp => _t('officialLinksHelp');
+  String get linkOpenError => _t('linkOpenError');
   String get tagline => _t('tagline');
   String get getStarted => _t('getStarted');
   String get skip => _t('skip');
