@@ -1,15 +1,15 @@
-import 'app.dart';
-import 'package:flutter/services.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 import 'package:intl/date_symbol_data_local.dart';
 import 'package:material_ui/material_ui.dart';
+import 'services/profile_repository.dart';
 import 'package:provider/provider.dart';
-import 'package:shared_preferences/shared_preferences.dart';
-import 'providers/pro_store.dart';
-import 'services/pro_backend.dart';
-import 'providers/app_settings.dart';
 import 'providers/branding_store.dart';
 import 'providers/template_store.dart';
-import 'services/profile_repository.dart';
+import 'package:flutter/services.dart';
+import 'providers/app_settings.dart';
+import 'services/pro_backend.dart';
+import 'providers/pro_store.dart';
+import 'app.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();

@@ -1,9 +1,8 @@
-import 'package:provider/provider.dart';
+import 'onboarding/get_started_screen.dart' show LanguageCard;
 import 'package:material_ui/material_ui.dart';
-
+import 'package:provider/provider.dart';
 import '../providers/app_settings.dart';
 import '../theme.dart';
-import 'onboarding/get_started_screen.dart' show LanguageCard;
 
 /// Change the app language later (from the home screen's language button).
 class LanguageSelectScreen extends StatelessWidget {

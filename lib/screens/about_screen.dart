@@ -1,13 +1,12 @@
-import 'package:flutter/services.dart';
-import 'package:provider/provider.dart';
-import 'package:material_ui/material_ui.dart';
 import 'package:url_launcher/url_launcher.dart';
-
+import 'package:material_ui/material_ui.dart';
 import '../providers/app_settings.dart';
-import '../theme.dart';
+import 'package:provider/provider.dart';
+import 'package:flutter/services.dart';
 import '../widgets/app_logo.dart';
+import '../theme.dart';
 
-/// One official website shown on the About screen.
+// One official website shown on the About screen.
 class OfficialLink {
   const OfficialLink({required this.en, required this.ur, required this.url});
 
@@ -114,11 +113,12 @@ class AboutScreen extends StatelessWidget {
                     onTap: () => _open(context, link.url, s.linkOpenError),
                   ),
                 const SizedBox(height: 8),
-              ],
-            ),
-          ),
-        ],
-      ),
+              ]
+            )
+          )
+
+        ]
+      )
     );
   }
 }
